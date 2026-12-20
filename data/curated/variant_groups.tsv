@@ -1,0 +1,13 @@
+# Variant groups used by the cohort papers, with the change in e2 (legacy) and e1 (NM_001110792.2) numbering.
+# Structural annotation is computed by scripts/07_severity.py from results/residue_sites.csv and results/interface_residues.csv.
+group	type	change_e2	change_e1	position_e1	note
+R106W	missense	p.Arg106Trp	p.Arg118Trp	118	
+R133C	missense	p.Arg133Cys	p.Arg145Cys	145	
+T158M	missense	p.Thr158Met	p.Thr170Met	170	
+R306C	missense	p.Arg306Cys	p.Arg318Cys	318	
+R168X	nonsense	p.Arg168Ter	p.Arg180Ter	180	
+R255X	nonsense	p.Arg255Ter	p.Arg267Ter	267	
+R270X	nonsense	p.Arg270Ter	p.Arg282Ter	282	
+R294X	nonsense	p.Arg294Ter	p.Arg306Ter	306	
+CTERM	C-terminal truncation	frameshifts after the NID	frameshifts after the NID	392	position stands for "after the NID": e1 392 = e2 380, the start of the region (e2 380-410) where most C-terminal deletions lie
+LARGEDEL	large deletion	exon or whole-gene deletions	exon or whole-gene deletions		no protein expected

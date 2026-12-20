@@ -1,0 +1,62 @@
+variant_e1,legacy_e2,hgvs,region,group,classification,stars,clinvar,alphamissense,alphamissense_class,variant_structure,dna_entries,dna_contact_fraction,base_contact,backbone_contact,methyl_contact,polar_6OGK,water_bridges_max,unmethylated_contact,tblr1_contact,tblr1_salt_bridges,rel_acc_6OGK,dssp_6OGK,dssp_5NAF,ortholog_identity,paralog_identity,plddt_af_e1,nmr_rmsf_1QK9,bz_6OGK,structural_class
+R101C,R89C,NM_001110792.2:c.301C>T (p.Arg101Cys),MBD,B/LB,Benign,3,VCV000590069,0.9974,LPath,,,,,,,,,,,,,,,1.0,0.0,60.91,6.8,,surface
+L112V,L100V,NM_001110792.2:c.334C>G (p.Leu112Val),MBD,P/LP,Pathogenic,3,VCV000011835,0.9817,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.121,S,,1.0,0.75,81.38,0.62,-0.28,buried core
+P113R,P101R,NM_001110792.2:c.338C>G (p.Pro113Arg),MBD,P/LP,Pathogenic,3,VCV000143526,0.999,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.21,-,,1.0,0.75,81.5,0.56,0.07,surface
+P113S,P101S,NM_001110792.2:c.337C>T (p.Pro113Ser),MBD,P/LP,Pathogenic,3,VCV000143524,0.9995,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.21,-,,1.0,0.75,81.5,0.56,0.07,surface
+R118G,R106G,NM_001110792.2:c.352C>G (p.Arg118Gly),MBD,P/LP,Likely pathogenic,2,VCV000143533,0.9998,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.063,E,,1.0,0.75,91.25,0.42,-0.62,buried core
+R118L,R106L,NM_001110792.2:c.353G>T (p.Arg118Leu),MBD,P/LP,Pathogenic/Likely pathogenic,2,VCV000143535,0.999,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.063,E,,1.0,0.75,91.25,0.42,-0.62,buried core
+R118Q,R106Q,NM_001110792.2:c.353G>A (p.Arg118Gln),MBD,P/LP,Pathogenic/Likely pathogenic,2,VCV000143534,0.9993,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.063,E,,1.0,0.75,91.25,0.42,-0.62,buried core
+R118W,R106W,NM_001110792.2:c.352C>T (p.Arg118Trp),MBD,P/LP,Pathogenic/Likely pathogenic,2,VCV000011814,0.9996,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.063,E,,1.0,0.75,91.25,0.42,-0.62,buried core
+G126A,G114A,NM_001110792.2:c.377G>C (p.Gly126Ala),MBD,P/LP,Likely pathogenic,3,VCV000143540,0.9998,LPath,,4/4,1.0,False,True,False,0,0,True,,,0.566,S,,1.0,1.0,95.62,2.43,0.43,DNA interface
+R127C,R115C,NM_001110792.2:c.379C>T (p.Arg127Cys),MBD,B/LB,Likely benign,3,VCV000143541,0.9987,LPath,,4/4,1.0,False,True,False,2,1,True,,,0.442,T,,1.0,0.0,93.88,1.98,0.57,DNA interface
+R127H,R115H,NM_001110792.2:c.380G>A (p.Arg127His),MBD,P/LP,Pathogenic,3,VCV002505626,0.9959,LPath,,4/4,1.0,False,True,False,2,1,True,,,0.442,T,,1.0,0.0,93.88,1.98,0.57,DNA interface
+V134M,V122M,NM_001110792.2:c.400G>A (p.Val134Met),MBD,P/LP,Pathogenic,3,VCV000143546,0.9997,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.037,E,,1.0,0.75,92.88,0.63,-1.13,buried core
+L136F,L124F,NM_001110792.2:c.408G>C (p.Leu136Phe),MBD,P/LP,Pathogenic,3,VCV000143549;VCV000143550,0.9966,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.0,E,,1.0,0.0,92.06,0.39,-1.08,buried core
+P139L,P127L,NM_001110792.2:c.416C>T (p.Pro139Leu),MBD,P/LP,Pathogenic,3,VCV000143552,0.987,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.471,T,,1.0,1.0,90.38,0.69,0.62,surface
+Q140P,Q128P,NM_001110792.2:c.419A>C (p.Gln140Pro),MBD,P/LP,Pathogenic/Likely pathogenic,2,VCV000143554,0.9475,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.646,T,,0.625,0.25,89.5,1.56,1.18,surface
+A143D,A131D,NM_001110792.2:c.428C>A (p.Ala143Asp),MBD,P/LP,Pathogenic,3,VCV000143556,0.9998,LPath,,1/4,0.25,False,True,False,0,0,False,,,0.373,E,,1.0,0.0,94.19,0.55,-0.31,surface
+R145C,R133C,NM_001110792.2:c.433C>T (p.Arg145Cys),MBD,P/LP,Pathogenic,3,VCV000011809,0.9999,LPath,,4/4,1.0,True,True,True,4,2,True,,,0.406,-,,1.0,1.0,93.06,0.7,-0.94,DNA interface
+R145H,R133H,NM_001110792.2:c.434G>A (p.Arg145His),MBD,P/LP,Pathogenic,3,VCV000143559,0.9997,LPath,,4/4,1.0,True,True,True,4,2,True,,,0.406,-,,1.0,1.0,93.06,0.7,-0.94,DNA interface
+R145L,R133L,NM_001110792.2:c.434G>T (p.Arg145Leu),MBD,P/LP,Pathogenic,3,VCV000143560,0.9998,LPath,,4/4,1.0,True,True,True,4,2,True,,,0.406,-,,1.0,1.0,93.06,0.7,-0.94,DNA interface
+R145P,R133P,NM_001110792.2:c.434G>C (p.Arg145Pro),MBD,P/LP,Pathogenic/Likely pathogenic,2,VCV001679147,0.9997,LPath,,4/4,1.0,True,True,True,4,2,True,,,0.406,-,,1.0,1.0,93.06,0.7,-0.94,DNA interface
+S146C,S134C,NM_001110792.2:c.437C>G (p.Ser146Cys),MBD,P/LP,Pathogenic/Likely pathogenic,2,VCV000143562,0.9995,LPath,9RPP,4/4,1.0,False,True,False,1,2,True,,,0.263,S,,1.0,1.0,91.69,0.75,-1.02,DNA interface
+S146F,S134F,NM_001110792.2:c.437C>T (p.Ser146Phe),MBD,P/LP,Pathogenic,3,VCV000143563,0.9999,LPath,,4/4,1.0,False,True,False,1,2,True,,,0.263,S,,1.0,1.0,91.69,0.75,-1.02,DNA interface
+K147E,K135E,NM_001110792.2:c.439A>G (p.Lys147Glu),MBD,P/LP,Pathogenic,3,VCV000143564,0.9999,LPath,,2/4,0.5,False,True,False,0,1,True,,,0.25,H,,1.0,1.0,91.38,0.64,-0.96,DNA interface
+A152V,A140V,NM_001110792.2:c.455C>T (p.Ala152Val),MBD,P/LP,Pathogenic/Likely pathogenic,2,VCV000011823,0.9884,LPath,5BT2,0/3,0.0,False,False,False,0,0,False,,,0.486,H,,1.0,0.0,92.88,0.67,-0.66,surface
+Y153C,Y141C,NM_001110792.2:c.458A>G (p.Tyr153Cys),MBD,P/LP,Pathogenic,2,VCV000143569,0.9555,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.209,H,,1.0,1.0,92.0,0.6,-0.54,surface
+T160A,T148A,NM_001110792.2:c.478A>G (p.Thr160Ala),MBD,B/LB,Likely benign,3,VCV000717385,0.3736,Amb,,0/4,0.0,False,False,False,0,0,False,,,0.817,-,,1.0,0.25,75.81,1.39,1.05,surface
+D163G,D151G,NM_001110792.2:c.488A>G (p.Asp163Gly),MBD,P/LP,Likely pathogenic,3,VCV000143578,0.9961,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.428,-,,1.0,0.0,83.5,0.63,-0.16,surface
+D163Y,D151Y,NM_001110792.2:c.487G>T (p.Asp163Tyr),MBD,P/LP,Likely pathogenic,2,VCV000444834,0.9708,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.428,-,,1.0,0.0,83.5,0.63,-0.16,surface
+P164A,P152A,NM_001110792.2:c.490C>G (p.Pro164Ala),MBD,P/LP,Likely pathogenic,3,VCV000011844,0.9633,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.167,G,,1.0,0.25,86.56,0.49,-0.49,buried core
+P164L,P152L,NM_001110792.2:c.491C>T (p.Pro164Leu),MBD,P/LP,Pathogenic/Likely pathogenic,2,VCV003066414,0.9975,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.167,G,,1.0,0.25,86.56,0.49,-0.49,buried core
+P164R,P152R,NM_001110792.2:c.491C>G (p.Pro164Arg),MBD,P/LP,Pathogenic,3,VCV000143579,0.9993,LPath,9RPQ,0/4,0.0,False,False,False,0,0,False,,,0.167,G,,1.0,0.25,86.56,0.49,-0.49,buried core
+D168E,D156E,NM_001110792.2:c.504C>G (p.Asp168Glu),MBD,P/LP,Pathogenic,2,VCV000095196,0.9997,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.099,-,,1.0,1.0,87.69,0.68,-0.95,buried core
+D168G,D156G,NM_001110792.2:c.503A>G (p.Asp168Gly),MBD,P/LP,Pathogenic,3,VCV000143583,0.9999,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.099,-,,1.0,1.0,87.69,0.68,-0.95,buried core
+F169I,F157I,NM_001110792.2:c.505T>A (p.Phe169Ile),MBD,P/LP,Likely pathogenic,3,VCV000143585,0.9999,LPath,,2/4,0.5,False,True,False,0,1,False,,,0.175,-,,1.0,1.0,87.25,0.78,-1.07,DNA interface
+F169L,F157L,NM_001110792.2:c.507C>G (p.Phe169Leu),MBD,P/LP,Pathogenic,3,VCV000143589;VCV001027605,1.0,LPath,,2/4,0.5,False,True,False,0,1,False,,,0.175,-,,1.0,1.0,87.25,0.78,-1.07,DNA interface
+T170A,T158A,NM_001110792.2:c.508A>G (p.Thr170Ala),MBD,P/LP,Pathogenic,3,VCV000143590,0.999,LPath,,4/4,1.0,False,True,False,0,0,True,,,0.246,-,,1.0,0.25,86.88,0.87,-0.91,DNA interface
+T170M,T158M,NM_001110792.2:c.509C>T (p.Thr170Met),MBD,P/LP,Pathogenic/Likely pathogenic,2,VCV000011811,0.9989,LPath,,4/4,1.0,False,True,False,0,0,True,,,0.246,-,,1.0,0.25,86.88,0.87,-0.91,DNA interface
+T170R,T158R,NM_001110792.2:c.509C>G (p.Thr170Arg),MBD,P/LP,Likely pathogenic,2,VCV002135175,0.9989,LPath,,4/4,1.0,False,True,False,0,0,True,,,0.246,-,,1.0,0.25,86.88,0.87,-0.91,DNA interface
+G173V,G161V,NM_001110792.2:c.518G>T (p.Gly173Val),MBD,P/LP,Likely pathogenic,2,VCV000143598,0.9999,LPath,,0/4,0.0,False,False,False,0,0,False,,,0.188,-,,1.0,0.5,78.0,1.42,-0.2,buried core
+A299P,A287P,NM_001110792.2:c.895G>C (p.Ala299Pro),NID,B/LB,Likely benign,3,VCV000143716,0.296,LBen,,,,,,,,,,,,,,,0.875,,42.34,,,not resolved
+V300M,V288M,NM_001110792.2:c.898G>A (p.Val300Met),NID,B/LB,Benign/Likely benign,2,VCV000547516,0.1343,LBen,,,,,,,,,,,,,,,0.5,,51.5,,,not resolved
+I305M,I293M,NM_001110792.2:c.915C>G (p.Ile305Met),NID,B/LB,Benign,3,VCV000156671,0.1103,LBen,,,,,,,,,,,,,,,0.75,,55.88,,,not resolved
+R306P,R294P,NM_001110792.2:c.917G>C (p.Arg306Pro),NID,B/LB,Likely benign,2,VCV000143724,0.247,LBen,,,,,,,,,,,,,,,0.5,,45.78,,,not resolved
+R306Q,R294Q,NM_001110792.2:c.917G>A (p.Arg306Gln),NID,B/LB,Likely benign,2,VCV001131428,0.0936,LBen,,,,,,,,,,,,,,,0.5,,45.78,,,not resolved
+V312I,V300I,NM_001110792.2:c.934G>A (p.Val312Ile),NID,B/LB,Benign,3,VCV000036494,0.2302,LBen,,,,,,,,,,True,0,,,G,0.75,,60.44,,,TBLR1 interface
+P314A,P302A,NM_001110792.2:c.940C>G (p.Pro314Ala),NID,P/LP,Pathogenic,2,VCV000143734,0.9825,LPath,,,,,,,,,,True,0,,,-,0.875,,62.03,,,TBLR1 interface
+P314H,P302H,NM_001110792.2:c.941C>A (p.Pro314His),NID,P/LP,Pathogenic,2,VCV000143736,0.9967,LPath,,,,,,,,,,True,0,,,-,0.875,,62.03,,,TBLR1 interface
+P314L,P302L,NM_001110792.2:c.941C>T (p.Pro314Leu),NID,P/LP,Pathogenic,3,VCV000143738,0.9917,LPath,,,,,,,,,,True,0,,,-,0.875,,62.03,,,TBLR1 interface
+P314R,P302R,NM_001110792.2:c.941C>G (p.Pro314Arg),NID,P/LP,Pathogenic/Likely pathogenic,2,VCV000143737,0.9929,LPath,,,,,,,,,,True,0,,,-,0.875,,62.03,,,TBLR1 interface
+P314S,P302S,NM_001110792.2:c.940C>T (p.Pro314Ser),NID,P/LP,Pathogenic/Likely pathogenic,2,VCV000143735,0.9964,LPath,,,,,,,,,,True,0,,,-,0.875,,62.03,,,TBLR1 interface
+I315M,I303M,NM_001110792.2:c.945C>G (p.Ile315Met),NID,P/LP,Pathogenic/Likely pathogenic,2,VCV000036495,0.972,LPath,,,,,,,,,,True,0,,,G,0.875,,61.62,,,TBLR1 interface
+K316E,K304E,NM_001110792.2:c.946A>G (p.Lys316Glu),NID,P/LP,Likely pathogenic,3,VCV000143742,0.9983,LPath,,,,,,,,,,True,0,,,G,0.875,,64.94,,,TBLR1 interface
+K316N,K304N,NM_001110792.2:c.948G>C (p.Lys316Asn),NID,P/LP,Pathogenic,3,VCV000655729,0.9995,LPath,,,,,,,,,,True,0,,,G,0.875,,64.94,,,TBLR1 interface
+K316Q,K304Q,NM_001110792.2:c.946A>C (p.Lys316Gln),NID,P/LP,Pathogenic/Likely pathogenic,2,VCV000420031,0.988,LPath,,,,,,,,,,True,0,,,G,0.875,,64.94,,,TBLR1 interface
+K316R,K304R,NM_001110792.2:c.947A>G (p.Lys316Arg),NID,P/LP,Pathogenic,3,VCV000143743,0.6272,LPath,,,,,,,,,,True,0,,,G,0.875,,64.94,,,TBLR1 interface
+K317N,K305N,NM_001110792.2:c.951G>T (p.Lys317Asn),NID,P/LP,Likely pathogenic,2,VCV000375525,0.9983,LPath,,,,,,,,,,True,4,,,G,0.875,,56.84,,,TBLR1 interface
+K317R,K305R,NM_001110792.2:c.950A>G (p.Lys317Arg),NID,P/LP,Pathogenic/Likely pathogenic,2,VCV000143745,0.8082,LPath,,,,,,,,,,True,4,,,G,0.875,,56.84,,,TBLR1 interface
+R318C,R306C,NM_001110792.2:c.952C>T (p.Arg318Cys),NID,P/LP,Pathogenic,3,VCV000011824,0.9971,LPath,,,,,,,,,,True,3,,,-,0.875,,56.62,,,TBLR1 interface
+R318H,R306H,NM_001110792.2:c.953G>A (p.Arg318His),NID,P/LP,Pathogenic/Likely pathogenic,2,VCV000143746,0.9912,LPath,,,,,,,,,,True,3,,,-,0.875,,56.62,,,TBLR1 interface
+R318L,R306L,NM_001110792.2:c.953G>T (p.Arg318Leu),NID,P/LP,Pathogenic/Likely pathogenic,2,VCV000143747,0.9934,LPath,,,,,,,,,,True,3,,,-,0.875,,56.62,,,TBLR1 interface
+R321W,R309W,NM_001110792.2:c.961C>T (p.Arg321Trp),NID,P/LP,Pathogenic,3,VCV000143749,0.9813,LPath,,,,,,,,,,,,,,,0.875,,48.97,,,not resolved

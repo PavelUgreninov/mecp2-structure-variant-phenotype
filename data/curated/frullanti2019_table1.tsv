@@ -1,0 +1,17 @@
+# Frullanti E, et al. Int J Genomics 2019:6956934 (PMID 31049350), Table 1 (page 4): MECP2-positive patients of the European
+# Rett Networked Database classified as classic or atypical RTT, by mutation type (949 patients: 804 classic, 145 atypical).
+# p_value is the paper's test of classic against atypical for that row. EARLYTRUNC ("Early truncating") and OTHER have no
+# counterpart among the ten groups of this study. Transcribed 20 Dec 2026 from the PDF text; check every value against the PDF.
+group	label_in_paper	total_n	classic_n	atypical_n	p_value
+R106W	p.Arg106Trp	31	26	5	0.894
+R133C	p.Arg133Cys	62	37	25	<0.0001
+T158M	p.Thr158Met	102	91	11	0.182
+R168X	p.Arg168*	80	74	6	0.043
+R255X	p.Arg255*	106	96	10	0.076
+R270X	p.Arg270*	62	57	5	0.102
+R294X	p.Arg294*	63	59	4	0.041
+R306C	p.Arg306Cys	67	58	9	0.663
+CTERM	C-Terminal deletion	101	78	23	0.027
+EARLYTRUNC	Early truncating	93	80	13	0.713
+LARGEDEL	Large deletion	72	65	7	0.173
+OTHER	Other	110	83	27	0.004

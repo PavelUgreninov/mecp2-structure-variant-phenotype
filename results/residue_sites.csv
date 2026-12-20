@@ -1,0 +1,111 @@
+e1,e2,dna_entries,dna_contact_fraction,base_contact,backbone_contact,methyl_contact,polar_6OGK,water_bridges_max,unmethylated_contact,tblr1_contact,tblr1_salt_bridges,rel_acc_6OGK,dssp_6OGK,dssp_5NAF,ortholog_identity,paralog_identity,plddt_af_e1,nmr_rmsf_1QK9,bz_6OGK,structural_class
+90,78,,,,,,,,,,,,,,1.0,0.25,55.16,21.9,,surface
+91,79,,,,,,,,,,,,,,1.0,0.25,59.09,20.82,,surface
+92,80,,,,,,,,,,,,,,1.0,0.0,54.38,19.29,,surface
+93,81,,,,,,,,,,,,,,0.875,0.25,60.06,18.87,,surface
+94,82,,,,,,,,,,,,,,1.0,0.0,62.41,17.26,,surface
+95,83,,,,,,,,,,,,,,1.0,0.0,63.91,15.89,,surface
+96,84,,,,,,,,,,,,,,1.0,0.25,58.5,14.26,,surface
+97,85,,,,,,,,,,,,,,1.0,0.0,61.0,12.96,,surface
+98,86,,,,,,,,,,,,,,1.0,0.0,61.62,11.64,,surface
+99,87,,,,,,,,,,,,,,0.625,0.0,66.5,9.21,,surface
+100,88,,,,,,,,,,,,,,1.0,0.0,64.25,8.27,,surface
+101,89,,,,,,,,,,,,,,1.0,0.0,60.91,6.8,,surface
+102,90,0/1,0.0,False,False,False,0,0,,,,1.029,-,,1.0,0.0,57.84,5.38,3.49,surface
+103,91,0/2,0.0,False,False,False,0,0,,,,0.321,-,,1.0,0.0,63.66,3.45,2.52,surface
+104,92,0/4,0.0,False,False,False,0,0,,,,0.477,S,,1.0,0.25,70.19,1.66,1.4,surface
+105,93,0/4,0.0,False,False,False,0,0,False,,,0.253,-,,1.0,0.0,77.31,1.02,0.16,surface
+106,94,0/4,0.0,False,False,False,0,0,False,,,0.224,-,,1.0,0.0,76.69,1.0,-0.07,surface
+107,95,0/4,0.0,False,False,False,0,0,False,,,0.485,-,,1.0,0.0,77.81,0.81,-0.31,surface
+108,96,0/4,0.0,False,False,False,0,0,False,,,0.502,-,,0.625,0.5,77.31,0.86,0.28,surface
+109,97,0/4,0.0,False,False,False,0,0,False,,,0.072,-,,1.0,0.0,78.69,0.94,-0.28,buried core
+110,98,0/4,0.0,False,False,False,0,0,False,,,0.697,T,,1.0,0.75,72.12,1.74,0.27,surface
+111,99,0/4,0.0,False,False,False,0,0,False,,,0.617,T,,0.875,0.0,75.06,0.99,0.18,surface
+112,100,0/4,0.0,False,False,False,0,0,False,,,0.121,S,,1.0,0.75,81.38,0.62,-0.28,buried core
+113,101,0/4,0.0,False,False,False,0,0,False,,,0.21,-,,1.0,0.75,81.5,0.56,0.07,surface
+114,102,0/4,0.0,False,False,False,0,0,False,,,0.826,T,,0.875,0.0,84.06,0.69,0.53,surface
+115,103,0/4,0.0,False,False,False,0,0,False,,,0.44,T,,1.0,1.0,87.94,0.69,0.26,surface
+116,104,0/4,0.0,False,False,False,0,0,False,,,0.085,-,,1.0,1.0,90.75,0.3,-0.37,buried core
+117,105,0/4,0.0,False,False,False,0,0,False,,,0.43,E,,1.0,0.0,91.25,0.34,-0.34,surface
+118,106,0/4,0.0,False,False,False,0,0,False,,,0.063,E,,1.0,0.75,91.25,0.42,-0.62,buried core
+119,107,0/4,0.0,False,False,False,0,0,False,,,0.251,E,,1.0,0.0,91.75,0.46,-0.48,surface
+120,108,0/4,0.0,False,False,False,0,0,False,,,0.146,E,,1.0,0.0,92.19,0.55,-0.62,buried core
+121,109,4/4,1.0,False,True,False,1,0,True,,,0.494,E,,1.0,0.25,91.88,0.64,-0.69,DNA interface
+122,110,0/4,0.0,False,False,False,0,1,False,,,0.347,E,,1.0,0.25,93.19,0.63,-0.91,surface
+123,111,4/4,1.0,True,True,True,2,0,True,,,0.346,-,,1.0,1.0,93.25,0.72,-0.77,DNA interface
+124,112,4/4,1.0,False,True,False,1,0,True,,,0.691,-,,1.0,0.5,95.12,2.39,-0.41,DNA interface
+125,113,4/4,1.0,False,True,False,1,0,True,,,0.57,S,,1.0,0.75,94.81,2.07,0.16,DNA interface
+126,114,4/4,1.0,False,True,False,0,0,True,,,0.566,S,,1.0,1.0,95.62,2.43,0.43,DNA interface
+127,115,4/4,1.0,False,True,False,2,1,True,,,0.442,T,,1.0,0.0,93.88,1.98,0.57,DNA interface
+128,116,4/4,1.0,False,True,False,2,0,True,,,0.251,T,,1.0,0.5,88.88,1.24,-0.12,DNA interface
+129,117,0/4,0.0,False,False,False,0,0,False,,,0.407,T,,1.0,0.75,92.62,1.27,-0.27,surface
+130,118,0/4,0.0,False,False,False,0,0,False,,,0.383,T,,1.0,1.0,90.94,0.79,-0.28,surface
+131,119,2/4,0.5,True,True,False,0,0,False,,,0.261,-,,1.0,0.25,92.12,0.68,-0.37,DNA interface
+132,120,0/4,0.0,False,False,False,0,1,False,,,0.26,E,,0.625,0.0,92.06,0.79,-0.69,surface
+133,121,4/4,1.0,True,False,True,0,2,True,,,0.163,E,,1.0,1.0,92.44,0.74,-0.97,DNA interface
+134,122,0/4,0.0,False,False,False,0,0,False,,,0.037,E,,1.0,0.75,92.88,0.63,-1.13,buried core
+135,123,1/4,0.25,True,False,True,0,2,False,,,0.179,E,,1.0,0.75,94.31,0.5,-1.11,buried core
+136,124,0/4,0.0,False,False,False,0,0,False,,,0.0,E,,1.0,0.0,92.06,0.39,-1.08,buried core
+137,125,0/4,0.0,False,False,False,0,0,False,,,0.166,E,,1.0,0.25,92.88,0.35,-0.51,buried core
+138,126,0/4,0.0,False,False,False,0,0,False,,,0.039,-,,1.0,0.0,91.25,0.37,-0.26,buried core
+139,127,0/4,0.0,False,False,False,0,0,False,,,0.471,T,,1.0,1.0,90.38,0.69,0.62,surface
+140,128,0/4,0.0,False,False,False,0,0,False,,,0.646,T,,0.625,0.25,89.5,1.56,1.18,surface
+141,129,0/4,0.0,False,False,False,0,0,False,,,0.451,-,,1.0,1.0,91.31,0.69,0.5,surface
+142,130,1/4,0.25,False,True,False,0,0,False,,,0.405,-,,1.0,0.5,92.5,0.59,0.39,surface
+143,131,1/4,0.25,False,True,False,0,0,False,,,0.373,E,,1.0,0.0,94.19,0.55,-0.31,surface
+144,132,0/4,0.0,False,False,False,0,0,False,,,0.015,E,,1.0,0.75,94.0,0.54,-0.68,buried core
+145,133,4/4,1.0,True,True,True,4,2,True,,,0.406,-,,1.0,1.0,93.06,0.7,-0.94,DNA interface
+146,134,4/4,1.0,False,True,False,1,2,True,,,0.263,S,,1.0,1.0,91.69,0.75,-1.02,DNA interface
+147,135,2/4,0.5,False,True,False,0,1,True,,,0.25,H,,1.0,1.0,91.38,0.64,-0.96,DNA interface
+148,136,4/4,1.0,False,True,False,0,0,True,,,0.597,H,,1.0,0.25,94.25,0.69,-0.87,DNA interface
+149,137,0/4,0.0,False,False,False,0,1,False,,,0.353,H,,1.0,0.25,94.06,0.63,-0.75,surface
+150,138,0/4,0.0,False,False,False,0,0,False,,,0.0,H,,1.0,1.0,91.38,0.44,-0.89,buried core
+151,139,0/4,0.0,False,False,False,0,0,False,,,0.386,H,,0.875,0.0,92.0,0.47,-0.78,surface
+152,140,0/3,0.0,False,False,False,0,0,False,,,0.486,H,,1.0,0.0,92.88,0.67,-0.66,surface
+153,141,0/4,0.0,False,False,False,0,0,False,,,0.209,H,,1.0,1.0,92.0,0.6,-0.54,surface
+154,142,0/4,0.0,False,False,False,0,0,False,,,0.063,H,,1.0,0.0,89.75,0.49,-0.47,buried core
+155,143,0/4,0.0,False,False,False,0,0,False,,,0.659,H,,0.625,0.0,90.94,0.58,0.09,surface
+156,144,0/4,0.0,False,False,False,0,0,False,,,0.597,H,,1.0,0.25,89.75,0.87,0.64,surface
+157,145,0/4,0.0,False,False,False,0,0,False,,,0.424,T,,1.0,0.0,86.31,0.86,0.58,surface
+158,146,0/4,0.0,False,False,False,0,0,False,,,0.531,T,,1.0,0.25,81.0,0.85,0.72,surface
+159,147,0/4,0.0,False,False,False,0,0,False,,,0.223,-,,1.0,0.75,74.94,0.94,0.75,surface
+160,148,0/4,0.0,False,False,False,0,0,False,,,0.817,-,,1.0,0.25,75.81,1.39,1.05,surface
+161,149,0/4,0.0,False,False,False,0,0,False,,,0.625,S,,0.875,0.75,76.56,1.14,1.02,surface
+162,150,0/4,0.0,False,False,False,0,0,False,,,0.211,S,,0.875,0.5,80.25,0.66,0.23,surface
+163,151,0/4,0.0,False,False,False,0,0,False,,,0.428,-,,1.0,0.0,83.5,0.63,-0.16,surface
+164,152,0/4,0.0,False,False,False,0,0,False,,,0.167,G,,1.0,0.25,86.56,0.49,-0.49,buried core
+165,153,0/4,0.0,False,False,False,0,0,False,,,0.655,G,,1.0,0.0,85.44,0.61,-0.19,surface
+166,154,0/4,0.0,False,False,False,0,0,False,,,0.498,G,,1.0,0.25,85.38,0.61,-0.21,surface
+167,155,0/4,0.0,False,False,False,0,0,False,,,0.056,-,,1.0,1.0,85.62,0.45,-0.84,buried core
+168,156,0/4,0.0,False,False,False,0,0,False,,,0.099,-,,1.0,1.0,87.69,0.68,-0.95,buried core
+169,157,2/4,0.5,False,True,False,0,1,False,,,0.175,-,,1.0,1.0,87.25,0.78,-1.07,DNA interface
+170,158,4/4,1.0,False,True,False,0,0,True,,,0.246,-,,1.0,0.25,86.88,0.87,-0.91,DNA interface
+171,159,3/4,0.75,False,True,False,0,0,True,,,0.288,S,,1.0,0.25,86.69,0.86,-0.69,DNA interface
+172,160,1/4,0.25,False,True,False,0,1,True,,,0.364,S,,1.0,0.5,81.19,1.12,-0.28,surface
+173,161,0/4,0.0,False,False,False,0,0,False,,,0.188,-,,1.0,0.5,78.0,1.42,-0.2,buried core
+174,162,2/4,0.5,False,True,False,2,0,False,,,0.653,P,,1.0,0.0,66.06,1.88,0.86,DNA interface
+297,285,,,,,,,,,,,,,,0.875,,49.5,,,not resolved
+298,286,,,,,,,,,,,,,,0.875,,54.94,,,not resolved
+299,287,,,,,,,,,,,,,,0.875,,42.34,,,not resolved
+300,288,,,,,,,,,,,,,,0.5,,51.5,,,not resolved
+301,289,,,,,,,,,,,,,,0.875,,50.66,,,not resolved
+302,290,,,,,,,,,,,,,,0.875,,47.28,,,not resolved
+303,291,,,,,,,,,,,,,,0.875,,52.62,,,not resolved
+304,292,,,,,,,,,,,,,,0.875,,50.03,,,not resolved
+305,293,,,,,,,,,,,,,,0.75,,55.88,,,not resolved
+306,294,,,,,,,,,,,,,,0.5,,45.78,,,not resolved
+307,295,,,,,,,,,,,,,,0.5,,45.81,,,not resolved
+308,296,,,,,,,,,,,,,,0.625,,50.34,,,not resolved
+309,297,,,,,,,,,,,,,,0.5,,43.69,,,not resolved
+310,298,,,,,,,,,False,0,,,G,0.875,,59.28,,,surface
+311,299,,,,,,,,,True,0,,,G,0.75,,56.72,,,TBLR1 interface
+312,300,,,,,,,,,True,0,,,G,0.75,,60.44,,,TBLR1 interface
+313,301,,,,,,,,,True,0,,,S,0.875,,64.69,,,TBLR1 interface
+314,302,,,,,,,,,True,0,,,-,0.875,,62.03,,,TBLR1 interface
+315,303,,,,,,,,,True,0,,,G,0.875,,61.62,,,TBLR1 interface
+316,304,,,,,,,,,True,0,,,G,0.875,,64.94,,,TBLR1 interface
+317,305,,,,,,,,,True,4,,,G,0.875,,56.84,,,TBLR1 interface
+318,306,,,,,,,,,True,3,,,-,0.875,,56.62,,,TBLR1 interface
+319,307,,,,,,,,,False,0,,,-,0.875,,54.97,,,surface
+320,308,,,,,,,,,,,,,,0.875,,56.91,,,not resolved
+321,309,,,,,,,,,,,,,,0.875,,48.97,,,not resolved

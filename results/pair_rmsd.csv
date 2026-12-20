@@ -1,0 +1,9 @@
+reference,compared,change,core_atoms,core_rmsd,core_rmsd_range,models,ss_changed
+6OGK,6OGJ,mCA → unmethylated CA,64,0.38,,1,
+6OGK,1QK9,DNA-bound → free (NMR),64,1.92,1.56–2.22,28,109:o>s;121:s>o;122:s>o;132:s>o;133:s>o;138:o>s;142:o>s;157:o>h
+6OGK,3C2I,mCA → mCG,64,0.43,,1,157:o>h;164:h>o;165:h>o;166:h>o
+6OGK,6YWW,mCA → 5hmC CA,64,0.65,,1,157:o>h
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",64,0.26,,1,157:h>o;164:o>h;165:o>h;166:o>h
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",64,0.42,,1,157:h>o
+6YWW,9RPP,wild type → S146C,64,0.54,,1,157:h>o
+6YWW,9RPQ,wild type → P164R,64,0.53,,1,

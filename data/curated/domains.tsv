@@ -1,0 +1,19 @@
+# Domains and DNA-binding motifs of human MeCP2, in e2 numbering (UniProt P51608-1); e1 = e2 + 12 for e2 >= 10.
+# Domains: limited proteolysis of Adams et al. 2007 (J Biol Chem 282:15057), NID from Lyst et al. 2013 (Nat Neurosci 16:898),
+# Fig. 2c ("NID = 285-309"; deletion mapping needs 269-309, the 285-319 peptide binds NCoR/SMRT directly).
+# AT-hooks 1 and 2: UniProt P51608, release 2026_04 (entry version 266), "DNA binding" features "A.T hook 1/2".
+# AT-hook 3 has no residue numbers in the text of Lyst et al. 2015 (Nat Rev Genet 16:261); the span below is read off its
+# Figure 1 (H3) and is approximate. Check it against a primary source before citing exact borders.
+# NLS: Cuddapah et al. 2014 (J Med Genet 51:152), Discussion: "located between amino acids 255-271" (their ref. 10);
+# kind "signal", so it is drawn and counted as kept or lost but not used as a DNA-binding module.
+key	name	kind	start_e2	end_e2	source	note
+NTD	N-terminal domain	domain	1	77	Adams 2007	e1 and e2 differ here (e1 1-21, e2 1-9)
+MBD	methyl-CpG-binding domain	domain	78	162	Adams 2007	UniProt PROSITE domain: e2 90-162
+ID	intervening domain	domain	163	206	Adams 2007
+TRD	transcriptional repression domain	domain	207	310	Adams 2007
+NID	NCoR/SMRT interaction domain	domain	285	309	Lyst 2013, Fig. 2c	inside the TRD
+CTD	C-terminal domain	domain	311	486	Adams 2007
+AT1	AT-hook 1	motif	185	197	UniProt P51608	in the ID
+AT2	AT-hook 2	motif	265	277	UniProt P51608	in the TRD, upstream of the NID
+AT3	AT-hook 3	motif	341	364	Lyst 2015, Fig. 1 (approximate)	in the CTD
+NLS	nuclear localisation signal	signal	255	271	Cuddapah 2014	overlaps AT-hook 2

@@ -1,0 +1,31 @@
+group,change_e1,n,structural_class,feature,hpo_id,hpo_label,percent_with_feature
+R106W,p.Arg118Trp,9,buried core,cannot walk alone,HP:0002540,Inability to walk,67
+R106W,p.Arg118Trp,9,buried core,no functional hand use,HP:6001482,Loss of acquired purposeful hand skills,44
+R106W,p.Arg118Trp,9,buried core,no words,HP:0001344,Absent speech,67
+R133C,p.Arg145Cys,12,DNA interface,cannot walk alone,HP:0002540,Inability to walk,25
+R133C,p.Arg145Cys,12,DNA interface,no functional hand use,HP:6001482,Loss of acquired purposeful hand skills,8
+R133C,p.Arg145Cys,12,DNA interface,no words,HP:0001344,Absent speech,50
+T158M,p.Thr170Met,30,DNA interface,cannot walk alone,HP:0002540,Inability to walk,40
+T158M,p.Thr170Met,30,DNA interface,no functional hand use,HP:6001482,Loss of acquired purposeful hand skills,50
+T158M,p.Thr170Met,30,DNA interface,no words,HP:0001344,Absent speech,73
+R168X,p.Arg180Ter,29,stop before the TBLR1 interface,cannot walk alone,HP:0002540,Inability to walk,72
+R168X,p.Arg180Ter,29,stop before the TBLR1 interface,no functional hand use,HP:6001482,Loss of acquired purposeful hand skills,62
+R168X,p.Arg180Ter,29,stop before the TBLR1 interface,no words,HP:0001344,Absent speech,97
+R255X,p.Arg267Ter,32,stop before the TBLR1 interface,cannot walk alone,HP:0002540,Inability to walk,62
+R255X,p.Arg267Ter,32,stop before the TBLR1 interface,no functional hand use,HP:6001482,Loss of acquired purposeful hand skills,41
+R255X,p.Arg267Ter,32,stop before the TBLR1 interface,no words,HP:0001344,Absent speech,72
+R270X,p.Arg282Ter,18,stop before the TBLR1 interface,cannot walk alone,HP:0002540,Inability to walk,56
+R270X,p.Arg282Ter,18,stop before the TBLR1 interface,no functional hand use,HP:6001482,Loss of acquired purposeful hand skills,33
+R270X,p.Arg282Ter,18,stop before the TBLR1 interface,no words,HP:0001344,Absent speech,78
+R294X,p.Arg306Ter,14,stop before the TBLR1 interface,cannot walk alone,HP:0002540,Inability to walk,14
+R294X,p.Arg306Ter,14,stop before the TBLR1 interface,no functional hand use,HP:6001482,Loss of acquired purposeful hand skills,14
+R294X,p.Arg306Ter,14,stop before the TBLR1 interface,no words,HP:0001344,Absent speech,50
+R306C,p.Arg318Cys,21,TBLR1 interface,cannot walk alone,HP:0002540,Inability to walk,33
+R306C,p.Arg318Cys,21,TBLR1 interface,no functional hand use,HP:6001482,Loss of acquired purposeful hand skills,48
+R306C,p.Arg318Cys,21,TBLR1 interface,no words,HP:0001344,Absent speech,90
+CTERM,frameshifts after the NID,17,stop after the TBLR1 interface,cannot walk alone,HP:0002540,Inability to walk,18
+CTERM,frameshifts after the NID,17,stop after the TBLR1 interface,no functional hand use,HP:6001482,Loss of acquired purposeful hand skills,12
+CTERM,frameshifts after the NID,17,stop after the TBLR1 interface,no words,HP:0001344,Absent speech,29
+LARGEDEL,exon or whole-gene deletions,17,no protein,cannot walk alone,HP:0002540,Inability to walk,59
+LARGEDEL,exon or whole-gene deletions,17,no protein,no functional hand use,HP:6001482,Loss of acquired purposeful hand skills,47
+LARGEDEL,exon or whole-gene deletions,17,no protein,no words,HP:0001344,Absent speech,88

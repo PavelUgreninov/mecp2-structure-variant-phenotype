@@ -1,0 +1,492 @@
+{
+ "afdb/AF-P51608-2-F1-model_v6.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 445860,
+  "headers": {
+   "last-modified": "Thu, 18 Sep 2025 13:37:33 GMT"
+  },
+  "sha256": "67230b5e03020c274dd29e855ab3b0e6401e35f2ca43b4e9cf24fede65baa1ae",
+  "url": "https://alphafold.ebi.ac.uk/files/AF-P51608-2-F1-model_v6.cif"
+ },
+ "afdb/AF-P51608-2-F1-predicted_aligned_error_v6.json": {
+  "accessed": "2026-12-19",
+  "bytes": 734430,
+  "headers": {
+   "last-modified": "Thu, 18 Sep 2025 17:27:36 GMT"
+  },
+  "sha256": "7bc66ad85e87e909bd547f3ca3ff2404599743cb4ff622ff428ba5923d0f36c9",
+  "url": "https://alphafold.ebi.ac.uk/files/AF-P51608-2-F1-predicted_aligned_error_v6.json"
+ },
+ "afdb/AF-P51608-F1-aa-substitutions.csv": {
+  "accessed": "2026-12-19",
+  "bytes": 175240,
+  "headers": {
+   "last-modified": "Tue, 30 Sep 2025 16:24:58 GMT"
+  },
+  "sha256": "bab325407f94a12b5bf0427ecb19760e3d6cf586a77a9c5e96222c93ced9952f",
+  "url": "https://alphafold.ebi.ac.uk/files/AF-P51608-F1-aa-substitutions.csv"
+ },
+ "afdb/AF-P51608-F1-model_v6.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 431539,
+  "headers": {
+   "last-modified": "Thu, 18 Sep 2025 13:50:35 GMT"
+  },
+  "sha256": "54a96a82c7c19983f1ee0a620146188a853157a5c321f899600594248528d188",
+  "url": "https://alphafold.ebi.ac.uk/files/AF-P51608-F1-model_v6.cif"
+ },
+ "afdb/AF-P51608-F1-predicted_aligned_error_v6.json": {
+  "accessed": "2026-12-19",
+  "bytes": 699336,
+  "headers": {
+   "last-modified": "Thu, 18 Sep 2025 15:25:50 GMT"
+  },
+  "sha256": "913e959a0c4b818a2e6f548ffcc976d8869141cf9cfcc50afa43de3f770e9948",
+  "url": "https://alphafold.ebi.ac.uk/files/AF-P51608-F1-predicted_aligned_error_v6.json"
+ },
+ "afdb/api_P51608-2.json": {
+  "accessed": "2026-12-19",
+  "bytes": 2396,
+  "headers": {},
+  "sha256": "177e0c00575d29210fba2f76ccb018fbae0942330c10a8d6f04a6903c88a67ed",
+  "url": "https://alphafold.ebi.ac.uk/api/prediction/P51608-2"
+ },
+ "afdb/api_P51608.json": {
+  "accessed": "2026-12-19",
+  "bytes": 5008,
+  "headers": {},
+  "sha256": "d643e13ae1f82441f0c572b7c8a1175cf004cc1ef3f486bd16b4f99b72b4441a",
+  "url": "https://alphafold.ebi.ac.uk/api/prediction/P51608"
+ },
+ "clinvar/esearch_MECP2_00000.json": {
+  "accessed": "2026-12-19",
+  "bytes": 24846,
+  "headers": {},
+  "sha256": "4c6a43308faa8f03fc44fb90fc783d362a5f2c40679cf11726a90b9dbb19f3a8",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=clinvar&term=MECP2%5Bgene%5D&retmode=json&retmax=10000&retstart=0"
+ },
+ "clinvar/esummary_000.json": {
+  "accessed": "2026-12-19",
+  "bytes": 3497206,
+  "headers": {},
+  "sha256": "ad9dd85426341e127f53b55b12f2d5b3559cee4660c3bd4ea282c6acac323424",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+ },
+ "clinvar/esummary_001a.json": {
+  "accessed": "2026-12-19",
+  "bytes": 546967,
+  "headers": {},
+  "sha256": "37be24db9460ebfb819950f2b8acabd2911f5cf3d07260378543a074b1280563",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+ },
+ "clinvar/esummary_001baa.json": {
+  "accessed": "2026-12-19",
+  "bytes": 3902850,
+  "headers": {},
+  "sha256": "c86c4a722851c5efe4f1c340d37adfe4d5b31f28df7a1885ac04b410c1559790",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+ },
+ "clinvar/esummary_001bab.json": {
+  "accessed": "2026-12-19",
+  "bytes": 4259528,
+  "headers": {},
+  "sha256": "3c612ccc6d15d628b2b2d483006f0600cf0b7bea139aeed7f098b9678c52129d",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+ },
+ "clinvar/esummary_001bb.json": {
+  "accessed": "2026-12-19",
+  "bytes": 1488980,
+  "headers": {},
+  "sha256": "66fc93718bc21e45338a0b3a0c3eb0f86bc6d109ae610d2ad5169f5ab1251610",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+ },
+ "clinvar/esummary_002.json": {
+  "accessed": "2026-12-19",
+  "bytes": 2968273,
+  "headers": {},
+  "sha256": "f10e50f88ae44c8163ccc0759ed57438283dd6fa7466b7634e2aba1d1ac5388d",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+ },
+ "clinvar/esummary_003.json": {
+  "accessed": "2026-12-19",
+  "bytes": 1737714,
+  "headers": {},
+  "sha256": "9689ebab5836994ffb706791630b7d8548ff6b224e0339c47be18715caf03cc0",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+ },
+ "clinvar/esummary_004.json": {
+  "accessed": "2026-12-19",
+  "bytes": 1273299,
+  "headers": {},
+  "sha256": "436f55b685cf413d9aca71fcf6a7283e1be0287a905cb1fb68f17b53cadb5020",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+ },
+ "clinvar/esummary_005.json": {
+  "accessed": "2026-12-19",
+  "bytes": 1306420,
+  "headers": {},
+  "sha256": "af9f1e4de11097b6bbb12e2522f01b23d31290107adb8f91e9abdb8895986ae0",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+ },
+ "clinvar/esummary_006.json": {
+  "accessed": "2026-12-19",
+  "bytes": 897398,
+  "headers": {},
+  "sha256": "f0ba0fd2eb03b1b94e0fb0a8ce89e55f53b685fc4cb28776e357802a4fdc6a27",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+ },
+ "clinvar_vcv/vcv_000.xml": {
+  "accessed": "2026-12-20",
+  "bytes": 2633294,
+  "note": "full ClinVar records (VCV XML) of the 61 MBD/NID variants, for the check of male mosaicism",
+  "sha256": "2e6c5e049733ad7763fe6dcc76a7bd4e92af7f9546a788d67aa3ed3cb57b895a",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=11809,11811,11814,11823,11824,11835,11844,36494,36495,95196,143524,143526,143533,143534,143535,143540,143541,143546,143549,143550"
+ },
+ "clinvar_vcv/vcv_020.xml": {
+  "accessed": "2026-12-20",
+  "bytes": 1063941,
+  "note": "full ClinVar records (VCV XML) of the 61 MBD/NID variants, for the check of male mosaicism",
+  "sha256": "1a6e0496e8ad230fdef37facaa72cf0b6add21e9f38f1d4df7a089e04fe11ce3",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=143552,143554,143556,143559,143560,143562,143563,143564,143569,143578,143579,143583,143585,143589,143590,143598,143716,143724,143734,143735"
+ },
+ "clinvar_vcv/vcv_040.xml": {
+  "accessed": "2026-12-20",
+  "bytes": 935108,
+  "note": "full ClinVar records (VCV XML) of the 61 MBD/NID variants, for the check of male mosaicism",
+  "sha256": "083cb6b3e99eefaaec1b8c0cbcc35d4b22530877865d0b1c8aebeda604471aed",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=143736,143737,143738,143742,143743,143745,143746,143747,143749,156671,375525,420031,444834,547516,590069,655729,717385,1027605,1131428,1679147"
+ },
+ "clinvar_vcv/vcv_060.xml": {
+  "accessed": "2026-12-20",
+  "bytes": 86183,
+  "note": "full ClinVar records (VCV XML) of the 61 MBD/NID variants, for the check of male mosaicism",
+  "sha256": "78f1b351aee5efe2d0f554741d1082ca350e30d12354ce022de8fb5d745ef05b",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&rettype=vcv&is_variationid=true&id=2135175,2505626,3066414"
+ },
+ "pdb/1QK9.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 3574891,
+  "headers": {
+   "Last-Modified": "Mon, 22 Sep 2025 00:29:42 GMT"
+  },
+  "sha256": "945e4aa246171cb47d97c9fac77d5cd4be21f0d44bf83a3a37284713690baa67",
+  "url": "https://files.rcsb.org/download/1QK9.cif"
+ },
+ "pdb/1QK9_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 12983,
+  "headers": {},
+  "sha256": "1a5c95a02293c3b804c6f861812f43c9c0be9855d60a8b11da7757d0f007719e",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/1QK9"
+ },
+ "pdb/1UB1.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 1821209,
+  "headers": {
+   "Last-Modified": "Mon, 22 Sep 2025 00:38:57 GMT"
+  },
+  "sha256": "7be257cd1eb9afd972beff05815aeb5dc3a3195bd7c1e28e6221b7c8f8ee5575",
+  "url": "https://files.rcsb.org/download/1UB1.cif"
+ },
+ "pdb/1UB1_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 10279,
+  "headers": {},
+  "sha256": "111c96d76dc7afb5c6c6a4704132f364055efd6c1b41cf1e4abc0c2d3f30438c",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/1UB1"
+ },
+ "pdb/3C2I.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 360816,
+  "headers": {
+   "Last-Modified": "Sun, 21 Sep 2025 23:49:28 GMT"
+  },
+  "sha256": "3e1eaf02de76e9f5257852d50ed7dd8b330cc70ce6b81b5f0c8204c008b44117",
+  "url": "https://files.rcsb.org/download/3C2I.cif"
+ },
+ "pdb/3C2I_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 19290,
+  "headers": {},
+  "sha256": "e201da408c1a8ddb3fd335e6d23b62f457da59a6772e7bd935942d3d2c7428a2",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/3C2I"
+ },
+ "pdb/5BT2.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 370338,
+  "headers": {
+   "Last-Modified": "Sun, 21 Sep 2025 23:48:44 GMT"
+  },
+  "sha256": "3359f1bde8ac41745df80c43bc1e11323bd7e9618db7517846b527339beba6f4",
+  "url": "https://files.rcsb.org/download/5BT2.cif"
+ },
+ "pdb/5BT2_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 13630,
+  "headers": {},
+  "sha256": "53710ebd3bcc99086bd7bbae85f1d1400479d439d8b01b8f01a6ef3e9835ceec",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/5BT2"
+ },
+ "pdb/5NAF.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 2026070,
+  "headers": {
+   "Last-Modified": "Mon, 22 Sep 2025 00:20:41 GMT"
+  },
+  "sha256": "99faf530c03907b8d11b5d8a8d8054fbfc1a8ee503fc6faf3a1add1479d24ee1",
+  "url": "https://files.rcsb.org/download/5NAF.cif"
+ },
+ "pdb/5NAF_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 12983,
+  "headers": {},
+  "sha256": "9d16547602863ffc2e1952271f1ccf9680d68d12b3bc2410bd268a7059b83f05",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/5NAF"
+ },
+ "pdb/6C1Y.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 493850,
+  "headers": {
+   "Last-Modified": "Sun, 21 Sep 2025 23:49:25 GMT"
+  },
+  "sha256": "0ab8a37e305e29e6dab1c463d0c87498948b5a84617c74cad4c4fc57dcbced36",
+  "url": "https://files.rcsb.org/download/6C1Y.cif"
+ },
+ "pdb/6C1Y_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 16025,
+  "headers": {},
+  "sha256": "44633ec9915d9d8874b63e43b9204a12eff8ff3d5a967e36458a8f54b6b46320",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/6C1Y"
+ },
+ "pdb/6OGJ.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 410532,
+  "headers": {
+   "Last-Modified": "Mon, 22 Sep 2025 00:23:43 GMT"
+  },
+  "sha256": "919c16ebb0a37170f0d8992e311ebcaa509daf4089fb449fbe59ab645d5c51f1",
+  "url": "https://files.rcsb.org/download/6OGJ.cif"
+ },
+ "pdb/6OGJ_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 14653,
+  "headers": {},
+  "sha256": "960f569b4849cf8a5e502c9ac5b2c0ad593196f97ff33325124476990e9001e9",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/6OGJ"
+ },
+ "pdb/6OGK.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 313065,
+  "headers": {
+   "Last-Modified": "Sat, 18 Oct 2025 05:10:15 GMT"
+  },
+  "sha256": "e8b25a23494a238d4a9003ec4b127dac49071f502b55435cfc45c9dc00c4eb24",
+  "url": "https://files.rcsb.org/download/6OGK.cif"
+ },
+ "pdb/6OGK_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 20104,
+  "headers": {},
+  "sha256": "86621999754b73a3eb575df803fc141de6cb5fc5c949f767bbf81094f3ca16a2",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/6OGK"
+ },
+ "pdb/6YWW.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 372713,
+  "headers": {
+   "Last-Modified": "Mon, 22 Sep 2025 00:50:18 GMT"
+  },
+  "sha256": "fc9710521a75999d41a5317f25ece2d0a82974607201c898432cca4b1ac879c5",
+  "url": "https://files.rcsb.org/download/6YWW.cif"
+ },
+ "pdb/6YWW_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 14096,
+  "headers": {},
+  "sha256": "47183988ccf7d810c7011c2779a80bb3918f30b31a4a345fa8d939e84073db77",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/6YWW"
+ },
+ "pdb/9RPP.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 396664,
+  "headers": {
+   "Last-Modified": "Sat, 11 Jul 2026 13:12:38 GMT"
+  },
+  "sha256": "d516e1e7c8140e8f169c361ace39baddcea3c62d2fe7e6292f70098f866cf722",
+  "url": "https://files.rcsb.org/download/9RPP.cif"
+ },
+ "pdb/9RPP_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 10396,
+  "headers": {},
+  "sha256": "6f844ec60a48b48c37e738b18c12cebcd182be9b2c4de6d240b18f4c52c5b777",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/9RPP"
+ },
+ "pdb/9RPQ.cif": {
+  "accessed": "2026-12-19",
+  "bytes": 399612,
+  "headers": {
+   "Last-Modified": "Sat, 11 Jul 2026 13:12:38 GMT"
+  },
+  "sha256": "7c33637798553193959fc98066d077c48651ba85d6b548d5901ff830d5734a97",
+  "url": "https://files.rcsb.org/download/9RPQ.cif"
+ },
+ "pdb/9RPQ_entry.json": {
+  "accessed": "2026-12-19",
+  "bytes": 10347,
+  "headers": {},
+  "sha256": "2b48cced81ce97435097133c2923ca6d670955a168500d74211a2f6089265294",
+  "url": "https://data.rcsb.org/rest/v1/core/entry/9RPQ"
+ },
+ "uniprot/A0A3Q1M211.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 597,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "b35b5842d5178071cb9f0706ce8a84cfae08b2b21b170bb3bd19e7fda5a761e5",
+  "url": "https://rest.uniprot.org/uniprotkb/A0A3Q1M211.fasta"
+ },
+ "uniprot/A0A8I3SAQ1.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 609,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "b3b2de3a9d77f1a9e4144313995940b6f1d484dbe89d4a210e4f0c808059cbbb",
+  "url": "https://rest.uniprot.org/uniprotkb/A0A8I3SAQ1.fasta"
+ },
+ "uniprot/B4F6Y0.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 576,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "cc2ea58e6d5fdd586ff5f1972ec978456c1c8ad6cf4564d9d973b063cd88655e",
+  "url": "https://rest.uniprot.org/uniprotkb/B4F6Y0.fasta"
+ },
+ "uniprot/O42403.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 457,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "ea06939696e3018a1454150d7535f4ff4af1f6068963dfb8f2b13eb6d65cbfc3",
+  "url": "https://rest.uniprot.org/uniprotkb/O42403.fasta"
+ },
+ "uniprot/O95243.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 690,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "d17cbeb0cd7b4e7fd0cc4523087ed0b951c32ac53c2ea1580f95438cf9cb5f63",
+  "url": "https://rest.uniprot.org/uniprotkb/O95243.fasta"
+ },
+ "uniprot/O95983.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 396,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "69eb8296bb42e088512afcb195b9e6dbf3fae17602fee4ea792fe5c651ab9761",
+  "url": "https://rest.uniprot.org/uniprotkb/O95983.fasta"
+ },
+ "uniprot/P51608-2.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 607,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "15330b4b56d4fa953122742f2c843a40512b01650800915cc790d74a2a8feed9",
+  "url": "https://rest.uniprot.org/uniprotkb/P51608-2.fasta"
+ },
+ "uniprot/P51608.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 590,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "2abad96ebc5f7a0f58115bc1f15f02693513a71d33eb9942022c8110b9b0e253",
+  "url": "https://rest.uniprot.org/uniprotkb/P51608.fasta"
+ },
+ "uniprot/P51608.json": {
+  "accessed": "2026-12-19",
+  "bytes": 139165,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "433454a143a9711c0cf3862a42c318b755b139049a030ebb4cb9a76b267f67f5",
+  "url": "https://rest.uniprot.org/uniprotkb/P51608.json"
+ },
+ "uniprot/Q00566.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 600,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "9e7e72f4d3ea52eafc1919ea7b9c18b2c5258488f216443718836868562de11c",
+  "url": "https://rest.uniprot.org/uniprotkb/Q00566.fasta"
+ },
+ "uniprot/Q7T2T7.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 628,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "ad704d04946893ca2022ed2e0f78dec439504191df67cdfb85feaf1e66936480",
+  "url": "https://rest.uniprot.org/uniprotkb/Q7T2T7.fasta"
+ },
+ "uniprot/Q9UBB5.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 518,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "b5c8f41d5b0134118389502e87e2b6499a2104aa5db733facbdbdb3186ca4ade",
+  "url": "https://rest.uniprot.org/uniprotkb/Q9UBB5.fasta"
+ },
+ "uniprot/Q9UIS9.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 716,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "bd5d62f4a945b8011b43c5f35e295dfd88e5985ecf70d1696522dd5f5ce53619",
+  "url": "https://rest.uniprot.org/uniprotkb/Q9UIS9.fasta"
+ },
+ "uniprot/Q9YGC6.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 575,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "2d17a46f8a1a470b31bc272cad031360d7eb2176784e61ff592ea633de2dfb0f",
+  "url": "https://rest.uniprot.org/uniprotkb/Q9YGC6.fasta"
+ },
+ "uniprot/Q9Z2D6.fasta": {
+  "accessed": "2026-12-19",
+  "bytes": 589,
+  "headers": {
+   "X-UniProt-Release": "2026_04",
+   "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "sha256": "01d4d50377c47ace54e87f9d1ab339720e22f453095b0445f21ed12ce591b6a3",
+  "url": "https://rest.uniprot.org/uniprotkb/Q9Z2D6.fasta"
+ }
+}

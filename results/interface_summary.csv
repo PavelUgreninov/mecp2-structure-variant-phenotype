@@ -1,0 +1,18 @@
+pdb,chain,copy,partner,kind,resolution,interface_residues,polar_contacts,hbonds,salt_bridges,hydrophobic_contacts,hydrophobic_residues,base_contact_residues,backbone_contact_residues,methyl_contact_residues,bridging_waters,waters_in_entry,bsa_mecp2,bsa_partner,bsa_total,supported_interface_residues,iptm,iptm_range
+3C2I,A,0,DNA mCG,experimental,2.5,15,13,12,2,2,1,3,14,123;133;135;145,8,47,654.7,643.6,1298.3,,,
+5BT2,A,0,DNA mCG,experimental,2.2,15,11,10,1,1,1,4,13,123;133;135;145,18,141,643.8,641.1,1284.9,,,
+6C1Y,A,0,DNA mCG,experimental,2.3,16,12,12,0,1,1,4,14,123;133;135;145,0,0,604.6,608.5,1213.1,,,
+6C1Y,B,1,DNA mCG,experimental,2.3,14,15,15,0,0,0,3,13,123;133;145;146,0,0,546.4,565.9,1112.2,,,
+6OGJ,A,0,DNA CA,experimental,1.8,15,15,15,1,0,0,3,13,,4,41,587.8,609.5,1197.3,,,
+6OGJ,B,1,DNA CA,experimental,1.8,13,11,11,1,1,1,1,13,,5,41,441.7,515.0,956.7,,,
+6OGK,A,0,DNA mCA,experimental,1.65,14,16,16,3,0,0,3,12,145,5,56,547.1,563.2,1110.3,,,
+6YWW,A,0,DNA hmCA,experimental,2.102,18,19,17,3,0,0,4,15,145,1,82,598.3,638.1,1236.4,,,
+9RPP,A,0,DNA hmCA,experimental,2.18,16,16,15,1,0,0,4,13,145;146,6,82,680.8,720.0,1400.8,,,
+9RPQ,A,0,DNA hmCA,experimental,1.92,16,18,18,2,0,0,4,13,145,7,84,590.4,640.3,1230.7,,,
+5NAF,E,0,TBLR1,experimental,2.493,8,10,9,7,15,5,0,0,,1,514,593.1,473.5,1066.6,,,
+5NAF,F,1,TBLR1,experimental,2.493,7,7,6,5,16,6,0,0,,1,514,571.8,478.8,1050.6,,,
+AF3_e2_mCG,A,0,DNA mCG,predicted,,31,29,22,4,1,1,8,28,123;133;135;145,0,0,1626.2,1571.2,3197.4,14,0.89,0.87–0.89
+AF3_e2_CG,A,0,DNA CG,predicted,,21,24,23,7,0,0,4,19,,0,0,1020.1,1010.0,2030.1,0,0.7,0.65–0.70
+AF3_e1_mCG,A,0,DNA mCG,predicted,,34,65,47,4,1,1,8,30,123;133;135;145,0,0,2006.5,1741.9,3748.4,11,0.89,0.88–0.89
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,predicted,,22,24,23,3,0,0,5,19,123;133;145,0,0,1083.8,990.6,2074.4,2,0.74,0.65–0.77
+AF3_e1_mCG_TBLR1,A,0,TBLR1,predicted,,17,27,25,18,13,5,0,0,,0,0,1695.8,1522.4,3218.1,0,0.3,0.24–0.30

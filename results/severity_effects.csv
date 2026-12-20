@@ -1,0 +1,11 @@
+group,type,change_e1,change_e2,hgvs_c,clinvar,dbsnp,structural_class,nmd,domains_kept,domains_cut_or_hit,domains_lost,cuddapah_n,cuddapah_mean,cuddapah_sd,cuddapah_rest_mean,g_cuddapah,ci_low,ci_high,frullanti_tier,neul_n,g_neul,neul_ci_low,neul_ci_high
+R106W,missense,p.Arg118Trp,p.Arg106Trp,c.352C>T,VCV000011814,rs28934907,buried core,,,MBD,,23,24.5,5.8,23.02,0.21,-0.205,0.625,2,,,,
+R133C,missense,p.Arg145Cys,p.Arg133Cys,c.433C>T,VCV000011809,rs28934904,DNA interface,,,MBD,,40,18.0,6.2,23.33,-0.764,-1.084,-0.444,1,12,-0.844,-1.429,-0.258
+T158M,missense,p.Thr170Met,p.Thr158Met,c.509C>T,VCV000011811,rs28934906,DNA interface,,,MBD,,91,23.4,6.6,23.01,0.055,-0.164,0.273,2,30,-0.131,-0.515,0.252
+R306C,missense,p.Arg318Cys,p.Arg306Cys,c.952C>T,VCV000011824,rs28935468,TBLR1 interface,,,TRD;NID,,50,19.0,5.5,23.33,-0.62,-0.908,-0.332,2,21,-0.25,-0.698,0.199
+R168X,nonsense,p.Arg180Ter,p.Arg168Ter,c.538C>T,VCV000011828,rs61748421,stop before the TBLR1 interface,escapes,NTD;MBD,ID,TRD;NID;CTD;AT1;AT2;AT3;NLS,87,25.7,6.7,22.73,0.423,0.2,0.647,3,29,0.749,0.355,1.144
+R255X,nonsense,p.Arg267Ter,p.Arg255Ter,c.799C>T,VCV000011829,rs61749721,stop before the TBLR1 interface,escapes,NTD;MBD;ID;AT1,TRD,NID;CTD;AT2;AT3;NLS,81,25.2,6.5,22.82,0.339,0.109,0.569,3,32,0.22,-0.153,0.593
+R270X,nonsense,p.Arg282Ter,p.Arg270Ter,c.844C>T,VCV000011815,rs61750240,stop before the TBLR1 interface,escapes,NTD;MBD;ID;AT1,TRD;AT2;NLS,NID;CTD;AT3,48,25.6,7.9,22.9,0.384,0.092,0.677,3,18,0.101,-0.38,0.582
+R294X,nonsense,p.Arg306Ter,p.Arg294Ter,c.916C>T,VCV000011819,rs61751362,stop before the TBLR1 interface,escapes,NTD;MBD;ID;AT1;AT2;NLS,TRD;NID,CTD;AT3,54,19.1,5.9,23.35,-0.608,-0.886,-0.33,2,14,-0.57,-1.112,-0.027
+CTERM,C-terminal truncation,frameshifts after the NID,frameshifts after the NID,,,,stop after the TBLR1 interface,escapes,NTD;MBD;ID;TRD;NID;AT1;AT2;AT3;NLS,CTD,,74,21.3,6.3,23.24,-0.275,-0.515,-0.036,1,17,-0.543,-1.039,-0.047
+LARGEDEL,large deletion,exon or whole-gene deletions,exon or whole-gene deletions,,,,no protein,,,,NTD;MBD;ID;TRD;NID;CTD;AT1;AT2;AT3;NLS,74,25.3,6.8,22.83,0.351,0.111,0.591,3,17,0.537,0.041,1.033

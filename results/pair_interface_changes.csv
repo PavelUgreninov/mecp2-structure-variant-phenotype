@@ -1,0 +1,8 @@
+reference,compared,change,lost,gained,interface_residues_ref,interface_residues_cmp,polar_contacts_ref,polar_contacts_cmp,hbonds_ref,hbonds_cmp,salt_bridges_ref,salt_bridges_cmp,hydrophobic_contacts_ref,hydrophobic_contacts_cmp,bridging_waters_ref,bridging_waters_cmp,bsa_total_ref,bsa_total_cmp,resolution_ref,resolution_cmp
+6OGK,6OGJ,mCA → unmethylated CA,R174,V171;T172,14,15,16,15,16,15,3,1,0,0,5,4,1110.3,1197.3,1.65,1.8
+6OGK,3C2I,mCA → mCG,K147;R174,K131;F169;V171,14,15,16,13,16,12,3,2,0,2,5,8,1110.3,1298.3,1.65,2.5
+6OGK,6YWW,mCA → 5hmC CA,,K131;K142;V171;T172,14,18,16,19,16,17,3,3,0,0,5,1,1110.3,1236.4,1.65,2.102
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",S128,Y135,15,15,13,11,12,10,2,1,2,1,8,18,1298.3,1284.9,2.5,2.2
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",S128;A143,K131,16,15,12,11,12,10,0,1,1,1,0,18,1213.1,1284.9,2.3,2.2
+6YWW,9RPP,wild type → S146C,K121;K147;R174,G173,18,16,19,16,17,15,3,1,0,0,1,6,1236.4,1400.8,2.102,2.18
+6YWW,9RPQ,wild type → P164R,K142;R174,,18,16,19,18,17,18,3,2,0,0,1,7,1236.4,1230.7,2.102,1.92

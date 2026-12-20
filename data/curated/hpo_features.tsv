@@ -1,0 +1,4 @@
+feature	neul2008_column	hpo_id	hpo_label	mapping
+cannot walk alone	walks_alone_pct	HP:0002540	Inability to walk	100 - % who walk alone; exact for never acquired, approximate for lost
+no functional hand use	uses_hands_pct	HP:6001482	Loss of acquired purposeful hand skills	100 - % who use hands; approximate (includes never acquired)
+no words	uses_words_pct	HP:0001344	Absent speech	100 - % who use words

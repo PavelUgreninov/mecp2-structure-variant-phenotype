@@ -1,0 +1,576 @@
+reference,compared,change,e1,e2,deviation,ss_reference,ss_compared
+6OGK,6OGJ,mCA → unmethylated CA,105,93,0.62,other,other
+6OGK,6OGJ,mCA → unmethylated CA,106,94,0.44,other,other
+6OGK,6OGJ,mCA → unmethylated CA,107,95,0.48,other,other
+6OGK,6OGJ,mCA → unmethylated CA,108,96,0.41,other,other
+6OGK,6OGJ,mCA → unmethylated CA,109,97,0.3,other,other
+6OGK,6OGJ,mCA → unmethylated CA,110,98,0.74,other,other
+6OGK,6OGJ,mCA → unmethylated CA,111,99,0.61,other,other
+6OGK,6OGJ,mCA → unmethylated CA,112,100,0.08,other,other
+6OGK,6OGJ,mCA → unmethylated CA,113,101,0.12,other,other
+6OGK,6OGJ,mCA → unmethylated CA,114,102,0.64,other,other
+6OGK,6OGJ,mCA → unmethylated CA,115,103,0.34,other,other
+6OGK,6OGJ,mCA → unmethylated CA,116,104,0.29,other,other
+6OGK,6OGJ,mCA → unmethylated CA,117,105,0.27,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,118,106,0.24,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,119,107,0.29,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,120,108,0.36,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,121,109,0.45,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,122,110,0.51,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,123,111,0.43,other,other
+6OGK,6OGJ,mCA → unmethylated CA,124,112,0.5,other,other
+6OGK,6OGJ,mCA → unmethylated CA,125,113,0.55,other,other
+6OGK,6OGJ,mCA → unmethylated CA,126,114,0.51,other,other
+6OGK,6OGJ,mCA → unmethylated CA,127,115,0.46,other,other
+6OGK,6OGJ,mCA → unmethylated CA,128,116,0.39,other,other
+6OGK,6OGJ,mCA → unmethylated CA,129,117,0.43,other,other
+6OGK,6OGJ,mCA → unmethylated CA,130,118,0.48,other,other
+6OGK,6OGJ,mCA → unmethylated CA,131,119,0.37,other,other
+6OGK,6OGJ,mCA → unmethylated CA,132,120,0.32,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,133,121,0.2,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,134,122,0.32,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,135,123,0.35,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,136,124,0.27,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,137,125,0.25,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,138,126,0.19,other,other
+6OGK,6OGJ,mCA → unmethylated CA,139,127,0.29,other,other
+6OGK,6OGJ,mCA → unmethylated CA,140,128,0.62,other,other
+6OGK,6OGJ,mCA → unmethylated CA,141,129,0.62,other,other
+6OGK,6OGJ,mCA → unmethylated CA,142,130,0.16,other,other
+6OGK,6OGJ,mCA → unmethylated CA,143,131,0.16,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,144,132,0.13,strand,strand
+6OGK,6OGJ,mCA → unmethylated CA,145,133,0.4,other,other
+6OGK,6OGJ,mCA → unmethylated CA,146,134,0.36,other,other
+6OGK,6OGJ,mCA → unmethylated CA,147,135,0.26,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,148,136,0.35,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,149,137,0.16,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,150,138,0.16,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,151,139,0.25,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,152,140,0.24,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,153,141,0.22,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,154,142,0.26,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,155,143,0.44,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,156,144,0.4,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,157,145,0.3,other,other
+6OGK,6OGJ,mCA → unmethylated CA,158,146,0.37,other,other
+6OGK,6OGJ,mCA → unmethylated CA,159,147,0.14,other,other
+6OGK,6OGJ,mCA → unmethylated CA,160,148,0.38,other,other
+6OGK,6OGJ,mCA → unmethylated CA,161,149,0.76,other,other
+6OGK,6OGJ,mCA → unmethylated CA,162,150,0.22,other,other
+6OGK,6OGJ,mCA → unmethylated CA,163,151,0.58,other,other
+6OGK,6OGJ,mCA → unmethylated CA,164,152,0.29,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,165,153,0.21,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,166,154,0.29,helix,helix
+6OGK,6OGJ,mCA → unmethylated CA,167,155,0.17,other,other
+6OGK,6OGJ,mCA → unmethylated CA,168,156,0.34,other,other
+6OGK,6OGJ,mCA → unmethylated CA,169,157,0.27,other,other
+6OGK,6OGJ,mCA → unmethylated CA,170,158,0.28,other,other
+6OGK,6OGJ,mCA → unmethylated CA,171,159,0.38,other,other
+6OGK,6OGJ,mCA → unmethylated CA,172,160,0.43,other,other
+6OGK,6OGJ,mCA → unmethylated CA,173,161,0.81,other,other
+6OGK,6OGJ,mCA → unmethylated CA,174,162,1.63,other,other
+6OGK,6OGJ,mCA → unmethylated CA,175,163,5.3,other,other
+6OGK,6OGJ,mCA → unmethylated CA,176,164,9.47,other,other
+6OGK,6OGJ,mCA → unmethylated CA,177,165,10.59,other,other
+6OGK,1QK9,DNA-bound → free (NMR),102,90,8.72,other,other
+6OGK,1QK9,DNA-bound → free (NMR),103,91,7.0,other,other
+6OGK,1QK9,DNA-bound → free (NMR),104,92,3.75,other,other
+6OGK,1QK9,DNA-bound → free (NMR),105,93,2.78,other,other
+6OGK,1QK9,DNA-bound → free (NMR),106,94,4.5,other,other
+6OGK,1QK9,DNA-bound → free (NMR),107,95,3.72,other,other
+6OGK,1QK9,DNA-bound → free (NMR),108,96,3.77,other,other
+6OGK,1QK9,DNA-bound → free (NMR),109,97,3.55,other,strand
+6OGK,1QK9,DNA-bound → free (NMR),110,98,3.85,other,other
+6OGK,1QK9,DNA-bound → free (NMR),111,99,3.78,other,other
+6OGK,1QK9,DNA-bound → free (NMR),112,100,1.55,other,other
+6OGK,1QK9,DNA-bound → free (NMR),113,101,1.52,other,other
+6OGK,1QK9,DNA-bound → free (NMR),114,102,1.68,other,other
+6OGK,1QK9,DNA-bound → free (NMR),115,103,1.92,other,other
+6OGK,1QK9,DNA-bound → free (NMR),116,104,1.9,other,other
+6OGK,1QK9,DNA-bound → free (NMR),117,105,1.64,strand,strand
+6OGK,1QK9,DNA-bound → free (NMR),118,106,1.09,strand,strand
+6OGK,1QK9,DNA-bound → free (NMR),119,107,1.14,strand,strand
+6OGK,1QK9,DNA-bound → free (NMR),120,108,0.99,strand,strand
+6OGK,1QK9,DNA-bound → free (NMR),121,109,0.71,strand,other
+6OGK,1QK9,DNA-bound → free (NMR),122,110,0.89,strand,other
+6OGK,1QK9,DNA-bound → free (NMR),123,111,0.82,other,other
+6OGK,1QK9,DNA-bound → free (NMR),124,112,3.55,other,other
+6OGK,1QK9,DNA-bound → free (NMR),125,113,2.89,other,other
+6OGK,1QK9,DNA-bound → free (NMR),126,114,2.77,other,other
+6OGK,1QK9,DNA-bound → free (NMR),127,115,1.97,other,other
+6OGK,1QK9,DNA-bound → free (NMR),128,116,2.31,other,other
+6OGK,1QK9,DNA-bound → free (NMR),129,117,1.68,other,other
+6OGK,1QK9,DNA-bound → free (NMR),130,118,1.03,other,other
+6OGK,1QK9,DNA-bound → free (NMR),131,119,1.21,other,other
+6OGK,1QK9,DNA-bound → free (NMR),132,120,0.92,strand,other
+6OGK,1QK9,DNA-bound → free (NMR),133,121,0.77,strand,other
+6OGK,1QK9,DNA-bound → free (NMR),134,122,0.76,strand,strand
+6OGK,1QK9,DNA-bound → free (NMR),135,123,1.18,strand,strand
+6OGK,1QK9,DNA-bound → free (NMR),136,124,1.4,strand,strand
+6OGK,1QK9,DNA-bound → free (NMR),137,125,1.66,strand,strand
+6OGK,1QK9,DNA-bound → free (NMR),138,126,1.73,other,strand
+6OGK,1QK9,DNA-bound → free (NMR),139,127,2.68,other,other
+6OGK,1QK9,DNA-bound → free (NMR),140,128,3.05,other,other
+6OGK,1QK9,DNA-bound → free (NMR),141,129,2.43,other,other
+6OGK,1QK9,DNA-bound → free (NMR),142,130,1.75,other,strand
+6OGK,1QK9,DNA-bound → free (NMR),143,131,1.67,strand,strand
+6OGK,1QK9,DNA-bound → free (NMR),144,132,0.82,strand,strand
+6OGK,1QK9,DNA-bound → free (NMR),145,133,1.13,other,other
+6OGK,1QK9,DNA-bound → free (NMR),146,134,1.81,other,other
+6OGK,1QK9,DNA-bound → free (NMR),147,135,2.1,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),148,136,2.18,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),149,137,1.44,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),150,138,0.85,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),151,139,1.08,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),152,140,1.41,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),153,141,1.21,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),154,142,1.14,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),155,143,1.15,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),156,144,1.1,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),157,145,0.94,other,helix
+6OGK,1QK9,DNA-bound → free (NMR),158,146,1.16,other,other
+6OGK,1QK9,DNA-bound → free (NMR),159,147,1.11,other,other
+6OGK,1QK9,DNA-bound → free (NMR),160,148,1.74,other,other
+6OGK,1QK9,DNA-bound → free (NMR),161,149,1.52,other,other
+6OGK,1QK9,DNA-bound → free (NMR),162,150,1.03,other,other
+6OGK,1QK9,DNA-bound → free (NMR),163,151,0.92,other,other
+6OGK,1QK9,DNA-bound → free (NMR),164,152,0.69,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),165,153,0.96,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),166,154,0.99,helix,helix
+6OGK,1QK9,DNA-bound → free (NMR),167,155,0.99,other,other
+6OGK,1QK9,DNA-bound → free (NMR),168,156,2.02,other,other
+6OGK,1QK9,DNA-bound → free (NMR),169,157,1.38,other,other
+6OGK,1QK9,DNA-bound → free (NMR),170,158,1.28,other,other
+6OGK,1QK9,DNA-bound → free (NMR),171,159,1.54,other,other
+6OGK,1QK9,DNA-bound → free (NMR),172,160,2.02,other,other
+6OGK,1QK9,DNA-bound → free (NMR),173,161,2.48,other,other
+6OGK,1QK9,DNA-bound → free (NMR),174,162,3.33,other,other
+6OGK,1QK9,DNA-bound → free (NMR),175,163,4.08,other,other
+6OGK,1QK9,DNA-bound → free (NMR),176,164,5.29,other,other
+6OGK,3C2I,mCA → mCG,103,91,3.73,other,other
+6OGK,3C2I,mCA → mCG,104,92,0.62,other,other
+6OGK,3C2I,mCA → mCG,105,93,0.25,other,other
+6OGK,3C2I,mCA → mCG,106,94,0.24,other,other
+6OGK,3C2I,mCA → mCG,107,95,0.36,other,other
+6OGK,3C2I,mCA → mCG,108,96,0.39,other,other
+6OGK,3C2I,mCA → mCG,109,97,0.21,other,other
+6OGK,3C2I,mCA → mCG,110,98,0.77,other,other
+6OGK,3C2I,mCA → mCG,111,99,0.2,other,other
+6OGK,3C2I,mCA → mCG,112,100,0.31,other,other
+6OGK,3C2I,mCA → mCG,113,101,0.3,other,other
+6OGK,3C2I,mCA → mCG,114,102,0.49,other,other
+6OGK,3C2I,mCA → mCG,115,103,0.48,other,other
+6OGK,3C2I,mCA → mCG,116,104,0.23,other,other
+6OGK,3C2I,mCA → mCG,117,105,0.34,strand,strand
+6OGK,3C2I,mCA → mCG,118,106,0.2,strand,strand
+6OGK,3C2I,mCA → mCG,119,107,0.3,strand,strand
+6OGK,3C2I,mCA → mCG,120,108,0.42,strand,strand
+6OGK,3C2I,mCA → mCG,121,109,0.38,strand,strand
+6OGK,3C2I,mCA → mCG,122,110,0.47,strand,strand
+6OGK,3C2I,mCA → mCG,123,111,0.38,other,other
+6OGK,3C2I,mCA → mCG,124,112,0.36,other,other
+6OGK,3C2I,mCA → mCG,125,113,0.36,other,other
+6OGK,3C2I,mCA → mCG,126,114,0.32,other,other
+6OGK,3C2I,mCA → mCG,127,115,0.46,other,other
+6OGK,3C2I,mCA → mCG,128,116,0.5,other,other
+6OGK,3C2I,mCA → mCG,129,117,0.16,other,other
+6OGK,3C2I,mCA → mCG,130,118,0.37,other,other
+6OGK,3C2I,mCA → mCG,131,119,0.26,other,other
+6OGK,3C2I,mCA → mCG,132,120,0.41,strand,strand
+6OGK,3C2I,mCA → mCG,133,121,0.74,strand,strand
+6OGK,3C2I,mCA → mCG,134,122,0.6,strand,strand
+6OGK,3C2I,mCA → mCG,135,123,0.27,strand,strand
+6OGK,3C2I,mCA → mCG,136,124,0.21,strand,strand
+6OGK,3C2I,mCA → mCG,137,125,0.22,strand,strand
+6OGK,3C2I,mCA → mCG,138,126,0.87,other,other
+6OGK,3C2I,mCA → mCG,139,127,0.29,other,other
+6OGK,3C2I,mCA → mCG,140,128,0.56,other,other
+6OGK,3C2I,mCA → mCG,141,129,0.4,other,other
+6OGK,3C2I,mCA → mCG,142,130,0.37,other,other
+6OGK,3C2I,mCA → mCG,143,131,0.13,strand,strand
+6OGK,3C2I,mCA → mCG,144,132,0.2,strand,strand
+6OGK,3C2I,mCA → mCG,145,133,0.47,other,other
+6OGK,3C2I,mCA → mCG,146,134,0.39,other,other
+6OGK,3C2I,mCA → mCG,147,135,0.45,helix,helix
+6OGK,3C2I,mCA → mCG,148,136,0.5,helix,helix
+6OGK,3C2I,mCA → mCG,149,137,0.31,helix,helix
+6OGK,3C2I,mCA → mCG,150,138,0.17,helix,helix
+6OGK,3C2I,mCA → mCG,151,139,0.21,helix,helix
+6OGK,3C2I,mCA → mCG,152,140,0.29,helix,helix
+6OGK,3C2I,mCA → mCG,153,141,0.27,helix,helix
+6OGK,3C2I,mCA → mCG,154,142,0.11,helix,helix
+6OGK,3C2I,mCA → mCG,155,143,0.34,helix,helix
+6OGK,3C2I,mCA → mCG,156,144,0.66,helix,helix
+6OGK,3C2I,mCA → mCG,157,145,0.77,other,helix
+6OGK,3C2I,mCA → mCG,158,146,0.66,other,other
+6OGK,3C2I,mCA → mCG,159,147,0.64,other,other
+6OGK,3C2I,mCA → mCG,160,148,0.4,other,other
+6OGK,3C2I,mCA → mCG,161,149,0.45,other,other
+6OGK,3C2I,mCA → mCG,162,150,0.16,other,other
+6OGK,3C2I,mCA → mCG,163,151,0.37,other,other
+6OGK,3C2I,mCA → mCG,164,152,0.4,helix,other
+6OGK,3C2I,mCA → mCG,165,153,0.63,helix,other
+6OGK,3C2I,mCA → mCG,166,154,0.49,helix,other
+6OGK,3C2I,mCA → mCG,167,155,0.54,other,other
+6OGK,3C2I,mCA → mCG,168,156,0.35,other,other
+6OGK,3C2I,mCA → mCG,169,157,0.55,other,other
+6OGK,3C2I,mCA → mCG,170,158,0.34,other,other
+6OGK,3C2I,mCA → mCG,171,159,0.38,other,other
+6OGK,3C2I,mCA → mCG,172,160,0.32,other,other
+6OGK,3C2I,mCA → mCG,173,161,0.27,other,other
+6OGK,3C2I,mCA → mCG,174,162,0.68,other,other
+6OGK,6YWW,mCA → 5hmC CA,104,92,0.98,other,other
+6OGK,6YWW,mCA → 5hmC CA,105,93,0.68,other,other
+6OGK,6YWW,mCA → 5hmC CA,106,94,0.61,other,other
+6OGK,6YWW,mCA → 5hmC CA,107,95,0.55,other,other
+6OGK,6YWW,mCA → 5hmC CA,108,96,0.44,other,other
+6OGK,6YWW,mCA → 5hmC CA,109,97,0.24,other,other
+6OGK,6YWW,mCA → 5hmC CA,110,98,0.72,other,other
+6OGK,6YWW,mCA → 5hmC CA,111,99,0.6,other,other
+6OGK,6YWW,mCA → 5hmC CA,112,100,0.22,other,other
+6OGK,6YWW,mCA → 5hmC CA,113,101,0.56,other,other
+6OGK,6YWW,mCA → 5hmC CA,114,102,0.91,other,other
+6OGK,6YWW,mCA → 5hmC CA,115,103,0.4,other,other
+6OGK,6YWW,mCA → 5hmC CA,116,104,0.37,other,other
+6OGK,6YWW,mCA → 5hmC CA,117,105,1.19,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,118,106,0.99,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,119,107,0.54,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,120,108,0.54,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,121,109,1.01,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,122,110,1.06,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,123,111,1.03,other,other
+6OGK,6YWW,mCA → 5hmC CA,124,112,0.76,other,other
+6OGK,6YWW,mCA → 5hmC CA,125,113,0.62,other,other
+6OGK,6YWW,mCA → 5hmC CA,126,114,0.26,other,other
+6OGK,6YWW,mCA → 5hmC CA,127,115,0.69,other,other
+6OGK,6YWW,mCA → 5hmC CA,128,116,0.84,other,other
+6OGK,6YWW,mCA → 5hmC CA,129,117,0.88,other,other
+6OGK,6YWW,mCA → 5hmC CA,130,118,0.92,other,other
+6OGK,6YWW,mCA → 5hmC CA,131,119,0.56,other,other
+6OGK,6YWW,mCA → 5hmC CA,132,120,0.59,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,133,121,0.68,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,134,122,0.61,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,135,123,0.58,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,136,124,0.32,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,137,125,0.44,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,138,126,0.38,other,other
+6OGK,6YWW,mCA → 5hmC CA,139,127,0.27,other,other
+6OGK,6YWW,mCA → 5hmC CA,140,128,0.47,other,other
+6OGK,6YWW,mCA → 5hmC CA,141,129,0.63,other,other
+6OGK,6YWW,mCA → 5hmC CA,142,130,0.25,other,other
+6OGK,6YWW,mCA → 5hmC CA,143,131,0.15,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,144,132,0.16,strand,strand
+6OGK,6YWW,mCA → 5hmC CA,145,133,0.36,other,other
+6OGK,6YWW,mCA → 5hmC CA,146,134,0.38,other,other
+6OGK,6YWW,mCA → 5hmC CA,147,135,0.37,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,148,136,0.18,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,149,137,0.23,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,150,138,0.41,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,151,139,0.13,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,152,140,0.3,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,153,141,0.34,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,154,142,0.22,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,155,143,0.56,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,156,144,0.44,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,157,145,0.55,other,helix
+6OGK,6YWW,mCA → 5hmC CA,158,146,0.82,other,other
+6OGK,6YWW,mCA → 5hmC CA,159,147,0.84,other,other
+6OGK,6YWW,mCA → 5hmC CA,160,148,0.96,other,other
+6OGK,6YWW,mCA → 5hmC CA,161,149,1.84,other,other
+6OGK,6YWW,mCA → 5hmC CA,162,150,1.32,other,other
+6OGK,6YWW,mCA → 5hmC CA,163,151,0.77,other,other
+6OGK,6YWW,mCA → 5hmC CA,164,152,0.27,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,165,153,0.28,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,166,154,0.52,helix,helix
+6OGK,6YWW,mCA → 5hmC CA,167,155,0.42,other,other
+6OGK,6YWW,mCA → 5hmC CA,168,156,0.48,other,other
+6OGK,6YWW,mCA → 5hmC CA,169,157,0.51,other,other
+6OGK,6YWW,mCA → 5hmC CA,170,158,0.36,other,other
+6OGK,6YWW,mCA → 5hmC CA,171,159,0.4,other,other
+6OGK,6YWW,mCA → 5hmC CA,172,160,0.42,other,other
+6OGK,6YWW,mCA → 5hmC CA,173,161,1.39,other,other
+6OGK,6YWW,mCA → 5hmC CA,174,162,1.52,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",104,92,0.18,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",105,93,0.2,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",106,94,0.13,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",107,95,0.07,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",108,96,0.17,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",109,97,0.14,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",110,98,0.2,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",111,99,0.18,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",112,100,0.23,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",113,101,0.45,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",114,102,0.74,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",115,103,0.37,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",116,104,0.3,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",117,105,0.24,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",118,106,0.21,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",119,107,0.16,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",120,108,0.09,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",121,109,0.07,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",122,110,0.06,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",123,111,0.1,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",124,112,0.14,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",125,113,0.17,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",126,114,0.22,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",127,115,0.36,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",128,116,0.64,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",129,117,0.1,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",130,118,0.18,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",131,119,0.13,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",132,120,0.17,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",133,121,0.11,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",134,122,0.09,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",135,123,0.06,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",136,124,0.05,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",137,125,0.21,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",138,126,0.24,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",139,127,0.09,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",140,128,0.13,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",141,129,0.45,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",142,130,0.16,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",143,131,0.12,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",144,132,0.16,strand,strand
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",145,133,0.21,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",146,134,0.16,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",147,135,0.04,helix,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",148,136,0.15,helix,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",149,137,0.13,helix,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",150,138,0.23,helix,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",151,139,0.16,helix,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",152,140,0.15,helix,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",153,141,0.14,helix,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",154,142,0.19,helix,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",155,143,0.09,helix,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",156,144,0.23,helix,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",157,145,0.15,helix,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",158,146,0.13,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",159,147,0.32,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",160,148,0.66,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",161,149,0.87,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",162,150,0.24,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",163,151,0.08,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",164,152,0.25,other,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",165,153,0.25,other,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",166,154,0.08,other,helix
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",167,155,0.25,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",168,156,0.18,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",169,157,0.1,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",170,158,0.05,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",171,159,0.07,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",172,160,0.11,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",173,161,0.16,other,other
+3C2I,5BT2,"M152 (SeMet) → V152, same DNA",174,162,0.55,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",104,92,0.47,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",105,93,0.39,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",106,94,0.15,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",107,95,0.19,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",108,96,0.23,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",109,97,0.34,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",110,98,0.58,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",111,99,0.22,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",112,100,0.2,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",113,101,0.49,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",114,102,0.89,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",115,103,0.56,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",116,104,0.48,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",117,105,0.21,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",118,106,0.3,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",119,107,0.29,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",120,108,0.26,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",121,109,0.37,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",122,110,0.41,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",123,111,0.35,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",124,112,0.72,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",125,113,0.69,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",126,114,0.88,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",127,115,0.74,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",128,116,0.68,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",129,117,0.33,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",130,118,0.31,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",131,119,0.39,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",132,120,0.64,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",133,121,0.71,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",134,122,0.23,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",135,123,0.34,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",136,124,0.28,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",137,125,0.24,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",138,126,0.53,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",139,127,0.43,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",140,128,0.71,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",141,129,0.21,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",142,130,0.18,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",143,131,0.23,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",144,132,0.23,strand,strand
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",145,133,0.21,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",146,134,0.18,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",147,135,0.15,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",148,136,0.2,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",149,137,0.27,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",150,138,0.18,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",151,139,0.1,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",152,140,0.24,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",153,141,0.18,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",154,142,0.2,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",155,143,0.33,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",156,144,0.44,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",157,145,0.31,helix,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",158,146,0.63,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",159,147,0.31,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",160,148,0.55,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",161,149,0.76,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",162,150,0.49,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",163,151,0.27,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",164,152,0.29,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",165,153,0.26,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",166,154,0.24,helix,helix
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",167,155,0.16,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",168,156,0.11,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",169,157,0.21,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",170,158,0.14,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",171,159,0.15,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",172,160,0.21,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",173,161,0.12,other,other
+6C1Y,5BT2,"A152 → V152 (A152V), other mCG DNA",174,162,2.6,other,other
+6YWW,9RPP,wild type → S146C,104,92,0.37,other,other
+6YWW,9RPP,wild type → S146C,105,93,0.23,other,other
+6YWW,9RPP,wild type → S146C,106,94,0.21,other,other
+6YWW,9RPP,wild type → S146C,107,95,0.44,other,other
+6YWW,9RPP,wild type → S146C,108,96,0.62,other,other
+6YWW,9RPP,wild type → S146C,109,97,0.33,other,other
+6YWW,9RPP,wild type → S146C,110,98,0.52,other,other
+6YWW,9RPP,wild type → S146C,111,99,0.24,other,other
+6YWW,9RPP,wild type → S146C,112,100,0.32,other,other
+6YWW,9RPP,wild type → S146C,113,101,0.41,other,other
+6YWW,9RPP,wild type → S146C,114,102,0.53,other,other
+6YWW,9RPP,wild type → S146C,115,103,0.43,other,other
+6YWW,9RPP,wild type → S146C,116,104,0.27,other,other
+6YWW,9RPP,wild type → S146C,117,105,0.5,strand,strand
+6YWW,9RPP,wild type → S146C,118,106,0.52,strand,strand
+6YWW,9RPP,wild type → S146C,119,107,0.27,strand,strand
+6YWW,9RPP,wild type → S146C,120,108,0.4,strand,strand
+6YWW,9RPP,wild type → S146C,121,109,0.49,strand,strand
+6YWW,9RPP,wild type → S146C,122,110,0.53,strand,strand
+6YWW,9RPP,wild type → S146C,123,111,0.75,other,other
+6YWW,9RPP,wild type → S146C,124,112,0.58,other,other
+6YWW,9RPP,wild type → S146C,125,113,0.52,other,other
+6YWW,9RPP,wild type → S146C,126,114,0.22,other,other
+6YWW,9RPP,wild type → S146C,127,115,0.47,other,other
+6YWW,9RPP,wild type → S146C,128,116,0.54,other,other
+6YWW,9RPP,wild type → S146C,129,117,0.57,other,other
+6YWW,9RPP,wild type → S146C,130,118,0.27,other,other
+6YWW,9RPP,wild type → S146C,131,119,0.35,other,other
+6YWW,9RPP,wild type → S146C,132,120,0.3,strand,strand
+6YWW,9RPP,wild type → S146C,133,121,0.41,strand,strand
+6YWW,9RPP,wild type → S146C,134,122,0.34,strand,strand
+6YWW,9RPP,wild type → S146C,135,123,0.24,strand,strand
+6YWW,9RPP,wild type → S146C,136,124,0.25,strand,strand
+6YWW,9RPP,wild type → S146C,137,125,0.53,strand,strand
+6YWW,9RPP,wild type → S146C,138,126,0.45,other,other
+6YWW,9RPP,wild type → S146C,139,127,0.37,other,other
+6YWW,9RPP,wild type → S146C,140,128,0.14,other,other
+6YWW,9RPP,wild type → S146C,141,129,0.23,other,other
+6YWW,9RPP,wild type → S146C,142,130,0.19,other,other
+6YWW,9RPP,wild type → S146C,143,131,0.26,strand,strand
+6YWW,9RPP,wild type → S146C,144,132,0.31,strand,strand
+6YWW,9RPP,wild type → S146C,145,133,0.25,other,other
+6YWW,9RPP,wild type → S146C,146,134,0.3,other,other
+6YWW,9RPP,wild type → S146C,147,135,0.18,helix,helix
+6YWW,9RPP,wild type → S146C,148,136,0.34,helix,helix
+6YWW,9RPP,wild type → S146C,149,137,0.26,helix,helix
+6YWW,9RPP,wild type → S146C,150,138,0.31,helix,helix
+6YWW,9RPP,wild type → S146C,151,139,0.23,helix,helix
+6YWW,9RPP,wild type → S146C,152,140,0.06,helix,helix
+6YWW,9RPP,wild type → S146C,153,141,0.2,helix,helix
+6YWW,9RPP,wild type → S146C,154,142,0.21,helix,helix
+6YWW,9RPP,wild type → S146C,155,143,0.24,helix,helix
+6YWW,9RPP,wild type → S146C,156,144,0.3,helix,helix
+6YWW,9RPP,wild type → S146C,157,145,0.42,helix,other
+6YWW,9RPP,wild type → S146C,158,146,0.25,other,other
+6YWW,9RPP,wild type → S146C,159,147,0.93,other,other
+6YWW,9RPP,wild type → S146C,160,148,1.36,other,other
+6YWW,9RPP,wild type → S146C,161,149,2.05,other,other
+6YWW,9RPP,wild type → S146C,162,150,1.41,other,other
+6YWW,9RPP,wild type → S146C,163,151,0.72,other,other
+6YWW,9RPP,wild type → S146C,164,152,0.51,helix,helix
+6YWW,9RPP,wild type → S146C,165,153,0.51,helix,helix
+6YWW,9RPP,wild type → S146C,166,154,0.56,helix,helix
+6YWW,9RPP,wild type → S146C,167,155,0.49,other,other
+6YWW,9RPP,wild type → S146C,168,156,0.52,other,other
+6YWW,9RPP,wild type → S146C,169,157,0.52,other,other
+6YWW,9RPP,wild type → S146C,170,158,0.37,other,other
+6YWW,9RPP,wild type → S146C,171,159,0.36,other,other
+6YWW,9RPP,wild type → S146C,172,160,0.49,other,other
+6YWW,9RPP,wild type → S146C,173,161,0.85,other,other
+6YWW,9RPP,wild type → S146C,174,162,1.23,other,other
+6YWW,9RPQ,wild type → P164R,104,92,0.38,other,other
+6YWW,9RPQ,wild type → P164R,105,93,0.25,other,other
+6YWW,9RPQ,wild type → P164R,106,94,0.35,other,other
+6YWW,9RPQ,wild type → P164R,107,95,0.45,other,other
+6YWW,9RPQ,wild type → P164R,108,96,0.44,other,other
+6YWW,9RPQ,wild type → P164R,109,97,0.21,other,other
+6YWW,9RPQ,wild type → P164R,110,98,0.26,other,other
+6YWW,9RPQ,wild type → P164R,111,99,0.19,other,other
+6YWW,9RPQ,wild type → P164R,112,100,0.3,other,other
+6YWW,9RPQ,wild type → P164R,113,101,0.86,other,other
+6YWW,9RPQ,wild type → P164R,114,102,1.15,other,other
+6YWW,9RPQ,wild type → P164R,115,103,0.63,other,other
+6YWW,9RPQ,wild type → P164R,116,104,0.49,other,other
+6YWW,9RPQ,wild type → P164R,117,105,0.86,strand,strand
+6YWW,9RPQ,wild type → P164R,118,106,0.59,strand,strand
+6YWW,9RPQ,wild type → P164R,119,107,0.33,strand,strand
+6YWW,9RPQ,wild type → P164R,120,108,0.39,strand,strand
+6YWW,9RPQ,wild type → P164R,121,109,0.28,strand,strand
+6YWW,9RPQ,wild type → P164R,122,110,0.33,strand,strand
+6YWW,9RPQ,wild type → P164R,123,111,0.48,other,other
+6YWW,9RPQ,wild type → P164R,124,112,0.35,other,other
+6YWW,9RPQ,wild type → P164R,125,113,0.3,other,other
+6YWW,9RPQ,wild type → P164R,126,114,0.46,other,other
+6YWW,9RPQ,wild type → P164R,127,115,0.49,other,other
+6YWW,9RPQ,wild type → P164R,128,116,0.56,other,other
+6YWW,9RPQ,wild type → P164R,129,117,0.29,other,other
+6YWW,9RPQ,wild type → P164R,130,118,0.17,other,other
+6YWW,9RPQ,wild type → P164R,131,119,0.2,other,other
+6YWW,9RPQ,wild type → P164R,132,120,0.26,strand,strand
+6YWW,9RPQ,wild type → P164R,133,121,0.25,strand,strand
+6YWW,9RPQ,wild type → P164R,134,122,0.16,strand,strand
+6YWW,9RPQ,wild type → P164R,135,123,0.27,strand,strand
+6YWW,9RPQ,wild type → P164R,136,124,0.28,strand,strand
+6YWW,9RPQ,wild type → P164R,137,125,0.51,strand,strand
+6YWW,9RPQ,wild type → P164R,138,126,0.44,other,other
+6YWW,9RPQ,wild type → P164R,139,127,0.28,other,other
+6YWW,9RPQ,wild type → P164R,140,128,0.11,other,other
+6YWW,9RPQ,wild type → P164R,141,129,0.29,other,other
+6YWW,9RPQ,wild type → P164R,142,130,0.12,other,other
+6YWW,9RPQ,wild type → P164R,143,131,0.14,strand,strand
+6YWW,9RPQ,wild type → P164R,144,132,0.32,strand,strand
+6YWW,9RPQ,wild type → P164R,145,133,0.29,other,other
+6YWW,9RPQ,wild type → P164R,146,134,0.23,other,other
+6YWW,9RPQ,wild type → P164R,147,135,0.11,helix,helix
+6YWW,9RPQ,wild type → P164R,148,136,0.3,helix,helix
+6YWW,9RPQ,wild type → P164R,149,137,0.26,helix,helix
+6YWW,9RPQ,wild type → P164R,150,138,0.38,helix,helix
+6YWW,9RPQ,wild type → P164R,151,139,0.28,helix,helix
+6YWW,9RPQ,wild type → P164R,152,140,0.16,helix,helix
+6YWW,9RPQ,wild type → P164R,153,141,0.06,helix,helix
+6YWW,9RPQ,wild type → P164R,154,142,0.12,helix,helix
+6YWW,9RPQ,wild type → P164R,155,143,0.22,helix,helix
+6YWW,9RPQ,wild type → P164R,156,144,0.27,helix,helix
+6YWW,9RPQ,wild type → P164R,157,145,0.46,helix,helix
+6YWW,9RPQ,wild type → P164R,158,146,0.31,other,other
+6YWW,9RPQ,wild type → P164R,159,147,0.66,other,other
+6YWW,9RPQ,wild type → P164R,160,148,1.31,other,other
+6YWW,9RPQ,wild type → P164R,161,149,1.97,other,other
+6YWW,9RPQ,wild type → P164R,162,150,1.32,other,other
+6YWW,9RPQ,wild type → P164R,163,151,0.75,other,other
+6YWW,9RPQ,wild type → P164R,164,152,0.4,helix,helix
+6YWW,9RPQ,wild type → P164R,165,153,0.33,helix,helix
+6YWW,9RPQ,wild type → P164R,166,154,0.49,helix,helix
+6YWW,9RPQ,wild type → P164R,167,155,0.37,other,other
+6YWW,9RPQ,wild type → P164R,168,156,0.44,other,other
+6YWW,9RPQ,wild type → P164R,169,157,0.43,other,other
+6YWW,9RPQ,wild type → P164R,170,158,0.38,other,other
+6YWW,9RPQ,wild type → P164R,171,159,0.32,other,other
+6YWW,9RPQ,wild type → P164R,172,160,0.22,other,other
+6YWW,9RPQ,wild type → P164R,173,161,0.82,other,other
+6YWW,9RPQ,wild type → P164R,174,162,0.84,other,other

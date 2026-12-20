@@ -1,0 +1,5 @@
+job,isoform,iptm_model0,iptm_range,chain_pair_iptm_mecp2_dna,chain_pair_iptm_mecp2_tblr1,pae_mbd_dna_median,pae_mbd_dna_min,pae_nid_tblr1_median,pae_nid_tblr1_min
+AF3_e2_mCG,e2,0.89,0.87-0.89,0.87-0.89,,6.0,2.0,,
+AF3_e2_CG,e2,0.7,0.66-0.70,0.65-0.70,,10.0,4.1,,
+AF3_e1_mCG,e1,0.9,0.88-0.90,0.88-0.89,,5.5,1.8,,
+AF3_e1_mCG_TBLR1,e1,0.28,0.25-0.28,0.65-0.77,0.24-0.30,11.3,3.6,29.1,7.7

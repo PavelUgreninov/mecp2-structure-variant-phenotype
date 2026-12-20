@@ -1,0 +1,42 @@
+[{
+ "name": "MECP2 methylated DNA",
+ "modelSeeds": [
+  "914230375"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MAAAAAAAPSGGGGGGEEERLEEKSEDQDLQGLKDKPLKFKKVKKDKKEEKEGKHEPVQPSAHHSAEPAEAGKAETSEGSGSAPAVPEASASPKQRRSIIRDRGPMYDDPTLPEGWTRKLKQRKSGRSAGKYDVYLINPQGKAFRSKVELIAYFEKVGDTSLDPNDFDFTVTGRGSPSRREQKPPKKPKSPKAPGTGRGRGRPKGSGTTRPKAATSEGVQVKRVLEKSPGKLLVKMPFQTSPGGKAEGGGATTSTQVMVIKRPGRKRKAEADPQAIPKKRGRKPGSVVAAAAAEAKKKAVKESSIRSVQETVLPIKKRKTRETVSIEVKEVVKPLLVSTLGEKSGKGLKTCKSPGRKSKESSPKGRSSSASSPPKKEHHHHHHHSESPKAPVPLLPPLPPPPPEPESSEDPTSPPEPQDLSSSVCKEEKMPRGGSLESDGCPKEPAKTQPAVATAATAAEKYKHRGEGERKDIVSSSMPRPNREEPVDSRTPVTERVS",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "GATCAATTTCGAATTTAGGC",
+    "modifications": [
+     {
+      "modificationType": "CCD_5CM",
+      "basePosition": 10
+     }
+    ],
+    "count": 1
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "GCCTAAATTCGAAATTGATC",
+    "modifications": [
+     {
+      "modificationType": "CCD_5CM",
+      "basePosition": 10
+     }
+    ],
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

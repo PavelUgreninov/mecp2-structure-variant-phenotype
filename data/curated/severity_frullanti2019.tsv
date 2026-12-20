@@ -1,0 +1,14 @@
+# Frullanti E, et al. Int J Genomics 2019:6956934 (PMID 31049350), Results, paragraph on Figure 1(a): cumulative severity distributions
+# place each group in one of three tiers (1 = less severe, 2 = intermediate, 3 = most severe). No means are given. The paper groups
+# Arg106, Thr158 and Arg306 with any substitution. European Rett Networked Database, independent of the US cohorts.
+group	tier	wording_in_paper
+R133C	1	less severe phenotype
+CTERM	1	late truncating mutations, less severe
+R106W	2	intermediate severity (Arg106, any substitution)
+T158M	2	intermediate severity (Thr158, any substitution)
+R306C	2	intermediate severity (Arg306, any substitution)
+R294X	2	intermediate severity
+R168X	3	most severe
+R255X	3	most severe
+R270X	3	most severe
+LARGEDEL	3	most severe

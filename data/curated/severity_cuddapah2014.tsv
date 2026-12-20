@@ -1,0 +1,19 @@
+# Cuddapah VA, et al. J Med Genet 2014;51(3):152-158 (PMID 24399845), Table 1, page 154: clinical severity score (CSS), average ± SD per participant group.
+# The paper writes "30 truncation" for 3-prime (C-terminal) truncations (the prime sign is lost in the PDF text). Transcribed 19 Dec 2026; check every value against the PDF.
+group	label_in_paper	typical_n	typical_mean	typical_sd	atypical_n	atypical_mean	atypical_sd
+R106W	p.Arg106Trp	23	24.5	5.8	5	25.3	6.8
+R133C	p.Arg133Cys	40	18.0	6.2	11	13.4	5.7
+T158M	p.Thr158Met	91	23.4	6.6	4	18.9	5.9
+R168X	p.Arg168X	87	25.7	6.7	5	31.0	3.6
+R255X	p.Arg255X	81	25.2	6.5	11	25.2	6.8
+R270X	p.Arg270X	48	25.6	7.9	6	26.8	4.2
+R294X	p.Arg294X	54	19.1	5.9	6	14.0	8.6
+R306C	p.Arg306Cys	50	19.0	5.5	8	12.1	7.1
+CTERM	3-prime truncation	74	21.3	6.3	26	16.0	8.0
+DEL	Deletion	47	25.1	7.0	2	17.6	2.8
+EXON1	Exon 1	4	17.0	8.3	1	9.8	4.1
+INS	Insertion	18	25.2	7.9	5	33.5	6.4
+LARGEDEL	Large deletions	74	25.3	6.8	8	28.3	7.6
+OTHER	Other point	94	21.7	7.0	16	20.1	8.7
+SPLICE	Splice sites	8	24.5	5.4	0		
+NOMUT	No mutations	29	23.1	8.8	35	25.4	7.7

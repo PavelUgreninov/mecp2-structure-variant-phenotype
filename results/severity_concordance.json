@@ -1,0 +1,20 @@
+{
+ "spearman_cuddapah_neul": {
+  "rho": 0.9,
+  "p": 0.0009,
+  "k": 9,
+  "note": "cohorts overlap (about a quarter of Cuddapah 2014 was in Neul 2008)"
+ },
+ "spearman_cuddapah_frullanti_tier": {
+  "rho": 0.856,
+  "p": 0.0016,
+  "k": 10,
+  "note": "independent European registry; tiers 1-3"
+ },
+ "spearman_typical_g_vs_atypical_shift": {
+  "rho": 0.903,
+  "p": 0.0003,
+  "k": 10,
+  "note": "do groups that are severe in typical RTT get worse in atypical RTT?"
+ }
+}

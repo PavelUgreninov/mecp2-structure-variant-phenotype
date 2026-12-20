@@ -1,0 +1,24 @@
+region,name,span_e1_e2,source,kind,residues,helix,strand,other,plddt_gt90,plddt_70_90,plddt_50_70,plddt_le50
+NTD,N-terminal domain,1–89 (1–77),"NMR, free (1QK9, model 1)",experimental,1.0 of 89,0.0,0.0,100.0,,,,
+NTD,N-terminal domain,1–89 (1–77),"NMR, free, chicken (1UB1, model 1)",experimental,7.0 of 89,0.0,0.0,100.0,,,,
+NTD,N-terminal domain,1–89 (1–77),"AlphaFold DB AF-P51608-2-F1 v6, all residues",predicted,89 of 89,0.0,0.0,100.0,0.0,0.0,43.8,56.2
+NTD,N-terminal domain,1–89 (1–77),"AlphaFold DB AF-P51608-2-F1 v6, pLDDT > 70 only",predicted,0 of 89,,,,,,,
+MBD,methyl-CpG-binding domain,90–174 (78–162),"X-ray, DNA-bound, no Rett variant, 5 entries",experimental,71.4 (70.0–73.0) of 85,18.2 (15.3–19.7),19.6 (19.2–20.0),62.2 (60.6–65.3),,,,
+MBD,methyl-CpG-binding domain,90–174 (78–162),"X-ray, DNA-bound, Rett variant, 3 entries",experimental,71.0 (71.0–71.0) of 85,18.8 (18.3–19.7),19.7 (19.7–19.7),61.5 (60.6–62.0),,,,
+MBD,methyl-CpG-binding domain,90–174 (78–162),"NMR, free (1QK9, model 1)",experimental,85.0 of 85,16.5,15.3,68.2,,,,
+MBD,methyl-CpG-binding domain,90–174 (78–162),"NMR, free, chicken (1UB1, model 1)",experimental,85.0 of 85,18.8,18.8,62.4,,,,
+MBD,methyl-CpG-binding domain,90–174 (78–162),"AlphaFold DB AF-P51608-2-F1 v6, all residues",predicted,85 of 85,12.9,16.5,70.6,43.5,38.8,17.6,0.0
+MBD,methyl-CpG-binding domain,90–174 (78–162),"AlphaFold DB AF-P51608-2-F1 v6, pLDDT > 70 only",predicted,70 of 85,15.7,20.0,64.3,,,,
+ID,intervening domain,175–218 (163–206),"X-ray, DNA-bound, no Rett variant, 2 entries",experimental,3.5 (3.0–4.0) of 44,0.0 (0.0–0.0),0.0 (0.0–0.0),100.0 (100.0–100.0),,,,
+ID,intervening domain,175–218 (163–206),"NMR, free (1QK9, model 1)",experimental,2.0 of 44,0.0,0.0,100.0,,,,
+ID,intervening domain,175–218 (163–206),"NMR, free, chicken (1UB1, model 1)",experimental,33.0 of 44,0.0,0.0,100.0,,,,
+ID,intervening domain,175–218 (163–206),"AlphaFold DB AF-P51608-2-F1 v6, all residues",predicted,44 of 44,0.0,0.0,100.0,0.0,2.3,70.5,27.3
+ID,intervening domain,175–218 (163–206),"AlphaFold DB AF-P51608-2-F1 v6, pLDDT > 70 only",predicted,1 of 44,0.0,0.0,100.0,,,,
+TRD,transcriptional repression domain,219–322 (207–310),"X-ray, NID peptide on TBLR1 (5NAF, mouse)",experimental,10.0 of 104,60.0,0.0,40.0,,,,
+TRD,transcriptional repression domain,219–322 (207–310),"AlphaFold DB AF-P51608-2-F1 v6, all residues",predicted,104 of 104,0.0,0.0,100.0,0.0,1.0,46.2,52.9
+TRD,transcriptional repression domain,219–322 (207–310),"AlphaFold DB AF-P51608-2-F1 v6, pLDDT > 70 only",predicted,1 of 104,0.0,0.0,100.0,,,,
+NID,NCoR/SMRT interaction domain,297–321 (285–309),"X-ray, NID peptide on TBLR1 (5NAF, mouse)",experimental,10.0 of 25,60.0,0.0,40.0,,,,
+NID,NCoR/SMRT interaction domain,297–321 (285–309),"AlphaFold DB AF-P51608-2-F1 v6, all residues",predicted,25 of 25,0.0,0.0,100.0,0.0,0.0,72.0,28.0
+NID,NCoR/SMRT interaction domain,297–321 (285–309),"AlphaFold DB AF-P51608-2-F1 v6, pLDDT > 70 only",predicted,0 of 25,,,,,,,
+CTD,C-terminal domain,323–498 (311–486),"AlphaFold DB AF-P51608-2-F1 v6, all residues",predicted,176 of 176,0.0,0.0,100.0,0.0,4.0,44.3,51.7
+CTD,C-terminal domain,323–498 (311–486),"AlphaFold DB AF-P51608-2-F1 v6, pLDDT > 70 only",predicted,7 of 176,0.0,0.0,100.0,,,,

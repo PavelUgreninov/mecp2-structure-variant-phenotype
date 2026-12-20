@@ -1,0 +1,42 @@
+[{
+ "name": "2026-10-19_15:15",
+ "modelSeeds": [
+  "276667959"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MVAGMLGLREEKSEDQDLQGLKDKPLKFKKVKKDKKEEKEGKHEPVQPSAHHSAEPAEAGKAETSEGSGSAPAVPEASASPKQRRSIIRDRGPMYDDPTLPEGWTRKLKQRKSGRSAGKYDVYLINPQGKAFRSKVELIAYFEKVGDTSLDPNDFDFTVTGRGSPSRREQKPPKKPKSPKAPGTGRGRGRPKGSGTTRPKAATSEGVQVKRVLEKSPGKLLVKMPFQTSPGGKAEGGGATTSTQVMVIKRPGRKRKAEADPQAIPKKRGRKPGSVVAAAAAEAKKKAVKESSIRSVQETVLPIKKRKTRETVSIEVKEVVKPLLVSTLGEKSGKGLKTCKSPGRKSKESSPKGRSSSASSPPKKEHHHHHHHSESPKAPVPLLPPLPPPPPEPESSEDPTSPPEPQDLSSSVCKEEKMPRGGSLESDGCPKEPAKTQPAVATAATAAEKYKHRGEGERKDIVSSSMPRPNREEPVDSRTPVTERVS",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "GATCAATTTCGAATTTAGGC",
+    "modifications": [
+     {
+      "modificationType": "CCD_5CM",
+      "basePosition": 10
+     }
+    ],
+    "count": 1
+   }
+  },
+  {
+   "dnaSequence": {
+    "sequence": "GCCTAAATTCGAAATTGATC",
+    "modifications": [
+     {
+      "modificationType": "CCD_5CM",
+      "basePosition": 10
+     }
+    ],
+    "count": 1
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 3
+}
+]

@@ -1,0 +1,14 @@
+accession	species	set	note
+P51608	Homo sapiens	ortholog	MeCP2_e2 (canonical), reviewed
+Q9Z2D6	Mus musculus	ortholog	reviewed
+Q00566	Rattus norvegicus	ortholog	reviewed
+A0A3Q1M211	Bos taurus	ortholog	unreviewed, 486 aa
+A0A8I3SAQ1	Canis lupus familiaris	ortholog	unreviewed, 486 aa
+O42403	Gallus gallus	ortholog	chicken MeCP2 (ARBP), the sequence of PDB 1UB1
+Q9YGC6	Xenopus laevis	ortholog	unreviewed
+B4F6Y0	Xenopus tropicalis	ortholog	unreviewed
+Q7T2T7	Danio rerio	ortholog	unreviewed
+Q9UIS9	Homo sapiens	paralog	MBD1, reviewed
+Q9UBB5	Homo sapiens	paralog	MBD2, reviewed
+O95983	Homo sapiens	paralog	MBD3, reviewed
+O95243	Homo sapiens	paralog	MBD4, reviewed

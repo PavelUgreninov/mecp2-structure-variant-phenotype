@@ -1,0 +1,315 @@
+pdb,chain,copy,partner,e1,e2,aa,chem,contact,atom_contacts,base,backbone,polar,hbonds,salt_bridges,hydrophobic,methyl,water_bridges,dsasa,plddt,samples,contact_prob,pae,supported
+3C2I,A,0,DNA mCG,121,109,K,positive,True,2,False,True,1,1,1,0,False,0,34.2,,,,,
+3C2I,A,0,DNA mCG,122,110,Q,polar,False,0,False,False,0,0,0,0,False,1,1.1,,,,,
+3C2I,A,0,DNA mCG,123,111,R,positive,True,24,True,True,2,2,0,0,True,0,89.9,,,,,
+3C2I,A,0,DNA mCG,124,112,K,positive,True,8,False,True,1,1,0,0,False,0,19.8,,,,,
+3C2I,A,0,DNA mCG,125,113,S,polar,True,9,False,True,2,2,0,0,False,0,40.8,,,,,
+3C2I,A,0,DNA mCG,126,114,G,polar,True,1,False,True,0,0,0,0,False,0,16.9,,,,,
+3C2I,A,0,DNA mCG,127,115,R,positive,True,1,False,True,0,0,0,0,False,1,18.6,,,,,
+3C2I,A,0,DNA mCG,128,116,S,polar,True,1,False,True,1,1,0,0,False,0,17.6,,,,,
+3C2I,A,0,DNA mCG,131,119,K,positive,True,3,False,True,1,1,1,0,False,0,34.1,,,,,
+3C2I,A,0,DNA mCG,132,120,Y,polar,False,0,False,False,0,0,0,0,False,1,1.1,,,,,
+3C2I,A,0,DNA mCG,133,121,D,negative,True,4,True,False,0,0,0,0,True,2,29.1,,,,,
+3C2I,A,0,DNA mCG,135,123,Y,polar,False,0,False,False,0,0,0,0,True,2,43.0,,,,,
+3C2I,A,0,DNA mCG,145,133,R,positive,True,20,True,True,3,2,0,2,True,1,115.2,,,,,
+3C2I,A,0,DNA mCG,146,134,S,polar,True,5,False,True,1,1,0,0,False,2,36.1,,,,,
+3C2I,A,0,DNA mCG,148,136,V,hydrophobic,True,1,False,True,0,0,0,0,False,0,21.7,,,,,
+3C2I,A,0,DNA mCG,149,137,E,negative,False,0,False,False,0,0,0,0,False,1,7.8,,,,,
+3C2I,A,0,DNA mCG,169,157,F,hydrophobic,True,1,False,True,0,0,0,0,False,0,26.3,,,,,
+3C2I,A,0,DNA mCG,170,158,T,polar,True,3,False,True,0,0,0,0,False,0,27.8,,,,,
+3C2I,A,0,DNA mCG,171,159,V,hydrophobic,True,6,False,True,1,1,0,0,False,0,22.3,,,,,
+5BT2,A,0,DNA mCG,119,107,K,positive,False,0,False,False,0,0,0,0,False,1,5.5,,,,,
+5BT2,A,0,DNA mCG,121,109,K,positive,True,2,False,True,0,0,0,0,False,1,31.1,,,,,
+5BT2,A,0,DNA mCG,122,110,Q,polar,False,0,False,False,0,0,0,0,False,1,1.1,,,,,
+5BT2,A,0,DNA mCG,123,111,R,positive,True,22,True,True,2,2,0,0,True,2,93.9,,,,,
+5BT2,A,0,DNA mCG,124,112,K,positive,True,7,False,True,1,1,0,0,False,1,18.6,,,,,
+5BT2,A,0,DNA mCG,125,113,S,polar,True,7,False,True,2,2,0,0,False,1,40.7,,,,,
+5BT2,A,0,DNA mCG,126,114,G,polar,True,1,False,True,0,0,0,0,False,0,21.7,,,,,
+5BT2,A,0,DNA mCG,127,115,R,positive,True,1,False,True,0,0,0,0,False,0,17.6,,,,,
+5BT2,A,0,DNA mCG,128,116,S,polar,False,0,False,False,0,0,0,0,False,2,7.5,,,,,
+5BT2,A,0,DNA mCG,131,119,K,positive,True,1,False,True,1,1,1,0,False,1,24.9,,,,,
+5BT2,A,0,DNA mCG,132,120,Y,polar,False,0,False,False,0,0,0,0,False,1,1.1,,,,,
+5BT2,A,0,DNA mCG,133,121,D,negative,True,3,True,False,0,0,0,0,True,2,28.1,,,,,
+5BT2,A,0,DNA mCG,135,123,Y,polar,True,1,True,False,0,0,0,0,True,3,41.8,,,,,
+5BT2,A,0,DNA mCG,145,133,R,positive,True,20,True,True,3,2,0,1,True,2,117.3,,,,,
+5BT2,A,0,DNA mCG,146,134,S,polar,True,5,False,True,1,1,0,0,False,1,36.6,,,,,
+5BT2,A,0,DNA mCG,147,135,K,positive,False,0,False,False,0,0,0,0,False,2,2.2,,,,,
+5BT2,A,0,DNA mCG,148,136,V,hydrophobic,True,2,False,True,0,0,0,0,False,1,24.2,,,,,
+5BT2,A,0,DNA mCG,149,137,E,negative,False,0,False,False,0,0,0,0,False,1,7.8,,,,,
+5BT2,A,0,DNA mCG,169,157,F,hydrophobic,True,1,False,True,0,0,0,0,False,0,25.3,,,,,
+5BT2,A,0,DNA mCG,170,158,T,polar,True,4,False,True,0,0,0,0,False,0,27.8,,,,,
+5BT2,A,0,DNA mCG,171,159,V,hydrophobic,True,6,False,True,1,1,0,0,False,1,25.9,,,,,
+5BT2,A,0,DNA mCG,172,160,T,polar,False,0,False,False,0,0,0,0,False,1,7.0,,,,,
+6C1Y,A,0,DNA mCG,121,109,K,positive,True,4,False,True,0,0,0,0,False,0,34.8,,,,,
+6C1Y,A,0,DNA mCG,123,111,R,positive,True,22,True,True,2,2,0,0,True,0,83.1,,,,,
+6C1Y,A,0,DNA mCG,124,112,K,positive,True,4,False,True,0,0,0,0,False,0,15.0,,,,,
+6C1Y,A,0,DNA mCG,125,113,S,polar,True,8,False,True,2,2,0,0,False,0,35.4,,,,,
+6C1Y,A,0,DNA mCG,126,114,G,polar,True,5,False,True,0,0,0,0,False,0,15.7,,,,,
+6C1Y,A,0,DNA mCG,127,115,R,positive,True,3,False,True,2,2,0,0,False,0,14.8,,,,,
+6C1Y,A,0,DNA mCG,128,116,S,polar,True,6,False,True,2,2,0,0,False,0,17.3,,,,,
+6C1Y,A,0,DNA mCG,133,121,D,negative,True,3,True,False,0,0,0,0,True,0,26.9,,,,,
+6C1Y,A,0,DNA mCG,135,123,Y,polar,True,3,True,False,0,0,0,0,True,0,44.9,,,,,
+6C1Y,A,0,DNA mCG,143,131,A,hydrophobic,True,1,False,True,0,0,0,0,False,0,19.2,,,,,
+6C1Y,A,0,DNA mCG,145,133,R,positive,True,23,True,True,2,2,0,1,True,0,113.3,,,,,
+6C1Y,A,0,DNA mCG,146,134,S,polar,True,3,False,True,1,1,0,0,False,0,38.5,,,,,
+6C1Y,A,0,DNA mCG,148,136,V,hydrophobic,True,1,False,True,0,0,0,0,False,0,22.9,,,,,
+6C1Y,A,0,DNA mCG,169,157,F,hydrophobic,True,1,False,True,0,0,0,0,False,0,30.2,,,,,
+6C1Y,A,0,DNA mCG,170,158,T,polar,True,3,False,True,0,0,0,0,False,0,31.4,,,,,
+6C1Y,A,0,DNA mCG,171,159,V,hydrophobic,True,4,False,True,1,1,0,0,False,0,22.1,,,,,
+6C1Y,B,1,DNA mCG,123,111,R,positive,True,26,True,True,3,3,0,0,True,0,82.9,,,,,
+6C1Y,B,1,DNA mCG,124,112,K,positive,True,5,False,True,1,1,0,0,False,0,11.5,,,,,
+6C1Y,B,1,DNA mCG,125,113,S,polar,True,11,False,True,2,2,0,0,False,0,31.1,,,,,
+6C1Y,B,1,DNA mCG,126,114,G,polar,True,2,False,True,0,0,0,0,False,0,12.1,,,,,
+6C1Y,B,1,DNA mCG,127,115,R,positive,True,6,False,True,2,2,0,0,False,0,17.2,,,,,
+6C1Y,B,1,DNA mCG,128,116,S,polar,True,7,False,True,2,2,0,0,False,0,20.6,,,,,
+6C1Y,B,1,DNA mCG,133,121,D,negative,True,3,True,False,0,0,0,0,True,0,24.8,,,,,
+6C1Y,B,1,DNA mCG,145,133,R,positive,True,20,True,True,2,2,0,0,True,0,106.9,,,,,
+6C1Y,B,1,DNA mCG,146,134,S,polar,True,2,False,True,1,1,0,0,True,0,29.5,,,,,
+6C1Y,B,1,DNA mCG,147,135,K,positive,True,1,False,True,0,0,0,0,False,0,35.9,,,,,
+6C1Y,B,1,DNA mCG,148,136,V,hydrophobic,True,7,False,True,1,1,0,0,False,0,31.1,,,,,
+6C1Y,B,1,DNA mCG,169,157,F,hydrophobic,True,1,False,True,0,0,0,0,False,0,32.2,,,,,
+6C1Y,B,1,DNA mCG,170,158,T,polar,True,10,False,True,0,0,0,0,False,0,41.1,,,,,
+6C1Y,B,1,DNA mCG,171,159,V,hydrophobic,True,5,False,True,1,1,0,0,False,0,18.9,,,,,
+6OGJ,A,0,DNA CA,121,109,K,positive,True,5,False,True,1,1,1,0,False,0,49.8,,,,,
+6OGJ,A,0,DNA CA,123,111,R,positive,True,27,True,True,2,2,0,0,False,0,92.6,,,,,
+6OGJ,A,0,DNA CA,124,112,K,positive,True,7,False,True,1,1,0,0,False,0,43.6,,,,,
+6OGJ,A,0,DNA CA,125,113,S,polar,True,8,False,True,1,1,0,0,False,0,30.0,,,,,
+6OGJ,A,0,DNA CA,126,114,G,polar,True,5,False,True,0,0,0,0,False,0,13.3,,,,,
+6OGJ,A,0,DNA CA,127,115,R,positive,True,9,False,True,2,2,0,0,False,0,24.9,,,,,
+6OGJ,A,0,DNA CA,128,116,S,polar,True,8,False,True,2,2,0,0,False,0,29.7,,,,,
+6OGJ,A,0,DNA CA,133,121,D,negative,True,1,True,False,0,0,0,0,False,1,15.0,,,,,
+6OGJ,A,0,DNA CA,145,133,R,positive,True,10,True,False,4,4,0,0,False,1,73.8,,,,,
+6OGJ,A,0,DNA CA,146,134,S,polar,True,1,False,True,0,0,0,0,False,0,26.2,,,,,
+6OGJ,A,0,DNA CA,147,135,K,positive,True,1,False,True,0,0,0,0,False,1,16.9,,,,,
+6OGJ,A,0,DNA CA,148,136,V,hydrophobic,True,3,False,True,0,0,0,0,False,0,31.3,,,,,
+6OGJ,A,0,DNA CA,169,157,F,hydrophobic,False,0,False,False,0,0,0,0,False,2,13.8,,,,,
+6OGJ,A,0,DNA CA,170,158,T,polar,True,5,False,True,0,0,0,0,False,0,37.4,,,,,
+6OGJ,A,0,DNA CA,171,159,V,hydrophobic,True,5,False,True,1,1,0,0,False,0,17.5,,,,,
+6OGJ,A,0,DNA CA,172,160,T,polar,True,5,False,True,1,1,0,0,False,0,39.7,,,,,
+6OGJ,B,1,DNA CA,99,87,I,hydrophobic,True,1,False,True,1,1,0,0,False,0,15.5,,,,,
+6OGJ,B,1,DNA CA,100,88,I,hydrophobic,True,7,False,True,1,1,0,0,False,0,36.0,,,,,
+6OGJ,B,1,DNA CA,123,111,R,positive,True,22,True,True,2,2,0,0,False,0,72.8,,,,,
+6OGJ,B,1,DNA CA,125,113,S,polar,True,3,False,True,0,0,0,0,False,0,19.3,,,,,
+6OGJ,B,1,DNA CA,126,114,G,polar,True,3,False,True,0,0,0,0,False,0,18.1,,,,,
+6OGJ,B,1,DNA CA,127,115,R,positive,True,3,False,True,2,2,0,0,False,0,16.1,,,,,
+6OGJ,B,1,DNA CA,128,116,S,polar,True,5,False,True,2,2,0,0,False,0,20.7,,,,,
+6OGJ,B,1,DNA CA,146,134,S,polar,False,0,False,False,0,0,0,0,False,1,22.7,,,,,
+6OGJ,B,1,DNA CA,147,135,K,positive,True,2,False,True,0,0,1,0,False,3,23.4,,,,,
+6OGJ,B,1,DNA CA,148,136,V,hydrophobic,True,1,False,True,0,0,0,1,False,1,53.1,,,,,
+6OGJ,B,1,DNA CA,169,157,F,hydrophobic,True,3,False,True,0,0,0,0,False,1,23.4,,,,,
+6OGJ,B,1,DNA CA,170,158,T,polar,True,5,False,True,0,0,0,0,False,0,37.4,,,,,
+6OGJ,B,1,DNA CA,171,159,V,hydrophobic,True,6,False,True,1,1,0,0,False,0,15.2,,,,,
+6OGJ,B,1,DNA CA,172,160,T,polar,True,6,False,True,2,2,0,0,False,0,24.7,,,,,
+6OGJ,B,1,DNA CA,175,163,G,polar,False,0,False,False,0,0,0,0,False,1,3.2,,,,,
+6OGK,A,0,DNA mCA,121,109,K,positive,True,5,False,True,1,1,1,0,False,0,47.8,,,,,
+6OGK,A,0,DNA mCA,123,111,R,positive,True,27,True,True,2,2,0,0,False,0,79.9,,,,,
+6OGK,A,0,DNA mCA,124,112,K,positive,True,5,False,True,1,1,0,0,False,0,12.6,,,,,
+6OGK,A,0,DNA mCA,125,113,S,polar,True,8,False,True,1,1,0,0,False,0,28.0,,,,,
+6OGK,A,0,DNA mCA,126,114,G,polar,True,4,False,True,0,0,0,0,False,0,13.3,,,,,
+6OGK,A,0,DNA mCA,127,115,R,positive,True,5,False,True,2,2,0,0,False,0,16.0,,,,,
+6OGK,A,0,DNA mCA,128,116,S,polar,True,7,False,True,2,2,0,0,False,0,24.4,,,,,
+6OGK,A,0,DNA mCA,133,121,D,negative,True,1,True,False,0,0,0,0,False,1,12.9,,,,,
+6OGK,A,0,DNA mCA,135,123,Y,polar,False,0,False,False,0,0,0,0,False,1,15.0,,,,,
+6OGK,A,0,DNA mCA,145,133,R,positive,True,11,True,False,4,4,0,0,True,2,82.5,,,,,
+6OGK,A,0,DNA mCA,146,134,S,polar,True,4,False,True,1,1,0,0,False,0,34.1,,,,,
+6OGK,A,0,DNA mCA,147,135,K,positive,True,2,False,True,0,0,0,0,False,1,12.0,,,,,
+6OGK,A,0,DNA mCA,148,136,V,hydrophobic,True,5,False,True,0,0,0,0,False,0,32.6,,,,,
+6OGK,A,0,DNA mCA,169,157,F,hydrophobic,False,0,False,False,0,0,0,0,False,1,14.1,,,,,
+6OGK,A,0,DNA mCA,170,158,T,polar,True,5,False,True,0,0,0,0,False,0,39.9,,,,,
+6OGK,A,0,DNA mCA,172,160,T,polar,False,0,False,False,0,0,0,0,False,1,10.8,,,,,
+6OGK,A,0,DNA mCA,174,162,R,positive,True,6,False,True,2,2,2,0,False,0,39.4,,,,,
+6YWW,A,0,DNA hmCA,121,109,K,positive,True,2,False,True,1,1,1,0,False,0,31.7,,,,,
+6YWW,A,0,DNA hmCA,123,111,R,positive,True,24,True,True,2,2,0,0,False,0,77.6,,,,,
+6YWW,A,0,DNA hmCA,124,112,K,positive,True,4,False,True,1,1,0,0,False,0,9.0,,,,,
+6YWW,A,0,DNA hmCA,125,113,S,polar,True,6,False,True,3,2,0,0,False,0,27.0,,,,,
+6YWW,A,0,DNA hmCA,126,114,G,polar,True,2,False,True,0,0,0,0,False,0,18.1,,,,,
+6YWW,A,0,DNA hmCA,127,115,R,positive,True,4,False,True,1,1,0,0,False,0,19.8,,,,,
+6YWW,A,0,DNA hmCA,128,116,S,polar,True,4,False,True,2,2,0,0,False,0,25.8,,,,,
+6YWW,A,0,DNA hmCA,131,119,K,positive,True,3,True,False,1,0,0,0,False,0,58.2,,,,,
+6YWW,A,0,DNA hmCA,133,121,D,negative,True,1,True,False,0,0,0,0,False,0,8.6,,,,,
+6YWW,A,0,DNA hmCA,142,130,K,positive,True,1,False,True,1,1,1,0,False,0,27.3,,,,,
+6YWW,A,0,DNA hmCA,145,133,R,positive,True,14,True,False,4,4,0,0,True,0,81.7,,,,,
+6YWW,A,0,DNA hmCA,146,134,S,polar,True,1,False,True,0,0,0,0,False,0,30.6,,,,,
+6YWW,A,0,DNA hmCA,147,135,K,positive,True,1,False,True,1,1,0,0,False,1,17.5,,,,,
+6YWW,A,0,DNA hmCA,148,136,V,hydrophobic,True,2,False,True,0,0,0,0,False,0,27.8,,,,,
+6YWW,A,0,DNA hmCA,170,158,T,polar,True,10,False,True,0,0,0,0,False,0,43.2,,,,,
+6YWW,A,0,DNA hmCA,171,159,V,hydrophobic,True,4,False,True,1,1,0,0,False,0,16.3,,,,,
+6YWW,A,0,DNA hmCA,172,160,T,polar,True,3,False,True,1,1,0,0,False,0,22.1,,,,,
+6YWW,A,0,DNA hmCA,174,162,R,positive,True,1,False,True,0,0,1,0,False,0,16.4,,,,,
+9RPP,A,0,DNA hmCA,123,111,R,positive,True,26,True,True,2,2,0,0,False,0,88.9,,,,,
+9RPP,A,0,DNA hmCA,124,112,K,positive,True,5,False,True,1,1,0,0,False,0,11.3,,,,,
+9RPP,A,0,DNA hmCA,125,113,S,polar,True,10,False,True,3,2,0,0,False,0,31.1,,,,,
+9RPP,A,0,DNA hmCA,126,114,G,polar,True,3,False,True,0,0,0,0,False,0,14.5,,,,,
+9RPP,A,0,DNA hmCA,127,115,R,positive,True,6,False,True,1,1,0,0,False,0,23.6,,,,,
+9RPP,A,0,DNA hmCA,128,116,S,polar,True,6,False,True,2,2,0,0,False,0,26.8,,,,,
+9RPP,A,0,DNA hmCA,131,119,K,positive,True,3,True,False,0,0,0,0,False,2,68.0,,,,,
+9RPP,A,0,DNA hmCA,133,121,D,negative,True,1,True,False,0,0,0,0,False,2,9.6,,,,,
+9RPP,A,0,DNA hmCA,134,122,V,hydrophobic,False,0,False,False,0,0,0,0,False,1,0.0,,,,,
+9RPP,A,0,DNA hmCA,142,130,K,positive,True,2,False,True,1,1,1,0,False,0,35.5,,,,,
+9RPP,A,0,DNA hmCA,145,133,R,positive,True,16,True,False,4,4,0,0,True,2,108.0,,,,,
+9RPP,A,0,DNA hmCA,146,134,C,hydrophobic,True,3,False,True,0,0,0,0,True,0,37.0,,,,,
+9RPP,A,0,DNA hmCA,147,135,K,positive,False,0,False,False,0,0,0,0,False,1,17.8,,,,,
+9RPP,A,0,DNA hmCA,148,136,V,hydrophobic,True,3,False,True,0,0,0,0,False,0,27.8,,,,,
+9RPP,A,0,DNA hmCA,169,157,F,hydrophobic,False,0,False,False,0,0,0,0,False,1,15.3,,,,,
+9RPP,A,0,DNA hmCA,170,158,T,polar,True,9,False,True,0,0,0,0,False,0,43.5,,,,,
+9RPP,A,0,DNA hmCA,171,159,V,hydrophobic,True,3,False,True,1,1,0,0,False,0,18.8,,,,,
+9RPP,A,0,DNA hmCA,172,160,T,polar,True,7,False,True,1,1,0,0,False,0,37.7,,,,,
+9RPP,A,0,DNA hmCA,173,161,G,polar,True,1,False,True,0,0,0,0,False,0,1.1,,,,,
+9RPQ,A,0,DNA hmCA,121,109,K,positive,True,2,False,True,1,1,1,0,False,0,41.9,,,,,
+9RPQ,A,0,DNA hmCA,123,111,R,positive,True,29,True,True,2,2,0,0,False,0,81.5,,,,,
+9RPQ,A,0,DNA hmCA,124,112,K,positive,True,4,False,True,1,1,0,0,False,0,9.0,,,,,
+9RPQ,A,0,DNA hmCA,125,113,S,polar,True,8,False,True,2,2,0,0,False,1,30.0,,,,,
+9RPQ,A,0,DNA hmCA,126,114,G,polar,True,2,False,True,0,0,0,0,False,0,13.3,,,,,
+9RPQ,A,0,DNA hmCA,127,115,R,positive,True,6,False,True,2,2,0,0,False,0,27.2,,,,,
+9RPQ,A,0,DNA hmCA,128,116,S,polar,True,6,False,True,2,2,0,0,False,0,23.5,,,,,
+9RPQ,A,0,DNA hmCA,131,119,K,positive,True,4,True,False,0,0,0,0,False,1,59.4,,,,,
+9RPQ,A,0,DNA hmCA,133,121,D,negative,True,1,True,False,0,0,0,0,False,1,7.5,,,,,
+9RPQ,A,0,DNA hmCA,134,122,V,hydrophobic,False,0,False,False,0,0,0,0,False,1,0.0,,,,,
+9RPQ,A,0,DNA hmCA,145,133,R,positive,True,17,True,False,5,5,0,0,True,2,88.5,,,,,
+9RPQ,A,0,DNA hmCA,146,134,S,polar,True,2,False,True,0,0,0,0,False,0,30.9,,,,,
+9RPQ,A,0,DNA hmCA,147,135,K,positive,True,8,False,True,1,1,1,0,False,2,39.7,,,,,
+9RPQ,A,0,DNA hmCA,148,136,V,hydrophobic,True,5,False,True,0,0,0,0,False,0,25.4,,,,,
+9RPQ,A,0,DNA hmCA,169,157,F,hydrophobic,False,0,False,False,0,0,0,0,False,1,14.4,,,,,
+9RPQ,A,0,DNA hmCA,170,158,T,polar,True,8,False,True,0,0,0,0,False,0,41.1,,,,,
+9RPQ,A,0,DNA hmCA,171,159,V,hydrophobic,True,4,False,True,1,1,0,0,False,0,15.2,,,,,
+9RPQ,A,0,DNA hmCA,172,160,T,polar,True,1,False,True,1,1,0,0,False,0,22.9,,,,,
+5NAF,E,0,TBLR1,311,299,T,polar,True,2,False,False,1,0,0,0,False,0,22.0,,,,,
+5NAF,E,0,TBLR1,312,300,V,hydrophobic,True,14,False,False,1,1,0,2,False,0,54.8,,,,,
+5NAF,E,0,TBLR1,313,301,L,hydrophobic,True,5,False,False,0,0,0,0,False,0,35.5,,,,,
+5NAF,E,0,TBLR1,314,302,P,hydrophobic,True,14,False,False,0,0,0,4,False,0,71.3,,,,,
+5NAF,E,0,TBLR1,315,303,I,hydrophobic,True,1,False,False,0,0,0,1,False,0,101.1,,,,,
+5NAF,E,0,TBLR1,316,304,K,positive,True,21,False,False,2,2,0,5,False,1,153.3,,,,,
+5NAF,E,0,TBLR1,317,305,K,positive,True,17,False,False,3,3,4,3,False,0,97.4,,,,,
+5NAF,E,0,TBLR1,318,306,R,positive,True,8,False,False,3,3,3,0,False,0,42.7,,,,,
+5NAF,F,1,TBLR1,312,300,V,hydrophobic,True,12,False,False,1,1,0,4,False,0,61.3,,,,,
+5NAF,F,1,TBLR1,313,301,L,hydrophobic,True,5,False,False,0,0,0,1,False,0,37.8,,,,,
+5NAF,F,1,TBLR1,314,302,P,hydrophobic,True,12,False,False,0,0,0,4,False,0,77.2,,,,,
+5NAF,F,1,TBLR1,315,303,I,hydrophobic,True,2,False,False,0,0,0,2,False,0,82.6,,,,,
+5NAF,F,1,TBLR1,316,304,K,positive,True,17,False,False,2,2,0,4,False,1,153.6,,,,,
+5NAF,F,1,TBLR1,317,305,K,positive,True,14,False,False,4,3,3,1,False,0,98.3,,,,,
+5NAF,F,1,TBLR1,318,306,R,positive,True,4,False,False,0,0,2,0,False,0,49.3,,,,,
+AF3_e2_mCG,A,0,DNA mCG,96,84,R,positive,True,23,True,True,5,3,0,0,False,0,181.7,61.6,5,0.51,11.8,False
+AF3_e2_mCG,A,0,DNA mCG,98,86,S,polar,True,8,False,True,3,3,0,0,False,0,31.6,74.7,5,0.01,,False
+AF3_e2_mCG,A,0,DNA mCG,99,87,I,hydrophobic,True,1,False,True,0,0,0,0,False,0,41.9,77.2,5,0.0,,False
+AF3_e2_mCG,A,0,DNA mCG,100,88,I,hydrophobic,True,9,False,True,1,1,0,0,False,0,35.0,75.7,5,0.0,,False
+AF3_e2_mCG,A,0,DNA mCG,121,109,K,positive,True,3,False,True,0,0,1,0,False,0,46.5,94.8,5,0.9,3.0,True
+AF3_e2_mCG,A,0,DNA mCG,123,111,R,positive,True,19,True,True,3,3,0,0,True,0,91.3,95.4,5,0.88,2.5,True
+AF3_e2_mCG,A,0,DNA mCG,124,112,K,positive,True,3,False,True,0,0,0,0,False,0,6.6,92.2,5,0.89,4.7,True
+AF3_e2_mCG,A,0,DNA mCG,125,113,S,polar,True,8,False,True,2,2,0,0,False,0,23.6,93.1,5,0.94,3.6,True
+AF3_e2_mCG,A,0,DNA mCG,126,114,G,polar,True,6,False,True,0,0,0,0,False,0,21.7,92.3,5,0.89,3.6,True
+AF3_e2_mCG,A,0,DNA mCG,127,115,R,positive,True,3,False,True,1,1,0,0,False,0,25.2,92.3,5,0.78,4.9,True
+AF3_e2_mCG,A,0,DNA mCG,128,116,S,polar,True,3,False,True,1,1,0,0,False,0,17.3,94.4,5,0.89,2.8,True
+AF3_e2_mCG,A,0,DNA mCG,133,121,D,negative,True,2,True,False,0,0,0,0,True,0,22.5,96.0,5,0.99,2.0,True
+AF3_e2_mCG,A,0,DNA mCG,135,123,Y,polar,True,1,True,False,0,0,0,0,True,0,34.7,96.9,5,0.01,,False
+AF3_e2_mCG,A,0,DNA mCG,145,133,R,positive,True,11,True,False,2,2,0,1,True,0,116.8,94.9,5,0.97,2.3,True
+AF3_e2_mCG,A,0,DNA mCG,146,134,S,polar,True,2,False,True,1,1,0,0,False,0,33.0,95.1,5,0.88,2.7,True
+AF3_e2_mCG,A,0,DNA mCG,148,136,V,hydrophobic,True,4,False,True,0,0,0,0,False,0,25.4,94.4,5,0.9,4.6,True
+AF3_e2_mCG,A,0,DNA mCG,169,157,F,hydrophobic,True,2,False,True,0,0,0,0,False,0,29.0,95.8,4,0.21,,False
+AF3_e2_mCG,A,0,DNA mCG,170,158,T,polar,True,4,False,True,0,0,0,0,False,0,26.6,94.6,5,0.0,,False
+AF3_e2_mCG,A,0,DNA mCG,171,159,V,hydrophobic,True,5,False,True,1,1,0,0,False,0,18.6,94.3,5,0.0,,False
+AF3_e2_mCG,A,0,DNA mCG,178,166,S,polar,True,2,False,True,0,0,0,0,False,0,18.2,48.8,3,0.02,,False
+AF3_e2_mCG,A,0,DNA mCG,179,167,R,positive,True,3,False,True,0,0,1,0,False,0,31.8,44.4,4,0.02,,False
+AF3_e2_mCG,A,0,DNA mCG,180,168,R,positive,True,2,False,True,0,0,0,0,False,0,32.0,47.3,4,0.05,,False
+AF3_e2_mCG,A,0,DNA mCG,277,265,P,hydrophobic,True,1,False,True,0,0,0,0,False,0,2.4,75.6,1,0.0,,False
+AF3_e2_mCG,A,0,DNA mCG,278,266,K,positive,True,20,False,True,3,1,0,0,False,0,59.3,71.7,5,0.01,,False
+AF3_e2_mCG,A,0,DNA mCG,279,267,K,positive,True,4,False,True,0,0,0,0,False,0,17.3,75.2,5,0.0,,False
+AF3_e2_mCG,A,0,DNA mCG,280,268,R,positive,True,26,True,True,3,2,0,0,False,0,182.0,78.6,5,0.93,4.0,True
+AF3_e2_mCG,A,0,DNA mCG,281,269,G,polar,True,14,True,True,1,0,0,0,False,0,57.3,78.9,5,0.96,4.2,True
+AF3_e2_mCG,A,0,DNA mCG,282,270,R,positive,True,19,True,True,2,1,0,0,False,0,170.1,86.4,5,0.94,3.1,True
+AF3_e2_mCG,A,0,DNA mCG,283,271,K,positive,True,2,False,True,0,0,1,0,False,0,58.7,87.2,5,0.13,,False
+AF3_e2_mCG,A,0,DNA mCG,284,272,P,hydrophobic,True,3,False,True,0,0,0,0,False,0,20.5,86.5,5,0.87,5.0,False
+AF3_e2_mCG,A,0,DNA mCG,297,285,K,positive,True,1,False,True,0,0,1,0,False,0,20.8,63.0,1,0.0,,False
+AF3_e2_CG,A,0,DNA CG,96,84,R,positive,True,33,True,True,6,5,0,0,False,0,157.9,55.1,2,0.12,,False
+AF3_e2_CG,A,0,DNA CG,98,86,S,polar,True,7,False,True,3,3,0,0,False,0,32.7,65.3,2,0.03,,False
+AF3_e2_CG,A,0,DNA CG,99,87,I,hydrophobic,True,1,False,True,0,0,0,0,False,0,40.7,64.9,2,0.0,,False
+AF3_e2_CG,A,0,DNA CG,100,88,I,hydrophobic,True,9,False,True,1,1,0,0,False,0,31.4,65.1,3,0.01,,False
+AF3_e2_CG,A,0,DNA CG,121,109,K,positive,True,4,False,True,0,0,2,0,False,0,50.6,95.3,5,0.0,,False
+AF3_e2_CG,A,0,DNA CG,123,111,R,positive,True,7,True,True,2,2,0,0,False,0,83.3,94.8,5,0.06,,False
+AF3_e2_CG,A,0,DNA CG,124,112,K,positive,True,1,False,True,0,0,0,0,False,0,8.0,92.8,5,0.0,,False
+AF3_e2_CG,A,0,DNA CG,125,113,S,polar,True,6,False,True,1,1,0,0,False,0,36.5,93.5,5,0.02,,False
+AF3_e2_CG,A,0,DNA CG,126,114,G,polar,True,3,False,True,0,0,0,0,False,0,19.3,92.2,5,0.07,,False
+AF3_e2_CG,A,0,DNA CG,127,115,R,positive,True,1,False,True,1,1,0,0,False,0,28.6,89.5,5,0.06,,False
+AF3_e2_CG,A,0,DNA CG,128,116,S,polar,True,1,False,True,0,0,0,0,False,0,13.9,91.4,3,0.67,6.2,False
+AF3_e2_CG,A,0,DNA CG,135,123,Y,polar,True,3,True,False,0,0,0,0,False,0,44.4,96.6,5,0.0,,False
+AF3_e2_CG,A,0,DNA CG,145,133,R,positive,True,18,True,False,1,1,0,0,False,0,96.1,94.9,5,0.16,,False
+AF3_e2_CG,A,0,DNA CG,146,134,S,polar,True,2,False,True,1,1,0,0,False,0,31.9,94.8,4,0.21,,False
+AF3_e2_CG,A,0,DNA CG,148,136,V,hydrophobic,True,8,False,True,0,0,0,0,False,0,36.2,93.8,5,0.0,,False
+AF3_e2_CG,A,0,DNA CG,169,157,F,hydrophobic,True,1,False,True,0,0,0,0,False,0,28.2,94.6,4,0.0,,False
+AF3_e2_CG,A,0,DNA CG,170,158,T,polar,True,9,False,True,0,0,0,0,False,0,33.8,94.0,5,0.01,,False
+AF3_e2_CG,A,0,DNA CG,171,159,V,hydrophobic,True,5,False,True,1,1,0,0,False,0,17.5,94.2,5,0.0,,False
+AF3_e2_CG,A,0,DNA CG,178,166,S,polar,True,1,False,True,1,1,0,0,False,0,13.9,50.0,2,0.03,,False
+AF3_e2_CG,A,0,DNA CG,180,168,R,positive,True,6,False,True,0,0,1,0,False,0,32.7,51.3,2,0.11,,False
+AF3_e2_CG,A,0,DNA CG,265,253,R,positive,True,16,False,True,6,6,4,0,False,0,72.4,45.5,2,0.07,,False
+AF3_e1_mCG,A,0,DNA mCG,96,84,R,positive,True,26,True,True,6,4,0,0,False,0,171.7,61.4,5,0.41,,False
+AF3_e1_mCG,A,0,DNA mCG,98,86,S,polar,True,7,False,True,2,2,0,0,False,0,27.1,73.5,5,0.01,,False
+AF3_e1_mCG,A,0,DNA mCG,99,87,I,hydrophobic,True,4,False,True,1,1,0,0,False,0,38.2,74.7,5,0.0,,False
+AF3_e1_mCG,A,0,DNA mCG,100,88,I,hydrophobic,True,7,False,True,1,1,0,0,False,0,30.2,73.2,5,0.0,,False
+AF3_e1_mCG,A,0,DNA mCG,121,109,K,positive,True,2,False,True,0,0,1,0,False,0,48.6,94.4,5,0.87,3.2,True
+AF3_e1_mCG,A,0,DNA mCG,123,111,R,positive,True,16,True,True,2,2,0,0,True,0,87.7,94.6,5,0.83,2.5,True
+AF3_e1_mCG,A,0,DNA mCG,124,112,K,positive,True,3,False,True,1,1,0,0,False,0,15.1,89.2,5,0.88,4.7,True
+AF3_e1_mCG,A,0,DNA mCG,125,113,S,polar,True,7,False,True,2,2,0,0,False,0,41.0,91.4,5,0.93,3.3,True
+AF3_e1_mCG,A,0,DNA mCG,126,114,G,polar,True,4,False,True,0,0,0,0,False,0,15.7,90.4,5,0.87,3.6,True
+AF3_e1_mCG,A,0,DNA mCG,127,115,R,positive,True,2,False,True,0,0,0,0,False,0,9.1,91.5,5,0.76,3.9,True
+AF3_e1_mCG,A,0,DNA mCG,128,116,S,polar,True,3,False,True,1,1,0,0,False,0,15.0,93.5,5,0.86,2.4,True
+AF3_e1_mCG,A,0,DNA mCG,131,119,K,positive,True,1,True,False,0,0,0,0,False,0,39.2,92.2,5,0.02,,False
+AF3_e1_mCG,A,0,DNA mCG,133,121,D,negative,True,2,True,False,0,0,0,0,True,0,22.6,96.1,5,0.99,1.8,True
+AF3_e1_mCG,A,0,DNA mCG,135,123,Y,polar,True,4,True,False,0,0,0,1,True,0,37.1,97.0,5,0.0,,False
+AF3_e1_mCG,A,0,DNA mCG,145,133,R,positive,True,8,True,False,2,2,0,0,True,0,111.3,94.0,5,0.98,1.9,True
+AF3_e1_mCG,A,0,DNA mCG,146,134,S,polar,True,2,False,True,1,1,0,0,False,0,37.4,94.3,5,0.88,2.8,True
+AF3_e1_mCG,A,0,DNA mCG,148,136,V,hydrophobic,True,5,False,True,0,0,0,0,False,0,29.0,91.5,5,0.88,3.6,True
+AF3_e1_mCG,A,0,DNA mCG,169,157,F,hydrophobic,True,1,False,True,0,0,0,0,False,0,26.7,95.5,5,0.25,,False
+AF3_e1_mCG,A,0,DNA mCG,170,158,T,polar,True,4,False,True,0,0,0,0,False,0,29.0,94.9,5,0.01,,False
+AF3_e1_mCG,A,0,DNA mCG,171,159,V,hydrophobic,True,5,False,True,1,1,0,0,False,0,22.3,94.1,5,0.0,,False
+AF3_e1_mCG,A,0,DNA mCG,262,250,R,positive,True,14,False,True,1,1,1,0,False,0,131.5,58.2,5,0.39,,False
+AF3_e1_mCG,A,0,DNA mCG,264,252,G,polar,True,4,False,True,0,0,0,0,False,0,34.9,50.0,5,0.4,,False
+AF3_e1_mCG,A,0,DNA mCG,265,253,R,positive,True,99,True,True,19,14,1,0,False,0,207.8,57.2,5,0.51,12.0,False
+AF3_e1_mCG,A,0,DNA mCG,266,254,K,positive,True,1,False,True,0,0,0,0,False,0,14.0,49.7,3,0.03,,False
+AF3_e1_mCG,A,0,DNA mCG,267,255,R,positive,True,15,False,True,2,2,1,0,False,0,109.7,57.2,5,0.08,,False
+AF3_e1_mCG,A,0,DNA mCG,268,256,K,positive,True,1,False,True,0,0,0,0,False,0,17.9,55.0,3,0.01,,False
+AF3_e1_mCG,A,0,DNA mCG,277,265,P,hydrophobic,True,1,False,True,0,0,0,0,False,0,27.2,54.1,3,0.25,,False
+AF3_e1_mCG,A,0,DNA mCG,279,267,K,positive,True,2,False,True,0,0,0,0,False,0,35.5,49.2,3,0.39,,False
+AF3_e1_mCG,A,0,DNA mCG,280,268,R,positive,True,70,True,True,17,9,0,0,False,0,210.4,57.5,5,0.52,9.8,False
+AF3_e1_mCG,A,0,DNA mCG,281,269,G,polar,True,7,False,True,0,0,0,0,False,0,47.3,47.0,5,0.52,10.4,False
+AF3_e1_mCG,A,0,DNA mCG,282,270,R,positive,True,28,False,True,2,0,0,0,False,0,155.9,53.4,5,0.52,12.8,False
+AF3_e1_mCG,A,0,DNA mCG,283,271,K,positive,True,4,False,True,1,0,0,0,False,0,3.3,48.2,3,0.11,,False
+AF3_e1_mCG,A,0,DNA mCG,284,272,P,hydrophobic,True,16,False,True,2,2,0,0,False,0,39.9,49.9,5,0.16,,False
+AF3_e1_mCG,A,0,DNA mCG,285,273,G,polar,True,2,False,True,1,1,0,0,False,0,8.7,46.2,5,0.02,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,96,84,R,positive,True,38,True,True,7,6,0,0,False,0,173.3,45.8,3,0.16,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,98,86,S,polar,True,7,False,True,2,2,0,0,False,0,32.7,48.6,3,0.02,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,99,87,I,hydrophobic,True,1,False,True,0,0,0,0,False,0,42.0,52.6,2,0.01,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,100,88,I,hydrophobic,True,10,False,True,1,1,0,0,False,0,37.4,48.0,4,0.0,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,121,109,K,positive,True,14,False,True,4,4,2,0,False,0,59.7,79.7,5,0.52,6.0,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,123,111,R,positive,True,14,True,True,2,2,0,0,True,0,88.0,77.8,5,0.59,6.4,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,124,112,K,positive,True,1,False,True,1,1,0,0,False,0,10.2,68.3,5,0.71,8.2,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,125,113,S,polar,True,7,False,True,2,2,0,0,False,0,40.9,69.1,5,0.78,8.3,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,126,114,G,polar,True,4,False,True,0,0,0,0,False,0,20.5,68.0,5,0.64,6.7,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,127,115,R,positive,True,2,False,True,1,1,0,0,False,0,15.8,71.0,5,0.6,8.6,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,128,116,S,polar,True,2,False,True,0,0,0,0,False,0,20.7,73.5,5,0.59,6.0,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,133,121,D,negative,True,2,True,False,0,0,0,0,True,0,23.8,83.9,5,0.95,3.6,True
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,135,123,Y,polar,True,2,True,False,0,0,0,0,False,0,41.1,88.1,5,0.02,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,145,133,R,positive,True,7,True,False,2,2,0,0,True,0,109.1,83.6,5,0.89,4.0,True
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,146,134,S,polar,True,2,False,True,1,1,0,0,False,0,35.5,80.2,5,0.61,5.3,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,148,136,V,hydrophobic,True,4,False,True,0,0,0,0,False,0,27.8,78.1,5,0.72,7.7,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,169,157,F,hydrophobic,True,1,False,True,0,0,0,0,False,0,26.7,82.4,5,0.18,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,170,158,T,polar,True,5,False,True,0,0,0,0,False,0,26.6,82.5,5,0.01,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,171,159,V,hydrophobic,True,6,False,True,1,1,0,0,False,0,19.8,81.5,5,0.0,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,174,162,R,positive,True,1,False,True,0,0,1,0,False,0,10.9,62.6,2,0.0,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,176,164,S,polar,True,1,False,True,0,0,0,0,False,0,18.6,54.6,3,0.01,,False
+AF3_e1_mCG_TBLR1,A,0,DNA mCG,177,165,P,hydrophobic,True,8,False,True,0,0,0,0,False,0,68.6,48.8,5,0.03,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,103,91,R,positive,True,26,False,False,4,4,3,0,False,0,87.1,51.9,5,0.09,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,107,95,Y,polar,True,17,False,False,0,0,0,0,False,0,69.5,74.1,5,0.14,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,108,96,D,negative,True,16,False,False,3,2,0,0,False,0,81.2,74.5,4,0.06,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,110,98,P,hydrophobic,True,19,False,False,2,1,0,1,False,0,95.6,73.8,4,0.05,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,111,99,T,polar,True,30,False,False,1,1,0,1,False,0,86.4,80.8,3,0.04,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,114,102,E,negative,True,4,False,False,0,0,0,0,False,0,68.2,84.0,2,0.02,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,166,154,D,negative,True,2,False,False,1,1,0,0,False,0,40.6,84.2,2,0.05,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,174,162,R,positive,True,4,False,False,1,1,2,0,False,0,24.1,62.6,2,0.05,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,232,220,L,hydrophobic,True,2,False,False,0,0,0,0,False,0,50.7,24.2,3,0.11,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,309,297,Q,polar,True,1,False,False,0,0,0,0,False,0,22.6,31.6,1,0.04,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,312,300,V,hydrophobic,True,2,False,False,1,1,0,1,False,0,64.6,38.9,2,0.12,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,314,302,P,hydrophobic,True,7,False,False,0,0,0,5,False,0,55.6,41.1,3,0.27,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,315,303,I,hydrophobic,True,15,False,False,2,2,0,5,False,0,135.9,49.0,5,0.33,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,316,304,K,positive,True,15,False,False,3,3,2,0,False,0,164.7,52.5,5,0.51,8.1,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,317,305,K,positive,True,15,False,False,3,3,4,0,False,0,102.5,46.1,5,0.47,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,318,306,R,positive,True,23,False,False,3,3,4,0,False,0,98.5,40.2,5,0.26,,False
+AF3_e1_mCG_TBLR1,A,0,TBLR1,321,309,R,positive,True,10,False,False,3,3,3,0,False,0,86.9,29.3,4,0.15,,False

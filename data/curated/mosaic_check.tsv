@@ -1,0 +1,12 @@
+# Check for variants reported only from mosaic males (20 Dec 2026). Source: full ClinVar records (VCV XML) of the 61
+# variants of results/variants.csv, archived in data/raw/clinvar_vcv/ (access_log.json). Every record was searched for
+# "mosaic" and for a somatic allele origin; the 63 records have germline origins only (de novo, maternal, inherited,
+# paternal, unknown). Rule: a variant is excluded if its only patient evidence is a mosaic male. Result: none excluded.
+variant_e1	legacy_e2	vcv	mention	other_evidence	decision
+V134M	V122M	VCV000143546	expert panel: reported in the mosaic state in a male with features of RTT (PMID 28837158)	RettBASE: de novo, affected female with RTT; expert panel: de novo in an individual with RTT (PMID 17089071)	kept
+L136F	L124F	VCV000143550	expert panel: mosaic state in a male with a neurodevelopmental phenotype (Invitae)	RettBASE: de novo, affected female with RTT	kept
+R145C	R133C	VCV000011809	possible parental germline mosaicism (not the patient)	de novo in affected individuals	kept
+R118W	R106W	VCV000011814	gonadal mosaicism of an unaffected mother (Amir 1999)	affected half-sisters and unrelated girls with RTT	kept
+P314L	P302L	VCV000143738	possible parental germline mosaicism (not the patient)	de novo in the proband	kept
+R321W	R309W	VCV000143749	possible parental germline mosaicism; inherited from an unaffected mosaic parent	de novo in at least 3 individuals	kept
+S146C	S134C	VCV000143562	observation field NumberMosaic = 0	not mosaic	kept

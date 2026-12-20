@@ -1,0 +1,11 @@
+group,change_e1,structural_class,typical_n,typical_mean,atypical_n,atypical_mean,g_atypical_vs_typical,ci_low,ci_high,direction,ci_excludes_zero,g_typical
+R106W,p.Arg118Trp,buried core,23,24.5,5,25.3,0.13,-0.838,1.098,more severe than classic,False,0.21
+R133C,p.Arg145Cys,DNA interface,40,18.0,11,13.4,-0.742,-1.425,-0.06,milder than classic,True,-0.764
+T158M,p.Thr170Met,DNA interface,91,23.4,4,18.9,-0.679,-1.684,0.327,milder than classic,False,0.055
+R306C,p.Arg318Cys,TBLR1 interface,50,19.0,8,12.1,-1.189,-1.966,-0.412,milder than classic,True,-0.62
+R168X,p.Arg180Ter,stop before the TBLR1 interface,87,25.7,5,31.0,0.797,-0.112,1.706,more severe than classic,False,0.423
+R255X,p.Arg267Ter,stop before the TBLR1 interface,81,25.2,11,25.2,0.0,-0.63,0.63,as classic,False,0.339
+R270X,p.Arg282Ter,stop before the TBLR1 interface,48,25.6,6,26.8,0.155,-0.694,1.004,more severe than classic,False,0.384
+R294X,p.Arg306Ter,stop before the TBLR1 interface,54,19.1,6,14.0,-0.815,-1.671,0.041,milder than classic,False,-0.608
+CTERM,frameshifts after the NID,stop after the TBLR1 interface,74,21.3,26,16.0,-0.776,-1.236,-0.317,milder than classic,True,-0.275
+LARGEDEL,exon or whole-gene deletions,no protein,74,25.3,8,28.3,0.432,-0.3,1.165,more severe than classic,False,0.351

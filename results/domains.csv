@@ -1,0 +1,11 @@
+key,name,kind,e1_start,e1_end,e2_start,e2_end,length,af_mean_plddt,af_confident_pct,uniprot_disordered_pct,source,note
+NTD,N-terminal domain,domain,1,89,1,77,89,49.3,0.0,100.0,Adams 2007,"e1 and e2 differ here (e1 1-21, e2 1-9)"
+MBD,methyl-CpG-binding domain,domain,90,174,78,162,85,82.9,82.4,68.2,Adams 2007,UniProt PROSITE domain: e2 90-162
+ID,intervening domain,domain,175,218,163,206,44,56.0,2.3,100.0,Adams 2007,
+TRD,transcriptional repression domain,domain,219,322,207,310,104,50.6,1.0,66.3,Adams 2007,
+NID,NCoR/SMRT interaction domain,domain,297,321,285,309,25,53.8,0.0,0.0,"Lyst 2013, Fig. 2c",inside the TRD
+CTD,C-terminal domain,domain,323,498,311,486,176,51.5,4.0,92.6,Adams 2007,
+AT1,AT-hook 1,motif,197,209,185,197,13,52.7,0.0,100.0,UniProt P51608,in the ID
+AT2,AT-hook 2,motif,277,289,265,277,13,46.6,0.0,84.6,UniProt P51608,"in the TRD, upstream of the NID"
+AT3,AT-hook 3,motif,353,376,341,364,24,48.6,0.0,100.0,"Lyst 2015, Fig. 1 (approximate)",in the CTD
+NLS,nuclear localisation signal,signal,267,283,255,271,17,49.4,0.0,100.0,Cuddapah 2014,overlaps AT-hook 2

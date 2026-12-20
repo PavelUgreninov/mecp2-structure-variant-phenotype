@@ -1,0 +1,2 @@
+# Python's csv module writes CRLF line ends; keep them, so a rerun stays byte-identical to the committed tables
+*.csv -text

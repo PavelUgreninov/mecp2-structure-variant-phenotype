@@ -1,0 +1,7 @@
+# MECP2 MANE Select transcript NM_001110792.2 (ENST00000453960, MeCP2_e1): exon structure from Ensembl, as computed in homework 3
+# (last exon-exon junction at c.413; NMD boundary 50 nucleotides upstream, c.363 = codon 121). Re-check against the Ensembl release you cite.
+key	value
+transcript	NM_001110792.2
+last_junction_c	413
+nmd_boundary_c	363
+nmd_boundary_codon_e1	121

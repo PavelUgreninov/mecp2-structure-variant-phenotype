@@ -1,0 +1,30 @@
+{
+ "rule": "ClinVar, NM_001110792.2, germline P/LP, >=2 stars, Rett syndrome among conditions",
+ "included": 161,
+ "by_type": {
+  "start-loss": 2,
+  "missense": 63,
+  "frameshift": 61,
+  "nonsense": 27,
+  "in-frame indel": 6,
+  "stop-loss": 2
+ },
+ "missense_by_region": {
+  "elsewhere": 11,
+  "MBD": 36,
+  "NID": 16
+ },
+ "left_out": {
+  "P/LP, other conditions only": 24,
+  "Rett, no protein position": 7,
+  "Rett, synonymous": 1
+ },
+ "mbd_nid_set_plp_left_out": [
+  "R123K",
+  "Q140K",
+  "R145S",
+  "E149G",
+  "E149K",
+  "R318P"
+ ]
+}
