@@ -2,7 +2,8 @@
 
 Writes results/latex/table1_domains.tex, table2_structures.tex, table3_secondary_structure.tex,
 table4_interfaces.tex, table5_severity.tex, table_states.tex and, for the supporting information,
-tableS3_variants_rows.tex (rows only; the longtable header and caption are in si.tex)
+tableS3_variants_rows.tex (rows only; the longtable header and caption are in si.tex) and
+tableS4_secondary_structure_all.tex
 
     python -I scripts/10_latex_tables.py
 """
@@ -62,14 +63,19 @@ for r in read("table1_structures.csv"):
 write("table2_structures.tex", "llrllrl",
       ["PDB", "Method", r"Res. (\AA)", "MeCP2 chain, e1 residues", "Partner", "Waters", "Differs from human (e2)"], rows)
 
-# Table 3: secondary structure by region
-rows = []
+# Table 3: secondary structure by region. The manuscript keeps the MBD and the NID peptide of 5NAF; the other regions
+# have almost no experimental coordinates, so the full table goes to the supporting information (Table S4).
+rows, main_rows = [], []
 for r in read("table2_secondary_structure.csv"):
     src = r["source"].replace("AlphaFold DB AF-P51608-2-F1 v6, ", "AF model, ")
-    rows.append([r["region"], r["span_e1_e2"], src, r["residues"].split(" of ")[0], r["helix"], r["strand"], r["other"],
-                 r["plddt_le50"] or "--"])
-write("table3_secondary_structure.tex", "llp{5.2cm}rlllr",
-      ["Region", "e1 (e2)", "Source", "n", r"Helix \%", r"Strand \%", r"Other \%", r"pLDDT$\leq$50 \%"], rows)
+    row = [r["region"], r["span_e1_e2"], src, r["residues"].split(" of ")[0], r["helix"], r["strand"], r["other"],
+           r["plddt_le50"] or "--"]
+    rows.append(row)
+    if r["region"] == "MBD" or (r["region"] == "NID" and r["kind"] == "experimental"):
+        main_rows.append(row)
+header = ["Region", "e1 (e2)", "Source", "n", r"Helix \%", r"Strand \%", r"Other \%", r"pLDDT$\leq$50 \%"]
+write("table3_secondary_structure.tex", "llp{5.2cm}rlllr", header, main_rows)
+write("tableS4_secondary_structure_all.tex", "llp{5.2cm}rlllr", header, rows)
 
 # Table 4: interfaces, first MeCP2 copy of each entry and the AlphaFold 3 models
 rows = []
