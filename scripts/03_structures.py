@@ -92,7 +92,7 @@ for pdb, meta in ENTRIES.items():
                 continue
             n2 = mp[r.id]
             aa = THREE.get(r.get_resname().strip(), "X")
-            if aa != ref[n2 - 1] and pdb not in ("5NAF", "1UB1"):   # mouse and chicken: species differences
+            if aa != ref[n2 - 1]:   # engineered or pathogenic changes; in 1UB1 (chicken), species differences
                 diffs.add(f"{ref[n2 - 1]}{n2}{aa}" + (" (SeMet)" if r.get_resname() == "MSE" else ""))
             st, acc = dssp.get((cid, r.id[1], r.id[2].strip()), ("-", None))
             rows.append(dict(pdb=pdb, chain=cid, e1=e2_to_e1(n2), e2=n2, aa=aa, dssp=st, ss3=ss3(st), acc=acc))
@@ -103,7 +103,7 @@ for pdb, meta in ENTRIES.items():
         models=len(s), released=entry.get("rcsb_accession_info", {}).get("initial_release_date", "")[:10],
         mecp2_chains_e1=", ".join(spans), partner=("TBLR1 WD40 (mouse)" if kinds["TBLR1"] else
                                                      ("DNA " + meta["dna"]) if kinds["DNA"] else "none"),
-        dna=dna_strands(m, kinds), waters=waters, differs_from_human_e2=", ".join(sorted(diffs)) or "none",
+        dna=dna_strands(m, kinds), waters=waters, differs_from_human_e2=("chicken: " if pdb == "1UB1" else "") + (", ".join(sorted(diffs, key=lambda d: int(d[1:4]))) or "none"),
         pmid=cit.get("pdbx_database_id_pub_med", ""), citation_title=cit.get("title", ""), note=meta["note"]))
     print(f"{pdb}: {', '.join(spans)}; waters {waters}; differences {', '.join(sorted(diffs)) or 'none'}")
 

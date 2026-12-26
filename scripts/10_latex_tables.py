@@ -1,9 +1,9 @@
 """Step 10: the article's tables as LaTeX (tabular bodies only; captions are written in the manuscript).
 
-Writes results/latex/table1_domains.tex, table2_structures.tex, table3_secondary_structure.tex,
+Writes results/latex/table1_domains.tex, table2_structures.tex,
 table4_interfaces.tex, table5_severity.tex, table_states.tex and, for the supporting information,
-tableS3_variants_rows.tex (rows only; the longtable header and caption are in si.tex) and
-tableS4_secondary_structure_all.tex
+tableS3_variants_rows.tex (rows only; the longtable header and caption are in si.tex),
+tableS5_secondary_structure_all.tex and tableS6_expert_panel.tex; table_states.tex is Supplementary Table S4.
 
     python -I scripts/10_latex_tables.py
 """
@@ -17,7 +17,8 @@ from common import CUR, RES  # noqa: E402
 
 OUT = RES / "latex"
 OUT.mkdir(parents=True, exist_ok=True)
-for old in ("table1_structures.tex", "table2_secondary_structure.tex", "table3_severity.tex"):
+for old in ("table1_structures.tex", "table2_secondary_structure.tex", "table3_severity.tex",
+            "table3_secondary_structure.tex", "tableS4_secondary_structure_all.tex"):
     (OUT / old).unlink(missing_ok=True)      # names used before the tables were renumbered
 
 
@@ -63,19 +64,14 @@ for r in read("table1_structures.csv"):
 write("table2_structures.tex", "llrllrl",
       ["PDB", "Method", r"Res. (\AA)", "MeCP2 chain, e1 residues", "Partner", "Waters", "Differs from human (e2)"], rows)
 
-# Table 3: secondary structure by region. The manuscript keeps the MBD and the NID peptide of 5NAF; the other regions
-# have almost no experimental coordinates, so the full table goes to the supporting information (Table S4).
-rows, main_rows = [], []
+# Table S5: secondary structure by region
+rows = []
 for r in read("table2_secondary_structure.csv"):
     src = r["source"].replace("AlphaFold DB AF-P51608-2-F1 v6, ", "AF model, ")
-    row = [r["region"], r["span_e1_e2"], src, r["residues"].split(" of ")[0], r["helix"], r["strand"], r["other"],
-           r["plddt_le50"] or "--"]
-    rows.append(row)
-    if r["region"] == "MBD" or (r["region"] == "NID" and r["kind"] == "experimental"):
-        main_rows.append(row)
+    rows.append([r["region"], r["span_e1_e2"], src, r["residues"].split(" of ")[0], r["helix"], r["strand"], r["other"],
+                 r["plddt_le50"] or "--"])
 header = ["Region", "e1 (e2)", "Source", "n", r"Helix \%", r"Strand \%", r"Other \%", r"pLDDT$\leq$50 \%"]
-write("table3_secondary_structure.tex", "llp{5.2cm}rlllr", header, main_rows)
-write("tableS4_secondary_structure_all.tex", "llp{5.2cm}rlllr", header, rows)
+write("tableS5_secondary_structure_all.tex", "llp{5.2cm}rlllr", header, rows)
 
 # Table 4: interfaces, first MeCP2 copy of each entry and the AlphaFold 3 models
 rows = []
@@ -92,7 +88,7 @@ write("table4_interfaces.tex", "llrrrrrrrlr",
       ["Entry or model", "Partner", r"Res. (\AA)", "Residues", "H-bonds", "Salt br.", "Hydroph.", "Waters",
        r"BSA (\AA$^2$)", "ipTM (range)", "Supported"], rows)
 
-# Table 5: severity by variant group, with the published protein level in knock-in mice
+# Table 5: severity by variant group, with the published protein level in mouse models
 protein = {r["group"]: r["protein_mice"] for r in
            csv.DictReader((l for l in open(CUR / "protein_levels.tsv") if not l.startswith("#")), delimiter="\t")}
 names = {"CTERM": "C-terminal truncations", "LARGEDEL": "large deletions"}
@@ -113,7 +109,7 @@ for r in sorted(read("severity_effects.csv"), key=lambda r: float(r["g_cuddapah"
                  r["cuddapah_n"], f"{float(r['cuddapah_mean']):.1f} $\\pm$ {float(r['cuddapah_sd']):.1f}",
                  g, gn, r["frullanti_tier"] or "--"])
 rag = r">{\raggedright\arraybackslash}p"
-write("table5_severity.tex", f"{rag}{{3.8cm}}{rag}{{2.3cm}}{rag}{{2.6cm}}l{rag}{{2.4cm}}{rag}{{1.9cm}}rlllc",
+write("table5_severity.tex", f"{rag}{{3.8cm}}{rag}{{2.3cm}}{rag}{{2.6cm}}{rag}{{1.8cm}}{rag}{{2.4cm}}{rag}{{1.9cm}}rlllc",
       ["Variant group, c.", "ClinVar, dbSNP", "Structural class", "NMD", "Lost (H = AT-hook)", "Protein (mice)",
        "n", "CSS", "Hedges' g [95\\% CI]", "g, Neul", "Tier"], rows)
 
@@ -126,4 +122,18 @@ for v in sorted(read("variants.csv"), key=lambda v: (regions[v["region"]], int(v
     rows.append([prot.replace("p.", "p.(") + ")", v["legacy_e2"], cdna, v["region"], v["group"], v["stars"],
                  v["clinvar"], v["structural_class"], am])
 (OUT / "tableS3_variants_rows.tex").write_text("\n".join(" & ".join(esc(c) for c in r) + r" \\" for r in rows) + "\n")
+
+# Table S6: structural class of the variants, for the whole set and without the records reviewed by an expert panel
+# (3 stars), whose rules count the location of a variant as evidence
+variants = read("variants.csv")
+panel = 3
+classes = ("DNA interface", "TBLR1 interface", "buried core", "surface", "not resolved")
+rows = []
+for region in regions:
+    for group in ("P/LP", "B/LB"):
+        for label, keep in (("all", variants), ("without expert panel", [v for v in variants if int(v["stars"]) < panel])):
+            sel = [v["structural_class"] for v in keep if v["region"] == region and v["group"] == group]
+            rows.append([region, group, label, len(sel)] + [sel.count(c) for c in classes])
+write("tableS6_expert_panel.tex", "lllrrrrrr",
+      ["Region", "Class", "Variants", "n", "DNA interface", "TBLR1 interface", "Buried core", "Surface", "Not resolved"], rows)
 print("written", ", ".join(p.name for p in sorted(OUT.glob("*.tex"))))

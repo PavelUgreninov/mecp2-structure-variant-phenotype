@@ -4,6 +4,9 @@ Analysis code for the ISBR Research Article by Pavel Ugreninov (ITMO Structural 
 how the structural change that a variant causes in MeCP2 relates to the severity of Rett syndrome. One command
 rebuilds every table and figure of the article from the inputs in `data/`.
 
+The version submitted to the journal on 20 December 2026 is kept under the tag `v1-submitted`; `main` holds the revised
+version.
+
 ## Quick start
 
 ```bash
@@ -50,9 +53,9 @@ the contacts with each partner, the variants, and finally severity.
 | `05_compare.py` | Superposes the matched pairs (`common.PAIRS`), computes per-residue Cα deviation, secondary-structure changes and interface changes, and measures flexibility (NMR spread in 1QK9, normalised B-factors) | `pair_*.csv`, `flexibility.csv` |
 | `06_conservation.py` | Aligns 9 vertebrate MeCP2 orthologs and the MBDs of human MBD1–MBD4 with MAFFT, and reports per-residue identity | `conservation.csv`, `alignments/` |
 | `07_variants.py` | Selects the ClinVar variant set, computes the structural measures of each residue and assigns a structural class; also lists every Rett-associated P/LP ClinVar variant along the whole protein for Figure 1C | `variants.csv`, `residue_sites.csv`, `variants_rett_fulllength.csv`, `variants_rett_summary.json` |
-| `08_severity.py` | Computes effect sizes of clinical severity per variant group, pools them by structural class, checks agreement between cohorts, lists the domains and AT-hooks each group keeps or loses, adds the ClinVar c. name, VCV accession and dbSNP identifier of each single-variant group, builds the phenotype matrix, counts each group in the two independent cohorts, and compares atypical with typical RTT within each group | `severity_*.csv`, `phenotype_features.csv`, `variant_counts.csv` |
+| `08_severity.py` | Computes effect sizes of clinical severity per variant group, checks agreement between cohorts, lists the domains and AT-hooks each group keeps or loses, adds the ClinVar c. name, VCV accession and dbSNP identifier of each single-variant group, builds the phenotype matrix, counts each group in the two independent cohorts, and compares atypical with typical RTT within each group | `severity_*.csv`, `phenotype_features.csv`, `variant_counts.csv` |
 | `09_figures.py` | Draws Figures 1–9 and also saves each panel of a multi-panel figure as its own file (`figN_A.png`, …). PyMOL ray-traces the structure panels: Figure 2A from a generated script (`results/render_6OGK.pml`), Figure 4A–C through `pymol_closeups.py`, which also writes the label positions and distances (`results/render_*_closeup.json`) | `figures/` |
-| `10_latex_tables.py` | Writes Tables 1–5 as LaTeX tabulars for the manuscript (Table 5 with the published protein level of each group from `data/curated/protein_levels.tsv`), the rows of Supplementary Table S3 (every variant of the structural set with its NM_001110792.2 c. and p. names), and the secondary structure of every region as Supplementary Table S4; the manuscript's Table 3 keeps the MBD and the NID peptide | `results/latex/` |
+| `10_latex_tables.py` | Writes the data tables of the manuscript as LaTeX tabulars (domains, structures, interfaces and severity, the last with the published protein level of each group from `data/curated/protein_levels.tsv`), the rows of Supplementary Table S3 (every variant of the structural set with its NM_001110792.2 c. and p. names), the structural states (S4) and secondary structure (S5) of every region, and the variant classes with and without the expert-panel records (S6) | `results/latex/` |
 
 ## Definitions, fixed before results were examined
 
@@ -117,6 +120,9 @@ Each residue gets the first rule that applies:
 4. Surface: resolved in an experimental entry, but none of the above.
 5. Not resolved: no experimental coordinates.
 
+Nonsense variants after codon 121 are listed as predicted to escape nonsense-mediated decay; for C-terminal truncations, a
+mix of frameshifts, the outcome depends on the reading frame.
+
 Truncating groups are classed by whether the stop comes before the first TBLR1-contact residue of 5NAF, and large
 deletions are classed "no protein".
 
@@ -125,7 +131,8 @@ deletions are classed "no protein".
 - Primary data: Cuddapah et al. 2014, Table 1 (typical Rett syndrome).
 - Check data: Neul et al. 2008, Table 1, with the SD recovered from the 95% CI through the t distribution. About a quarter of the Cuddapah participants were first analysed in Neul 2008, so the two cohorts are not independent.
 - Independent check: Frullanti et al. 2019, which gives only three severity tiers.
-- Pooling: groups that share a structural class are pooled with a DerSimonian–Laird random-effects model, reporting τ² and I².
+- Reference group: rebuilt from the means, SDs and sizes of the other groups. In Cuddapah 2014 the 15 groups sum to 793 entries for 786 participants, so the groups overlap and g is approximate.
+- No pooling: the effects share reference participants and are not independent, so they are not combined by structural class. The version submitted on 20 December 2026 (tag `v1-submitted`) pooled them with a DerSimonian–Laird model.
 - Minimum size: groups with fewer than 10 participants get no effect size.
 
 ## Hand-curated inputs (`data/curated/`)
@@ -144,7 +151,7 @@ Each table states its source (paper, table and page) in its header lines.
 | `sequences.tsv` | UniProt accessions of the orthologs and paralogs |
 | `domains.tsv` | Borders of the domains, AT-hooks and NLS (e2), each with its source |
 | `rama_allowed.npz` | Hard-sphere Ramachandran map from homework 2 (Lecture 2 of the course) |
-| `protein_levels.tsv` | MeCP2 level in knock-in mice for each severity group, as reported by Brown et al. 2016, Lyst et al. 2013 and Tillotson and Bird 2020 |
+| `protein_levels.tsv` | MeCP2 level in mouse models (p.Arg282Ter: transgenic mice) for each severity group, as reported by Brown et al. 2016, Lyst et al. 2013 and Tillotson and Bird 2020 |
 
 The numbers were typed in from the papers and cross-checked against the PDF text. Check them again before citing.
 
@@ -180,7 +187,7 @@ Figures 6 to 8, and `fig8` is Figure S1 of the supporting information.
 | Fig. 4 | A–C, close-ups of 3C2I (arginine fingers on mCG, R123–D133 salt bridge), 6OGK (R145 on GTG; 5mC methyl against the R145 main-chain O) and 5NAF (NID on TBLR1; K317–D369, V312 O–Y446). D, contacts of each MBD, AT-hook 2 and NID residue with each partner, per entry and per AlphaFold 3 model, with ClinVar variants above and conservation strips below. |
 | Fig. 5 | Cα deviation and interface measures for the matched pairs. |
 | Fig. 6 | Structural measures of every ClinVar variant site, grouped by structural class. Numbers are printed only for non-zero graded values; the yes-or-no columns are shown by colour. |
-| Fig. 7 | Severity effect sizes per variant group and pooled by class; domains, AT-hooks and NLS kept or lost; Neul 2008 features with their HPO terms. |
+| Fig. 7 | Severity effect sizes per variant group; domains, AT-hooks and NLS kept or lost; Neul 2008 features with their HPO terms. |
 | Fig. 8 | A, share of each variant group among MECP2-positive participants of the US (Cuddapah 2014) and European (Frullanti 2019) cohorts, classic and atypical. B, severity of atypical against typical RTT within each group (Cuddapah 2014). |
 | Fig. 9 | Predicted aligned error of the AlphaFold 3 models of MeCP2_e1 with A, methylated DNA, and B, methylated DNA and TBLR1. |
 

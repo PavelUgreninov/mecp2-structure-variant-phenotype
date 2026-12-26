@@ -1,7 +1,0 @@
-structural_class,groups,k,participants,pooled_g,ci_low,ci_high,tau2,i2,q,df
-buried core,R106W,1,23,0.21,-0.205,0.625,0.0,0.0,0.0,0
-DNA interface,R133C;T158M,2,131,-0.346,-1.148,0.456,0.3154,94.2,17.13,1
-TBLR1 interface,R306C,1,50,-0.62,-0.908,-0.332,0.0,0.0,0.0,0
-stop before the TBLR1 interface,R168X;R255X;R270X;R294X,4,270,0.138,-0.32,0.596,0.201,92.3,39.12,3
-stop after the TBLR1 interface,CTERM,1,74,-0.275,-0.515,-0.036,0.0,0.0,0.0,0
-no protein,LARGEDEL,1,74,0.351,0.111,0.591,0.0,0.0,0.0,0

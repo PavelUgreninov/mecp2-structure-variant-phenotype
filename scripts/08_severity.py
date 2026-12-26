@@ -7,8 +7,10 @@ left out of the reference). A positive g means more severe than the rest of the 
   Neul 2008: SD recovered from the 95% CI (t distribution, n - 1 df); about a quarter of its participants
              are also in Cuddapah 2014, so it is a check, not a second independent sample;
   Frullanti 2019: tiers only (European registry, independent), compared by rank.
-Pooling. Groups that share a structural class are pooled with a DerSimonian-Laird random-effects model
-(Cuddapah 2014 effects); I² is reported.
+Reference group. The papers give only the mean, SD and size of each group, so "all other participants" is rebuilt from
+those of the other groups (function rest). In Cuddapah 2014 the 15 groups add up to 793 entries for 786 participants with
+an MECP2 variant, because a few participants are counted in two groups; the reference is therefore an approximation. The
+effects share their reference participants, so they are not independent and are not pooled.
 
 Structural class of a group (rule written before the severity values were read):
   missense    the structural_class of its residue in results/residue_sites.csv
@@ -16,7 +18,9 @@ Structural class of a group (rule written before the severity values were read):
               in 5NAF, otherwise "stop after the TBLR1 interface"
   C-terminal truncations: "stop after the TBLR1 interface"; large deletions: "no protein"
 NMD: a stop codon after e1 codon 121 (c.363, 50 nucleotides before the last exon-exon junction c.413 of
-NM_001110792.2; data/curated/transcript.tsv) is not expected to trigger nonsense-mediated decay.
+NM_001110792.2; data/curated/transcript.tsv) is predicted to escape nonsense-mediated decay. This is a rule about position,
+not a measurement. C-terminal truncations are many different frameshifts, and those that end in the +2 frame lose mRNA and
+protein (Guy et al. 2026), so for this group the outcome is given as "depends on frame".
 Domains kept and lost (data/curated/domains.tsv): a truncated protein keeps a domain, AT-hook or the NLS that ends before
 the stop codon, loses one that starts at or after it, and is cut inside the rest; a missense variant lies in the
 domains that contain its residue. C-terminal truncations are placed at e1 392 (e2 380), the start of the region
@@ -37,7 +41,7 @@ RTT with that variant, positive: more severe; |g| < 0.005: as classic). Individu
 congenital, early seizure) are not reported by variant, so the split into milder and more severe atypical RTT is made
 by this direction, per group.
 
-Writes results/severity_effects.csv, results/severity_by_class.csv, results/phenotype_features.csv,
+Writes results/severity_effects.csv, results/phenotype_features.csv,
 results/severity_concordance.json, results/variant_counts.csv, results/severity_atypical.csv
 
     python -I scripts/08_severity.py
@@ -95,8 +99,10 @@ def structural_class(g):
 
 def nmd(g):
     t = groups[g]["type"]
-    if t in ("nonsense", "C-terminal truncation"):
-        return "escapes" if int(groups[g]["position_e1"]) > NMD_LAST_CODON else "expected"
+    if t == "C-terminal truncation":
+        return "depends on frame"
+    if t == "nonsense":
+        return "predicted to escape" if int(groups[g]["position_e1"]) > NMD_LAST_CODON else "expected"
     return ""
 
 
@@ -167,6 +173,7 @@ for g in groups:
                structural_class=structural_class(g), nmd=nmd(g), domains_kept=kept, domains_cut_or_hit=cut,
                domains_lost=lost,
                cuddapah_n=c["n"], cuddapah_mean=c["mean"], cuddapah_sd=c["sd"], cuddapah_rest_mean=round(c["rest_mean"], 2),
+               cuddapah_rest_n=c["rest_n"],
                g_cuddapah=round(c["g"], 3), ci_low=round(c["g"] - 1.96 * se, 3), ci_high=round(c["g"] + 1.96 * se, 3))
     if g in e_neul:
         nse = math.sqrt(e_neul[g]["var"])
@@ -175,32 +182,6 @@ for g in groups:
     row["frullanti_tier"] = tier.get(g, "")
     rows.append(row)
 
-
-def dersimonian_laird(gs, vs):
-    gs, vs = np.asarray(gs, float), np.asarray(vs, float)
-    w = 1 / vs
-    fixed = (w * gs).sum() / w.sum()
-    q = (w * (gs - fixed) ** 2).sum()
-    df = len(gs) - 1
-    c = w.sum() - (w ** 2).sum() / w.sum()
-    tau2 = max(0.0, (q - df) / c) if df > 0 else 0.0
-    wr = 1 / (vs + tau2)
-    pooled = (wr * gs).sum() / wr.sum()
-    se = math.sqrt(1 / wr.sum())
-    i2 = max(0.0, (q - df) / q) * 100 if q > 0 and df > 0 else 0.0
-    return pooled, se, tau2, i2, q, df
-
-
-cls_rows = []
-for cls in dict.fromkeys(r["structural_class"] for r in rows):
-    sel = [r for r in rows if r["structural_class"] == cls]
-    gs = [e_cud[r["group"]]["g"] for r in sel]
-    vs = [e_cud[r["group"]]["var"] for r in sel]
-    pooled, se, tau2, i2, q, df = dersimonian_laird(gs, vs)
-    cls_rows.append(dict(structural_class=cls, groups=";".join(r["group"] for r in sel), k=len(sel),
-                         participants=sum(r["cuddapah_n"] for r in sel), pooled_g=round(pooled, 3),
-                         ci_low=round(pooled - 1.96 * se, 3), ci_high=round(pooled + 1.96 * se, 3),
-                         tau2=round(tau2, 4), i2=round(i2, 1), q=round(q, 2), df=df))
 
 # concordance between cohorts
 shared = [r for r in rows if "g_neul" in r]
@@ -278,14 +259,12 @@ conc["spearman_typical_g_vs_atypical_shift"] = dict(rho=round(rho_a.statistic, 3
 write(rows, "severity_effects.csv")
 write(count_rows, "variant_counts.csv")
 write(aty_rows, "severity_atypical.csv")
-write(cls_rows, "severity_by_class.csv")
+(RES / "severity_by_class.csv").unlink(missing_ok=True)      # pooled effects of the submitted version, removed at revision
 write(ph_rows, "phenotype_features.csv")
 save_json(conc, RES / "severity_concordance.json")
 for r in rows:
     print(f"{r['group']:8} {r['structural_class']:32} g={r['g_cuddapah']:+.2f} [{r['ci_low']:+.2f}, {r['ci_high']:+.2f}]"
           f"  neul {r.get('g_neul', ''):>6}  tier {r['frullanti_tier']}")
-for r in cls_rows:
-    print(f"{r['structural_class']:32} k={r['k']} pooled g={r['pooled_g']:+.2f} [{r['ci_low']:+.2f}, {r['ci_high']:+.2f}] I²={r['i2']}")
 for r in count_rows:
     print(f"{r['group']:8} pooled {r['pooled_pct']:5.1f}%  atypical share: US {r['atypical_share_cuddapah']:5.1f}%"
           f"  EU {r['atypical_share_frullanti']:5.1f}%")

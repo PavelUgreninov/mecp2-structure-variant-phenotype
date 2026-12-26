@@ -10,7 +10,7 @@
                                   AT-hook 2 and NID residues with DNA and TBLR1, experimental and predicted (AlphaFold 3)
   figures/fig5_comparisons.png    Cα deviation and interface measures for the matched pairs
   figures/fig6_variant_sites.png  ClinVar variant sites: structural measures by structural class
-  figures/fig7_severity.png       severity effect sizes by variant group and class; domains kept or lost;
+  figures/fig7_severity.png       severity effect sizes by variant group; domains kept or lost;
                                   phenotype features
   figures/fig8_cohorts.png        A share of each variant group in the US and European cohorts, classic and atypical;
                                   B severity of atypical against typical RTT within each group
@@ -709,12 +709,11 @@ def fig6():
 # ---------------------------------------------------------------- Figure 7: severity
 def fig7():
     eff = read("severity_effects.csv")
-    cls = read("severity_by_class.csv")
     ph = read("phenotype_features.csv")
     eff = sorted(eff, key=lambda r: float(r["g_cuddapah"]))
-    fig = plt.figure(figsize=(7.2, 5.0))
-    gs = fig.add_gridspec(2, 3, width_ratios=[2.3, 0.7, 1.2], height_ratios=[len(eff), len(cls) + 0.5],
-                          hspace=0.45, wspace=0.55)
+    labels = [group_label(r) for r in eff]
+    fig = plt.figure(figsize=(12.0, 3.3))
+    gs = fig.add_gridspec(1, 3, width_ratios=[2.6, 1.15, 1.35], wspace=0.75)
     ax = fig.add_subplot(gs[0, 0])
     panel(ax, "A")
     y = np.arange(len(eff))
@@ -736,16 +735,7 @@ def fig7():
     ax.set_xlabel("Hedges' g against all other MECP2 variant carriers\n(positive = more severe)")
     ax.legend(handles=[Line2D([], [], marker="s", ls="-", color=OI["grey"], mec="#202020", label="Cuddapah 2014, 95% CI"),
                        Line2D([], [], marker="o", ls="", mfc="white", mec="#404040", label="Neul 2008 (overlapping cohort)")],
-              loc="upper left", frameon=False, fontsize=6)
-    axp = fig.add_subplot(gs[1, 0], sharex=ax)
-    for i, r in enumerate(cls):
-        c = CLASS_COL[r["structural_class"]]
-        axp.hlines(i, float(r["ci_low"]), float(r["ci_high"]), color=c, lw=1.4)
-        axp.plot(float(r["pooled_g"]), i, "D", ms=5, color=c, mec="#202020", mew=0.4)
-    axp.axvline(0, color="#404040", lw=0.6)
-    axp.set_yticks(np.arange(len(cls)))
-    axp.set_yticklabels([f"{r['structural_class']} (k={r['k']}, I²={float(r['i2']):.0f}%)" for r in cls], fontsize=6.5)
-    axp.set_xlabel("pooled Hedges' g, random effects (DerSimonian–Laird)")
+              loc="upper center", ncol=2, bbox_to_anchor=(0.4, -0.24), frameon=False, fontsize=6.5)
     # B: domains kept, cut or lost
     axd = fig.add_subplot(gs[0, 1])
     panel(axd, "B", x=-0.12)
@@ -766,7 +756,9 @@ def fig7():
             axd.add_patch(Rectangle((j, i - 0.42), 1, 0.84, fc=fc, ec=ec, lw=0.6))
     axd.set_xlim(0, len(parts))
     axd.set_ylim(-0.5, len(eff) - 0.5)
-    axd.set_yticks([])
+    axd.set_yticks(y)
+    axd.set_yticklabels(labels)
+    axd.tick_params(axis="y", length=0)
     axd.set_xticks(np.arange(len(parts)) + 0.5)
     axd.set_xticklabels(["MBD", "H1", "NLS", "H2", "NID", "H3", "CTD"], fontsize=6, rotation=90)
     axd.set_title("domains kept", fontsize=7.5)
@@ -791,19 +783,24 @@ def fig7():
                 axh.text(j + 0.5, i, f"{M[i, j]:.0f}", ha="center", va="center", fontsize=6,
                          color="white" if M[i, j] > 60 else "#202020")
     axh.set_ylim(-0.5, len(eff) - 0.5)
-    axh.set_yticks([])
+    axh.set_yticks(y)
+    axh.set_yticklabels(labels)
+    axh.tick_params(axis="y", length=0)
     axh.set_xticks(np.arange(len(feats)) + 0.5)
     short = {"cannot walk alone": "cannot\nwalk alone", "no functional hand use": "no hand\nuse", "no words": "no\nwords"}
     axh.set_xticklabels([short.get(f, f) + "\n" + h.replace("HP:", "HP:\n") for f, h in feats], fontsize=5.2)
     axh.set_title("% with feature\n(Neul 2008)", fontsize=7)
-    leg_a = axp.legend(handles=[Patch(fc=CLASS_COL[c], label=c) for c in dict.fromkeys(r["structural_class"] for r in eff)],
-                       loc="upper center", ncol=2, bbox_to_anchor=(0.5, -0.35), frameon=False, fontsize=6,
+    leg_n = ax.get_legend()
+    ax.add_artist(leg_n)
+    leg_a = ax.legend(handles=[Patch(fc=CLASS_COL[c], label=c) for c in dict.fromkeys(r["structural_class"] for r in eff)],
+                       loc="upper center", ncol=3, bbox_to_anchor=(0.4, -0.32), frameon=False, fontsize=6.5,
                        columnspacing=0.8, handlelength=1.2)
     leg_b = axd.legend(handles=[Patch(fc="#4D4D4D", label="kept"), Patch(fc="#BDBDBD", label="cut inside"),
                                 Patch(fc="white", ec="#C8C8C8", label="lost")],
-                       loc="upper center", ncol=1, bbox_to_anchor=(0.5, -0.2), frameon=False, fontsize=6.5)
+                       loc="upper center", ncol=3, bbox_to_anchor=(0.3, -0.15), frameon=False, fontsize=6.5,
+                       columnspacing=0.8, handlelength=1.2)
     fig.savefig(FIG / "fig7_severity.png", bbox_inches="tight")
-    save_panels(fig, "fig7", {"A": [ax, axp, leg_a], "B": [axd, leg_b], "C": [axh]})
+    save_panels(fig, "fig7", {"A": [ax, leg_n, leg_a], "B": [axd, leg_b], "C": [axh]})
     plt.close(fig)
 
 
@@ -821,8 +818,8 @@ def fig8():
     eff = sorted(read("severity_effects.csv"), key=lambda r: float(r["g_cuddapah"]))
     cnt = {r["group"]: r for r in read("variant_counts.csv")}
     aty = {r["group"]: r for r in read("severity_atypical.csv")}
-    fig, (axa, axb) = plt.subplots(1, 2, figsize=(7.2, 3.5), sharey=True,
-                                   gridspec_kw=dict(width_ratios=[1, 1.3], wspace=0.3))
+    fig, (axa, axb) = plt.subplots(1, 2, figsize=(8.6, 3.5), sharey=True,
+                                   gridspec_kw=dict(width_ratios=[1, 1.3], wspace=0.75))
     n_us, n_eu = (next(iter(cnt.values()))[k] for k in ("cuddapah_denominator", "frullanti_denominator"))
     for i, r in enumerate(eff):
         c = cnt[r["group"]]
@@ -854,7 +851,7 @@ def fig8():
                         Patch(fc="#C0C0C0", hatch="////", ec="white", label="atypical RTT (hatched)")],
                loc="upper center", bbox_to_anchor=(0.5, -0.16), frameon=False, fontsize=6)
     axb.set_xlabel("clinical severity score, Cuddapah 2014")
-    axb.tick_params(axis="y", length=0)
+    axb.tick_params(axis="y", length=0, labelleft=True)
     panel(axb, "B", x=-0.02)
     axb.text(1.01, len(eff) - 0.35, "atypical vs typical:\nHedges' g [95% CI]", transform=axb.get_yaxis_transform(),
              va="bottom", fontsize=5.5)

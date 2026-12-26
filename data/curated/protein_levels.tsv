@@ -1,4 +1,4 @@
-# MeCP2 protein level in knock-in mice relative to wild type, for the variant groups of Table 9 (e2 group names).
+# MeCP2 protein level in mouse models relative to wild type (p.Arg282Ter: transgenic mice), for the variant groups of the severity table (e2 group names).
 # Values as stated in the cited papers: Brown et al. 2016 (Hum Mol Genet) for R133C and T158M; Lyst et al. 2013
 # (Nat Neurosci) for R306C; Tillotson and Bird 2020 (J Mol Biol, review; "The molecular basis of MeCP2 function in the brain") for R106W, R168X, R255X and R270X.
 # "--" means that none of these papers reports a level for the group. Check against the papers before citing.

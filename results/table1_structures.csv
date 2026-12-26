@@ -1,6 +1,6 @@
 pdb,method,resolution,r_free,models,released,mecp2_chains_e1,partner,dna,waters,differs_from_human_e2,pmid,citation_title,note
 1QK9,SOLUTION NMR,,,28,1999-10-08,A 89–176,none,,0,none,,The Solution Structure of the Domain from Mecp2 that Binds to Methylated DNA,"NMR, MBD alone"
-1UB1,SOLUTION NMR,,,10,2003-08-05,A 83–207,none,,0,none,,Solution structure of the matrix attachment region-binding domain of chicken MeCP2,"NMR, chicken MBD (O42403)"
+1UB1,SOLUTION NMR,,,10,2003-08-05,A 83–207,none,,0,"chicken: K171R, P176A, A181S, T184S",,Solution structure of the matrix attachment region-binding domain of chicken MeCP2,"NMR, chicken MBD (O42403)"
 3C2I,X-RAY DIFFRACTION,2.5,,1,2008-05-13,A 103–174,DNA mCG,B:TCTGGAAmGGAATTCTTCTA / C:ATAGAAGAATTCmGTTCCAG,47,A140M (SeMet),,MeCP2 binding to DNA depends upon hydration at methyl-CpG,BDNF promoter DNA; selenomethionine at e2 140 (A140M)
 5BT2,X-RAY DIFFRACTION,2.2,,1,2016-08-17,A 104–174,DNA mCG,B:TCTGGAAmGGAATTCTTCTA / C:ATAGAAGAATTCmGTTCCAG,141,A140V,,"A/T Run Geometry of B-form DNA Is Independent of Bound Methyl-CpG Binding Domain, Cytosine Methylation and Flanking Sequence.","A140V (e2), same DNA as 3C2I"
 6C1Y,X-RAY DIFFRACTION,2.3,,1,2018-02-14,"A 104–174, B 104–174",DNA mCG,D:GCCACmGGTGGC / C:GCCACmGGTGGC / F:GCCACmGGTGGC / E:GCCACmGGTGGC,0,none,,Plasticity at the DNA recognition site of the MeCP2 mCG-binding domain.,no waters deposited
